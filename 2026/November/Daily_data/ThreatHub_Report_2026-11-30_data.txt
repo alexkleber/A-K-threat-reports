@@ -1,9 +1,9 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 30 November 2026
 ====================================================================================================
-188 incidents, numbered as in the PDF report (#1 is the newest). Generated 30 November 2026, 08:21
-by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
-[.]) and record counts are as claimed by the poster.
+188 incidents, numbered as in the PDF report (#1 is the newest). Generated 1 December 2026, 08:34 by
+A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps, [.])
+and record counts are as claimed by the poster.
 
 CATEGORIES
   Logs ...............................................................................     93    49%
@@ -3874,7 +3874,7 @@ is the function httpd_do_r...
   CWEs         CWE-119, CWE-122
   Status       Deferred
 
-#26   2026-11-30 05:45   MEDIUM (score 35)
+#26   2026-11-30 05:45   HIGH (score 50)
 CVE-2026-138366: A vulnerability was determined in D-Link R18 A1 1.20.B01. This impacts the function
 GetDeviceSettings_put of...
 ----------------------------------------------------------------------------------------------------
@@ -3893,7 +3893,7 @@ GetDeviceSettings_put of...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#29   2026-11-30 05:30   MEDIUM (score 35)
+#29   2026-11-30 05:30   HIGH (score 50)
 CVE-2026-138365: A vulnerability was found in D-Link R18 A1 1.20.B01. This affects the function
 is_session_valid of the file...
 ----------------------------------------------------------------------------------------------------
@@ -3911,7 +3911,7 @@ is_session_valid of the file...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#46   2026-11-30 04:45   MEDIUM (score 35)
+#46   2026-11-30 04:45   HIGH (score 50)
 CVE-2026-138362: A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function
 GetDeviceSettings of the...
 ----------------------------------------------------------------------------------------------------
@@ -3929,7 +3929,7 @@ GetDeviceSettings of the...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#53   2026-11-30 04:30   MEDIUM (score 35)
+#53   2026-11-30 04:30   HIGH (score 50)
 CVE-2026-138361: A security vulnerability has been detected in D-Link R18 1.20.B01. This issue
 affects the function...
 ----------------------------------------------------------------------------------------------------
@@ -3948,7 +3948,7 @@ affects the function...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#65   2026-11-30 03:45   MEDIUM (score 35)
+#65   2026-11-30 03:45   MEDIUM (score 45)
 CVE-2026-138358: A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected
 by this issue is the...
 ----------------------------------------------------------------------------------------------------
@@ -3969,7 +3969,7 @@ by this issue is the...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#67   2026-11-30 03:30   MEDIUM (score 35)
+#67   2026-11-30 03:30   MEDIUM (score 45)
 CVE-2026-138357: A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected
 by this vulnerability is...
 ----------------------------------------------------------------------------------------------------
@@ -3989,7 +3989,7 @@ by this vulnerability is...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#75   2026-11-30 03:15   MEDIUM (score 35)
+#75   2026-11-30 03:15   MEDIUM (score 45)
 CVE-2026-138356: A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an
 unknown function of the...
 ----------------------------------------------------------------------------------------------------
@@ -4027,7 +4027,7 @@ SetTriggerPPPoEValidate...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#94   2026-11-30 02:45   MEDIUM (score 35)
+#94   2026-11-30 02:45   MEDIUM (score 45)
 CVE-2026-138354: A flaw has been found in Tenda AC6 15.03.05.19. This affects the function GetValue
 in the library libCfm[.]so...
 ----------------------------------------------------------------------------------------------------
@@ -4046,7 +4046,7 @@ in the library libCfm[.]so...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Tenda
 
-#170   2026-11-30 00:54   MEDIUM (score 35)
+#170   2026-11-30 00:54   MEDIUM (score 45)
 CVE-2026-138445: Umami through 3.5.0 contains an sql injection vulnerability that allows share token
 holders or authenticated...
 ----------------------------------------------------------------------------------------------------
