@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 3 December 2026
 ====================================================================================================
-191 incidents, numbered as in the PDF report (#1 is the newest). Generated 3 December 2026, 08:16 by
+191 incidents, numbered as in the PDF report (#1 is the newest). Generated 4 December 2026, 08:46 by
 A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps, [.])
 and record counts are as claimed by the poster.
 
@@ -4035,7 +4035,7 @@ Alleged data leak of Abaco Informatica (abaco-informatica[.]com[.]ar) shared via
 CRITICAL CVE — 11 incidents
 ====================================================================================================
 
-#30   2026-12-03 05:50   MEDIUM (score 35)
+#30   2026-12-03 05:50   MEDIUM (score 40)
 CVE-2026-125618: IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to
 execute arbitrary commands...
 ----------------------------------------------------------------------------------------------------
@@ -4052,7 +4052,7 @@ execute arbitrary commands...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
   Vendor             IBM
 
-#45   2026-12-03 04:43   MEDIUM (score 35)
+#45   2026-12-03 04:43   MEDIUM (score 40)
 CVE-2026-119356: IBM Concert 1.0 through 3[.]0[.]1[.]1 could allow a remote attacker to bypass
 security restrictions due to improper...
 ----------------------------------------------------------------------------------------------------
@@ -4103,7 +4103,7 @@ to execute arbitrary code...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
   Vendor             IBM
 
-#88   2026-12-03 03:55   MEDIUM (score 35)
+#88   2026-12-03 03:55   MEDIUM (score 40)
 CVE-2026-75119: IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute
 arbitrary CL commands due to...
 ----------------------------------------------------------------------------------------------------
@@ -4136,7 +4136,7 @@ arbitrary code due to a heap-based...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
   Vendor             IBM
 
-#98   2026-12-03 03:23   MEDIUM (score 35)
+#98   2026-12-03 03:23   MEDIUM (score 40)
 CVE-2026-121835: IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute
 arbitrary commands due to improper...
 ----------------------------------------------------------------------------------------------------
@@ -4967,7 +4967,7 @@ Exsteal 2027 RAT - Alleged Advanced Windows Remote Access Tool
 OPEN SOURCE VULNERABILITY — 1 incident
 ====================================================================================================
 
-#93   2026-12-03 03:50   MEDIUM (score 35)
+#93   2026-12-03 03:50   MEDIUM (score 45)
 GHSA-hhpj-h56m-9f2p: Pion DTLS: Client authentication bypass through premature DTLS 1.2 session
 caching
 ----------------------------------------------------------------------------------------------------
