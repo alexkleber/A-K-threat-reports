@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 4 December 2026
 ====================================================================================================
-271 incidents, numbered as in the PDF report (#1 is the newest). Generated 4 December 2026, 08:47 by
+271 incidents, numbered as in the PDF report (#1 is the newest). Generated 5 December 2026, 09:10 by
 A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps, [.])
 and record counts are as claimed by the poster.
 
@@ -6423,7 +6423,7 @@ and earlier allows the...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
   Vendor             Elinktek
 
-#180   2026-12-04 03:09   MEDIUM (score 35)
+#180   2026-12-04 03:09   MEDIUM (score 40)
 CVE-2026-144579: curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection
 bypass in...
 ----------------------------------------------------------------------------------------------------
@@ -6557,7 +6557,7 @@ elevate privileges over a...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C
   Vendor             Microsoft
 
-#235   2026-12-04 01:20   MEDIUM (score 35)
+#235   2026-12-04 01:20   CRITICAL (score 80)
 CVE-2026-139934: Incorrect authorization in Azure API Management allows an unauthorized attacker to
 elevate privileges over a...
 ----------------------------------------------------------------------------------------------------
@@ -6573,7 +6573,7 @@ elevate privileges over a...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
   Vendor             Microsoft
 
-#236   2026-12-04 01:20   MEDIUM (score 35)
+#236   2026-12-04 01:20   MEDIUM (score 40)
 CVE-2026-133300: Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized
 attacker to execute code...
 ----------------------------------------------------------------------------------------------------
@@ -6589,7 +6589,7 @@ attacker to execute code...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C
   Vendor             Microsoft
 
-#255   2026-12-04 00:42   MEDIUM (score 35)
+#255   2026-12-04 00:42   HIGH (score 50)
 CVE-2026-77308: Witness is a pluggable framework for software supply chain risk management. Prior to
 version 0.11.0, the...
 ----------------------------------------------------------------------------------------------------
