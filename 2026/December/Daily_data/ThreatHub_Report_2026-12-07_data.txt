@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 7 December 2026
 ====================================================================================================
-254 incidents, numbered as in the PDF report (#1 is the newest). Generated 7 December 2026, 08:38 by
+254 incidents, numbered as in the PDF report (#1 is the newest). Generated 8 December 2026, 12:42 by
 A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps, [.])
 and record counts are as claimed by the poster.
 
@@ -6275,7 +6275,7 @@ Ma-cave-a-vin[.]fr customer database with about 91,695 records allegedly leaked
 CRITICAL CVE — 9 incidents
 ====================================================================================================
 
-#20   2026-12-07 06:30   MEDIUM (score 35)
+#20   2026-12-07 06:30   MEDIUM (score 45)
 CVE-2026-145861: A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some
 unknown processing of the...
 ----------------------------------------------------------------------------------------------------
@@ -6330,7 +6330,7 @@ function mp of the file...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Edimax
 
-#88   2026-12-07 04:07   MEDIUM (score 35)
+#88   2026-12-07 04:07   MEDIUM (score 40)
 CVE-2026-103639: Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows
 Authentication Bypass and...
 ----------------------------------------------------------------------------------------------------
@@ -6383,7 +6383,7 @@ the function...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Edimax
 
-#176   2026-12-07 02:30   MEDIUM (score 35)
+#176   2026-12-07 02:30   HIGH (score 50)
 CVE-2026-145770: A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function
 formWlbasic of the file...
 ----------------------------------------------------------------------------------------------------
@@ -6423,7 +6423,7 @@ element is an unknown function...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Edimax
 
-#204   2026-12-07 02:00   MEDIUM (score 35)
+#204   2026-12-07 02:00   HIGH (score 50)
 CVE-2026-145768: A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an
 unknown function of the file...
 ----------------------------------------------------------------------------------------------------
@@ -6760,7 +6760,7 @@ Alleged data breach of reussir[.]fr exposes 3.3M rows via SQL injection authenti
   Screenshot available  true
   Screenshot count      1
 
-#252   2026-12-07 00:04   LOW (score 20)
+#252   2026-12-07 00:04   LOW (score 25)
 Alleged disclosure of critical OS command injection vulnerability in ZKTeco BioTime PRO
 (CVE-2026-118323)
 ----------------------------------------------------------------------------------------------------

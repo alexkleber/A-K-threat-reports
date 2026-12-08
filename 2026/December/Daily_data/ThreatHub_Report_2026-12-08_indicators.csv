@@ -1,0 +1,1011 @@
+type,value,role,incident,category,date,field
+url,hxxps://t[.]me/c/1283513914/25322,post,#1,Data Breach,2026-12-08,published_url
+domain,auspost[.]com[.]au,victim,#1,Data Breach,2026-12-08,victim_site
+url,hxxps://patched[.]to/Thread-hotmail-%E2%9A%A1mail-access-full-private-fresh-365854,post,#2,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#2,Logs,2026-12-08,victim_site
+domain,patched[.]to,forum,#2,Logs,2026-12-08,forum_domain
+url,hxxps://zone-xsec[.]com/mirror/id/990402,post,#3,Defacement,2026-12-08,published_url
+domain,mohnasirudinsaw[.]com,victim,#3,Defacement,2026-12-08,victim_site
+domain,zone-xsec[.]com,forum,#3,Defacement,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-%E2%9C%A8%E2%9A%A1%EF%B8%8FX685-USA-MAIL-ACCESS-MIX%E2%9A%A1%EF%B8%8F%E2%9C%A8-06-12,post,#4,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#4,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/us-texas-roadhouse-orders-data-texasroadhouse-com.228381/,post,#5,Data Breach,2026-12-08,published_url
+domain,texasroadhouse[.]com,victim,#5,Data Breach,2026-12-08,victim_site
+domain,darknetarmy[.]io,forum,#5,Data Breach,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298648/,post,#6,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#6,Vulnerability,2026-12-08,published_url
+url,hxxps://bf[.]st/Thread-If-you-have-an-API-key-come-to-me-to-exchange-it-for-money--203670,post,#7,Accounts,2026-12-08,published_url
+domain,breached[.]hn,forum,#7,Accounts,2026-12-08,forum_domain
+url,hxxps://zone-xsec[.]com/mirror/id/990401,post,#8,Defacement,2026-12-08,published_url
+domain,mdnkenya[.]com,victim,#8,Defacement,2026-12-08,victim_site
+domain,zone-xsec[.]com,forum,#8,Defacement,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Enjo-ai-800GB,post,#9,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#9,Data Breach,2026-12-08,published_url
+domain,enjo[.]ai,victim,#9,Data Breach,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#9,Data Breach,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/israel-iai-and-rafael-modern-air-defense-system-design-data-leaked.229010/,post,#11,Data Leak,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#11,Data Leak,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-looking-poe2-final,post,#12,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#12,Accounts,2026-12-08,forum_domain
+url,hxxps://breached[.]st/threads/enjo-ai-800gb-3m6w0t,post,#13,Defacement,2026-12-08,published_url
+domain,enjo[.]ai,victim,#13,Defacement,2026-12-08,victim_site
+domain,breached[.]st,forum,#13,Defacement,2026-12-08,forum_domain
+domain,app[.]enjo[.]ai,mentioned,#13,Defacement,2026-12-08,content_preview
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298646/,post,#14,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#14,Vulnerability,2026-12-08,published_url
+cve,CVE-2026-146998,vulnerability,#15,Critical CVE,2026-12-08,cve
+cve,CVE-2026-146996,vulnerability,#16,Critical CVE,2026-12-08,cve
+cve,CVE-2026-115666,vulnerability,#17,Critical CVE,2026-12-08,cve
+cve,CVE-2026-115306,vulnerability,#18,Critical CVE,2026-12-08,cve
+cve,CVE-2026-114771,vulnerability,#19,Critical CVE,2026-12-08,cve
+cve,CVE-2026-114765,vulnerability,#20,Critical CVE,2026-12-08,cve
+cve,CVE-2026-114766,vulnerability,#21,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129608,vulnerability,#22,Critical CVE,2026-12-08,cve
+cve,CVE-2026-114748,vulnerability,#23,Critical CVE,2026-12-08,cve
+cve,CVE-2026-114747,vulnerability,#24,Critical CVE,2026-12-08,cve
+cve,CVE-2026-110389,vulnerability,#25,Critical CVE,2026-12-08,cve
+cve,CVE-2026-110388,vulnerability,#26,Critical CVE,2026-12-08,cve
+cve,CVE-2026-107438,vulnerability,#27,Critical CVE,2026-12-08,cve
+cve,CVE-2026-107439,vulnerability,#28,Critical CVE,2026-12-08,cve
+cve,CVE-2026-107440,vulnerability,#29,Critical CVE,2026-12-08,cve
+cve,CVE-2026-110387,vulnerability,#30,Critical CVE,2026-12-08,cve
+cve,CVE-2026-110386,vulnerability,#31,Critical CVE,2026-12-08,cve
+url,hxxps://www[.]blackhatworld[.]com/seo/tg-accounts-for-sale.1864007/,post,#32,Accounts,2026-12-08,published_url
+domain,blackhatworld[.]com,forum,#32,Accounts,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/3-7k-france-mail-access-08-12.229480/,post,#33,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#33,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-NEW-DROP-%E2%9A%A1%EF%B8%8F-ULP-UPDATE-02--2200055,post,#34,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#34,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-3-7K-France-Mail-Access-08-12,post,#35,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#35,Logs,2026-12-08,forum_domain
+url,hxxps://altenens[.]is/threads/3-7k-france-mail-access-08-12.3060867/unread,post,#36,Logs,2026-12-08,published_url
+domain,altenens[.]is,forum,#36,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-file-upload-3-7k-france-mail-access-08-12,post,#37,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#37,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-3-7K-France-Mail-Access-08-12,post,#38,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#38,Logs,2026-12-08,forum_domain
+domain,topsmagnificentgrade[.]com,campaign,#39,Threat Campaign,2026-12-08,indicators
+domain,motherotters[.]com,campaign,#39,Threat Campaign,2026-12-08,indicators
+url,hxxps://xforums[.]st/threads/the-personal-information-of-the-idf-personnel.718920/,post,#40,Vulnerability,2026-12-08,published_url
+domain,xforums[.]st,forum,#40,Vulnerability,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-%E2%9C%A6%E2%9C%A6-log-s-%E2%9C%A6%E2%9C%A6-ulp-logs-pc-%E2%9C%A6%E2%9C%A6-3-85-gb-%E2%9C%A6%E2%9C%A6,post,#41,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#41,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-170-5-1M%E2%9A%A1URL-LOGIN-PASS%E2%9A%A1HIGH-QUALITY,post,#42,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#42,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-170-5-1m%E2%9A%A1url-login-pass%E2%9A%A1high-quality,post,#43,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#43,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/6-8k-japan-hq-valid-mail-access-12-08.229468/,post,#44,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#44,Logs,2026-12-08,forum_domain
+url,hxxps://demonforums[.]net/Thread-6-8K-JAPAN-HQ-Valid-Mail-Access-12-08,post,#45,Logs,2026-12-08,published_url
+domain,demonforums[.]net,forum,#45,Logs,2026-12-08,forum_domain
+url,hxxps://altenens[.]is/threads/6-8k-japan-hq-valid-mail-access-12-08.3060865/unread,post,#46,Logs,2026-12-08,published_url
+domain,altenens[.]is,forum,#46,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-6-8K-JAPAN-HQ-Valid-Mail-Access-12-08,post,#47,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#47,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-file-upload-6-8k-japan-hq-valid-mail-access-12-08,post,#48,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#48,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-6-8K-JAPAN-HQ-Valid-Mail-Access-12-08,post,#49,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#49,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-%E2%9A%A1NEW-HQ-ULP%E2%9A%A1-part-93,post,#50,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#50,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-%E2%9A%A1NEW-HQ-ULP%E2%9A%A1-part-94,post,#51,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#51,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-169-287-1k%E2%9A%A1url-login-pass%E2%9A%A1high-quality,post,#52,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#52,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-169-287-1K%E2%9A%A1URL-LOGIN-PASS%E2%9A%A1HIGH-QUALITY,post,#53,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#53,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-FR-ed-collectivites-fr-%E2%80%94-mairies-%E2%80%94-contacts-maires-notes-internes-RIB-agenc,post,#54,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#54,Data Breach,2026-12-08,published_url
+domain,ed-collectivites[.]fr,victim,#54,Data Breach,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#54,Data Breach,2026-12-08,forum_domain
+url,hxxps://spear[.]st/Thread-Database-FREE-322-682-SAMPLE-POSTEL-KOMDIGI-INDONESIA-ISR-Registrasi-BTS-IPFR-DATABASE-2026,post,#56,Data Breach,2026-12-08,published_url
+domain,postel[.]go[.]id,victim,#56,Data Breach,2026-12-08,victim_site
+domain,spear[.]cx,forum,#56,Data Breach,2026-12-08,forum_domain
+domain,isrcode[.]postel[.]go[.]id,mentioned,#56,Data Breach,2026-12-08,content_preview
+domain,breached[.]st,mentioned,#56,Data Breach,2026-12-08,content_preview
+domain,www.plane.cat,campaign,#58,Threat Campaign,2026-12-08,indicators
+domain,www[.]gokart[.]su,campaign,#58,Threat Campaign,2026-12-08,indicators
+domain,www[.]boatdealers[.]su,campaign,#58,Threat Campaign,2026-12-08,indicators
+domain,nineeleven[.]gokart[.]su,campaign,#58,Threat Campaign,2026-12-08,indicators
+domain,mail[.]gokart[.]su,campaign,#58,Threat Campaign,2026-12-08,indicators
+domain,kieranellison[.]cecilioc2[.]xyz,campaign,#58,Threat Campaign,2026-12-08,indicators
+sha256,f4d312c31b3f1170621721ea7dda0ceb50977bda8f04527cf060f85dda15c513,campaign,#58,Threat Campaign,2026-12-08,indicators
+sha256,b1c2458d22bbb0b7580470d9481654fae096a2bc0e8aab742ba9ac584568094d,campaign,#58,Threat Campaign,2026-12-08,indicators
+sha256,45168bc663329c3b1d883b83a59fe84f08b6e01895c37144ddfa9156bea3eaee,campaign,#58,Threat Campaign,2026-12-08,indicators
+sha1,a0a306957144a541de27fe5ad75c13f9bac7cd0a,campaign,#58,Threat Campaign,2026-12-08,indicators
+sha1,86201bcdbada3511a1ca854d14d2dbc1865b5d1f,campaign,#58,Threat Campaign,2026-12-08,indicators
+sha1,34d14e2af3695c58e58fbc57adc7bd3600dcbd95,campaign,#58,Threat Campaign,2026-12-08,indicators
+md5,e809cec61c29b2c422c5ee9e992af4b3,campaign,#58,Threat Campaign,2026-12-08,indicators
+md5,a3fb133cd7ae3af23706f7c015da39b7,campaign,#58,Threat Campaign,2026-12-08,indicators
+md5,3bddb754d1f94e8004e1c33940a3f1b5,campaign,#58,Threat Campaign,2026-12-08,indicators
+cve,CVE-2026-99362,campaign,#58,Threat Campaign,2026-12-08,indicators
+cve,CVE-2026-132165,campaign,#58,Threat Campaign,2026-12-08,indicators
+cve,CVE-2026-124827,campaign,#58,Threat Campaign,2026-12-08,indicators
+domain,staticpi[.]libdyna[.]com,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,links[.]mtevor[.]com,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,yupin[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,proin[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,myjss[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,metain[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,libdyna[.]com,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,incsr[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,inapi[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,feedpinner[.]com,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,apibrainly[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+domain,addss[.]my[.]id,campaign,#59,Threat Campaign,2026-12-08,indicators
+sha256,706553d734db9b8283c014e12b51c9ff7f1e07b0fe100b0055361161be7cf070,campaign,#59,Threat Campaign,2026-12-08,indicators
+url,hxxps://cracked[.]st/Thread-Email-Pass-50K-Germany-Ultra-HQ-Mail-Access-08-12,post,#60,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#60,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/50k-germany-ultra-hq-mail-access-08-12.229425/,post,#61,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#61,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-file-upload-50k-germany-ultra-hq-mail-access-08-12,post,#62,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#62,Logs,2026-12-08,forum_domain
+url,hxxps://demonforums[.]net/Thread-50K-Germany-Ultra-HQ-Mail-Access-08-12,post,#63,Logs,2026-12-08,published_url
+domain,demonforums[.]net,forum,#63,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-7k-MAIL-ACCESS-MATCH-TARGET-COUNTRY-FRANCE-HQ,post,#64,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#64,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-3-8K-MIX-MAIL-ACCESS-UHQ,post,#65,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#65,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-nova-3-8k-mix-mail-access-uhq,post,#66,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#66,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-nova-x620-reddit-account-uhq-fresh,post,#67,Accounts,2026-12-08,published_url
+domain,reddit[.]com,victim,#67,Accounts,2026-12-08,victim_site
+domain,patched[.]to,forum,#67,Accounts,2026-12-08,forum_domain
+domain,moooooooooooops.cv,campaign,#68,Threat Campaign,2026-12-08,indicators
+url,hxxp://moooooooooooops[.]cv:408/task/hsUsgwgiyqwyudtwdtwytyi,campaign,#68,Threat Campaign,2026-12-08,indicators
+url,hxxp://moooooooooooops[.]cv:408/task/Stealer,campaign,#68,Threat Campaign,2026-12-08,indicators
+url,hxxp://moooooooooooops[.]cv:406,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,fbe791327451906a706547e93c2f84cbec74066e13b8346ba26be334a90a0449,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,f751f29841c0267664091be18ef3c5059d292bf402ec43df19344534c05ec61c,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,f6a61784f174da328a00ce1d1410d0d97dcfdb1145e6176ba3aacdd995e403f2,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,f3206b0edb56ccd4a89d1dc2049544c1c7ddc2399a2a22f3953cbb5de2c9f968,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,f0447d8bd69ea57f527f8643a398e6cb488d1ff70ef16f1bc1185e0cff7261df,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,ef9224aac608010cdf7050034d97f16458b2c35b0ddf7bb52d21665312ae26be,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,e9fb2ab3342534a571ec090db5304db915a54128d47b85ebbb71dbcacf03c66c,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,e5c2b7ca9a05c03517e876ad08f0a10dbfef8344cf9f3eb8ca842864d0702b6c,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d88b9c9ac69a95970b99d5e5c2e02a0a789d7894f0c3aacc98fb181a51aa719e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d84bd03e1eb221377f391d66290f5a30039d5a760e613bb331c6cec0cb78b1ac,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d767e31dfc276f9e370faf220feb867acf7a0b029dea9c6d8a75d02fc4ca3cd2,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d5eedac4f79eaf3af848a6707d50201b2df93faaac1a4d5c6c01d6f67265bceb,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d3100bb47e24794140fe0844ac83d98a9489fd88143a0c74cd7f6defdf1e26a9,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d29c7938d58951b0a67000cb2acaa988e34ff5f9ed8619c4e83f51c3ce83c28d,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,d27b32779ed2833064973c223477006cb26e399c3fd99c6fd28f47566650985e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,cfe0c0f75f5bdbad78b0213324d5f3df13252b3c06f0480682134fcc42bdd5c3,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,cc6e0db658e47e6a0521b463d1fc0649a2e20c0231cd2f04376a2d7428382ba0,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,cc4e522e2a3bfd6cdd9ea95d362e86aa60ae6d7dccf946bcf4a1bbbb1774b43f,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,c938202ede79670c25576090ea0dd3a73174c2955ba5b00feeb8fc7409f7421b,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,c2a758b9f4983b8127f3d9639cbd9e489ba1a644876c3140dc309cd01e8c7ecf,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,c19360cca6435ccca7c9e4bacac539058741a2e32e416f4022b07e7541c2ea7a,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,be5e9d122df369c4f1aea79f15debe90d3e00423d1d7eaae8cd6b190086cc2b1,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b878563fb03cd45b3ab3e55ce3f91f83fe8b170cd861ee7932bfcc49802183c7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b7cef99305d6eb03c4a3aebecb2baeb041136423b6d095500ebdded293f5e86b,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b5bc97991302ab9d62d2c3e48fd42991644608775cab4a49a7af48ea746a40b7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b59f92f38089dcf42f61ea152a976f8a4dea657a73146ace21d20ca5cd28f8a4,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b26653fd4e21f660603d13e2f396a2fc46762ecb287ec4caca616302beb70064,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b22f0afdf1882cafcd799443a8a8d32a769e87a7e42bc85feb8d6d78da621791,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,b092e2cb408110e7243e58e7b7628312f2e542949a52e0f49c2fae2db50ea0a7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,ad6c77df6a37f5be8c385d0da8e93717b891313359649a77bc93808fd30612a1,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,ad21a947eba6a25ad51b80859d9adfb6df651fa92ca037f434d1dd78a1ccf9da,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,ac0426ed3edaed073a62e6f213c0647f348d989d9647adf42e68d01e068b0c04,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,aa64424af66c313048a5a3e4b6ab105cc68a1e18838e2716ba3daaee9da390af,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,a9ed9e37053c1170796980bc8a8e805c4eb2662bfab9d2164f1b8bb512523266,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,a6fc1a84edd11f992c16186a915326fb19633476497d34d3522aacab810c8832,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,a645f2025939ae10547d194da3005b98b4980be6a8467132a7f7c5ce4664edd7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,a3c8664b606c5d5d0114114179119e70457c4eec6642515c796a30d9ab2bebcc,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,a368b2b15d11b59e0537872a7bed1d1e8991eeb8ba8a2937664a024f12564c03,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,9e8c935a07e2b44325339100d40228af27398d95b7b35e818ccb37ccc8fb41e7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,9d6c01045e1c9fc123b8d1a1060fe35b51fe773a8d65e37aa73ff4f793ee4c6b,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,9cfbc29f6d8e2487da7a477186963b8c1074b506e1251902c00b87f027af6b3a,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,9c177c151da26eb72cf5cbb495d75311a8d3e42faf4f389d7ed5ff45708ff013,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,9ac14d2c214749719b47207e881b7a94e7167604a566c902cf2b528c515017c2,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,98f2eec56677b84eb8a641e8430626f2b0e59d36a2c2874df8bb97c896e98e19,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,976c740f703980a51fd76ed75e0105fe576766626420710eb5a1af2513d09095,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,8b6bbd9a930a2f0794764eba447469d9112b9867531ea91c5d7b6b5b935cf017,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,8b4b9105dffd62f39a4aa0b25976750e89c58fad5a9951122043681500d10208,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,8b158d636df7198cce7fd3f687edbed63723261d49c79c8ac50d989594b90be0,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,88dd7e842e6fca34d9cba6d10f6704a4c02b31881468fb13cc7a420c30e0cb9c,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,8619d3f616e4661583e8f8180ac43a88b52e24570d77dd70e7ee1e9775e01d36,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,83923ae73da008cd76e3691a1c69e8214651c9cf43e2eee556f6226ca7df751b,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,81a46d1439ffe5fc7aae0dddbc3c94bea0f877055c5250f0c3d591cbd7a413a7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7e4b9e85b4e58e4a9f035956ea65635fa552b6fc12400852a11b091f7e471bfe,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7ddf19248b5808b3b94172e4007c5eb1b139a7d2d3c46c6d0e1a0b1e515c5b67,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7b9c525b55605cea892da8de4fb4288e7f3d877382d625799c5db8baf35aff80,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7abd8d43a41ee46a653ee791f0507e670908b84924e6eda0d653c1ab6dd57ff1,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7ab99f2399ce601ddfe24a3efcc4e9db9e86c0000128068d71cba0f11b628683,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7a8de231ab8c515318f1d3f92603f928a436e735751edbb8ccfb759634d52612,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,77e6c6339bcc95c02cbce2f4f7b2f6ee3396d24f5f28839813f31e14c33c7d2a,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,77780b49bd65fcebdc66b06cb5dbfb9605ef4755d56a9b23a26a756ab9bcddf5,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,772a397869400c874522d7c614082b0961b84f6676ca74fdd106f116d27eda82,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,750e3f807449dcd4109e959f2e22afabe73e46462490bb69b4bfad775e56350f,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,72c2cdb053bcb9f3527b10d86a313e811d77a24c8ded865d5b1aeb0dc5050413,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,71e0abab79a75ded4f450aef380b34b2ae6f4b64e39551ca0cf912cf3508a197,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,7177f1a9abeb34e6e51e6f7a874084f80758d1683a12b64dbb6425737d6af388,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,710bb7699e2522aa84e091d437890958ac67b6d366042788924977e5e0fb0d4f,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,6eea8fadf8289a2b1c8a780ddfcfe073c6d687f7b78a52d8927082dc0c84ce3e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,6ca57a7e7c181fcd1df8e40ae207e0e8c3486264d04437447e882d67421051fc,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,6b9522cc0adc16ccff030f63c42366beb9f73cc5b9b55e9189575ef1cb243d2e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,66fd623398b7d808cdb40d78464254d21e064e2c7c94e7296e6f5d6be31e4b74,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,66ce43db320eea7c02baab1da98a5c82016cf87d57dc971ccae4171a2b076ea7,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,66842b05970e3fec6af15ecd35a5be488bdbf3ce9658c51c9b329acc89bc2eee,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,65347cfd72b63298ce0c9fc170280659055a908a87abec419546bdbf160f6f81,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,652c6b4ced23538e9ac7719086b952e30d587cf3418224944b6aa741f66f1541,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,60fe35cc4c8c98b0b80e1ca9e0b6e65f5756ce9ce4cc8b5600b5a2e0e83e6b97,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5f87e336a4b6fd631787785e4303fde0b8df154fedcd7a4041d03a8428ffe8dc,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5e19119b124111055610e3f20f9d8f135eb320bda3644b70a6afb6d0af6863fd,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5e006f4c94ea3db7f153cbfe598002046b2f0b994b1e68b8b1a618deae2429a5,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5c5567eef853fdf71d80499b477fe120acf47a0dc880fb0be85da45df23ffaf3,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5ab843c155abef949db19ddeda00f0ee57a4533e0d52d7e09124ee1f40376831,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,595ec409ec9fa54b21c38fd313bb7047806c3b56f570eb9a0018b1012c1eeaac,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,58b98670945377b205cb9dffab1c5c8c07965d99e175cd9d37812b795e363064,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5779bfc6ddbe8348f1cccbad54af4f2295cd08efad4f725b97fd515b3a64dce6,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,57568f24c84e09719903fb17a623f28c38c2f684894265192a69559cb3ca7a75,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,551f7d73f4a8ab0cd921a71b497bc88e6e5a741da5e2e8c5d0aa650f417ce1de,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,548bf4f4baf538e7edab61afa5d56aa0e7fd1b55c23dae3b0670b1a9a66d6a53,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,5449177f9bf4544a3601dbd6f31842dd4902a8ff504f561165b5c69a9fbbddc8,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,54147b27d3515e30d18635f71ce8df87a4c07fa3c1ff46070625d7a2e2dd0166,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,51ce526f8ed32d2cbf78738416902f281a50f9c67816935009370e69d7ca4355,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,51b0819969df01e1351187b24f5813f2ea2e9709dee8cba7bea20f39623d23c3,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,518be78f111b4d27329b574a8521d1576accb826b16275b33053cd11ba2d6fbc,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,510fb20178835cd8d242c07508f3bde5023121559a7d1b68fa5f08f253f1b480,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,50bcc019114ece4c2222f409c3726c01ac175bb86e419acab80c0437f4754d9d,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4fab6158264bd47b383d70960e9c2c9f29eaa4dbbe7ee9f76c18db819a52b1ce,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4ebdf9db8af7dfa254fc980ab963a80846e9008fcb32e860098641f3e6251753,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4bfa44ea08fd849f9928d6077c1d45d76e995ef5c751e23407a52ff0f78e95b4,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4bcb674ad64f9eeadc767459a759005575acdbfa943693c3e151b6f0b182bb13,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4ba60b885809ebbc355eb9c1598b0415fe0be2ba159c91655ba5b7866aa91a3e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4ad6214110643f75721b9ef7e117884511dd0b08b78fc4fd934d9cc8cc772732,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,4a7b93c44f70ef350ebc3e45ef4b35357a520c66f66d0466edb0c77749dee5af,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,48ede1b3363d6643ffa285bed8b549711137f940722526c0ebab0b607f8c7b3e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,48a2964dafd7a8a329ca64868583b15c4164ab4694cfaac215ae4972f115b973,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,428aa4f91c1f865c155017a1eef44c2e93f203fb26a97720da08d54609c887a0,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,425166e057cec2ec443763d2a02831bc1398cfaa6cb2960499c86986f31f3a23,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,42068f609b393d76bf79fe4e04c82ec90273c1737d3bad7dccdb73eb82c95f0e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,41187a62155517dc59cf367a2f7c5cb962987ce64bc9242d572fa909ccba531e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,3f2a3567ab79c9965ab83a88c5bd5945c96a4738cb143fcf4d817cab05ff7959,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,3e9dcd43ff7965f9fdbf5da6af4c78cf7e52a1e9c527b5d59f0294b011b1d51c,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,3c3717a6fd38426bf0d1c3ffa0dbb515f6ffc761f7cf2a747c4997c09b540a89,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,339bc437da81a4c2936c8ea1127733d789dc9a93bcad9ec21c1c6878ae03ffbf,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,32c6eb367326f8771fbf717bae7660f3d3a0717c1e0331828644f3a816546aa8,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,2e97f5d949fd98b54a6914adbf4f265afca6d4ffd11f29f8a24504a6b2c6ad9b,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,26c35be0041cb6cef67c0f94f439c2ed98397c9da2451967f6273a3f5e6ada3a,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,2586faec612115e40d5a06c6a23b796a592227c3ad0e144b3069d9508a2480a2,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,249e546f7eab81d12b02a58aa2647600f942aa3065d4c0b5224677e56da8762e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,24166ea6948accb41356a4290ed444cefd3330107b2c36ce4a45a504374ef7d6,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,20331f61ad600f193b8adf21f87caef040b305c24745ef2eff9f567e1ee19439,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,1f45d183408c5e1111609f4cc68a331e59fd24714af16559f9a0cf78dcb69d18,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,1f39991eb5624adc2433549fa2c5acb56dd3673dbe9ae6c12226843a7a66cc23,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,1f068f4607d058cd68ba7c444a8a323aab5568688976fcd25f85019aac9f4313,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,1c4d92a331613a57ac7aceea9980a86edf4605eb4031dc93703b4a423783df3e,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,1be48afbef933872292c3ef2094f46af2bff41c79ad7307e2a5b6338dd68950b,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,183feee94332758847c7599fc11623becd97ac41d35e0c794a907330e4b3e61a,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,17a96e7667bf2cdd25f1b10f7c2c5dc66d4ba22bdc519eb33201105cdd10dbd8,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,13b55d1c90afb4e666b09e065459cb6fc4f9cc377da2efd2671d2b27f9554501,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,10c96ad20f96420112772c4f27b070e612bbeceba0145a9bf89b41c7662df283,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,0fd696377765b4127c5a259bbc782835b1492e004c477971c376fde83f2da56d,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,094a99e2500872ca250f3fab599eed49a9b549f75cf0c98bac59a8fc3e5a22a9,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,06cb3ea3afcd7fd04b5875c9b1b690ba4b21e9dee27873db39ccafb3c39df744,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,069f45ef5f0a5cbff4913d010e552428ec4b748ae5d7b80a3cac9d12548b6b38,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha256,00f16578d0861d4ab2b2670da565300339ff5b2ecb4af4b8ca4a035a91f79090,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,ef3eb29a8c26cac87166b915dbc12cdaf59bc353,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,c00e7b488cfb5545e87aa3554ec0ea2b54b846ac,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,8330c2b5890342a3d7a6b90ada3b151e9e8e2374,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,65e7c633d8379100b66411a57994d9b6ad75bbb0,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,3ce3ff109c78fd5ca8c68b6ce0e9df32c47e9c7f,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,22710866b8601e40231a3c15a3799b349ed7fcc6,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,1159ebd88c5f01ded940904ab1e9c43a2ed9552a,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,07322ff9614f04f30d9e4dbded10e428f14ad325,campaign,#68,Threat Campaign,2026-12-08,indicators
+sha1,0233fbd811f393bc18bdabab1f515698523f0d4d,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,ec2911b0f43fdaaf9445e393e23df70c,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,eaf076cc15a3e247fbba3687817919dd,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,e28e90c9b6ace1ea0f4e54f304f62497,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,dd217d5909829608ec50e588cb09741f,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,c08dd37827930a765349a56b066f727a,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,b00b1b2755b69e3fe698e052db56b189,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,8ef73520e5e42f4419f731430f9599fc,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,88d94d58f74fe8fac77cebede0ea9e6f,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,694a10f92efdb5ba9c32ad08fff67a41,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,6671782ea025d704c54daead9b5e118e,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,3251aa5755006963048b3806fe31d71d,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,30b2e4bf1ebd6a403710fc6302d17a2f,campaign,#68,Threat Campaign,2026-12-08,indicators
+md5,19d2024fa6ed995cf7ee61cf38dc82a6,campaign,#68,Threat Campaign,2026-12-08,indicators
+url,hxxps://patched[.]to/Thread-nova-x40-vultr-com-account-uhq,post,#69,Accounts,2026-12-08,published_url
+domain,vultr[.]com,victim,#69,Accounts,2026-12-08,victim_site
+domain,patched[.]to,forum,#69,Accounts,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298643/,post,#70,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#70,Vulnerability,2026-12-08,published_url
+url,hxxps://cracked[.]st/Thread-NEW-DROP-%E2%9A%A1%EF%B8%8F-ULP-UPDATE-01--2200014,post,#71,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#71,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-FR-Services-Telecom-Database-Leaked-Download,post,#72,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#72,Data Breach,2026-12-08,published_url
+domain,servicestelecom[.]fr,victim,#72,Data Breach,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#72,Data Breach,2026-12-08,forum_domain
+domain,savantcare[.]com,victim,#73,Ransomware,2026-12-08,victim_site
+domain,ovlg[.]com,mentioned,#73,Ransomware,2026-12-08,description
+domain,grmtech[.]com,mentioned,#73,Ransomware,2026-12-08,description
+domain,forumandlex[.]com,mentioned,#73,Ransomware,2026-12-08,description
+domain,oakviewdebtrelief[.]com,mentioned,#73,Ransomware,2026-12-08,description
+url,hxxps://bf[.]st/Thread-SELLING-6-9K-Sri-Lanka-Jaffna-retail-customers-phones-full-addresses-purchase,post,#74,Data Leak,2026-12-08,published_url
+domain,dump.sql,victim,#74,Data Leak,2026-12-08,victim_site
+domain,breached[.]hn,forum,#74,Data Leak,2026-12-08,forum_domain
+url,hxxps://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/54f34b62b0b17079ba49/?context=a8e3d520d7be8d2adb#c-a8e3d520d7be8d2adb,post,#75,Phishing,2026-12-08,published_url
+onion,dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion,post,#75,Phishing,2026-12-08,published_url
+url,hxxps://patched[.]to/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-365808,post,#77,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#77,Logs,2026-12-08,forum_domain
+cve,CVE-2026-120164,vulnerability,#78,Critical CVE,2026-12-08,cve
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Virginia-court-cases-different-years-270-csv-files,post,#79,Malware,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#79,Malware,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#79,Malware,2026-12-08,forum_domain
+domain,gofile[.]io,mentioned,#79,Malware,2026-12-08,content_preview
+url,hxxps://oguser[.]com/Thread-CHEAPEST-POKEMON-S-SEMIS,post,#80,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#80,Accounts,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-henri,post,#81,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#81,Accounts,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298639/,post,#82,Logs,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#82,Logs,2026-12-08,published_url
+url,hxxps://oguser[.]com/Thread-cheap-XBOX-GT,post,#83,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#83,Accounts,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-Looking-for-Polymarket-com-data,post,#84,Data Breach,2026-12-08,published_url
+domain,polymarket[.]com,victim,#84,Data Breach,2026-12-08,victim_site
+domain,breached[.]hn,forum,#84,Data Breach,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-COLLECTION-Tech-Book-Bundle-Cybersecurity,post,#85,Malware,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#85,Malware,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#85,Malware,2026-12-08,forum_domain
+url,hxxp://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd[.]onion/posts/26482f5d-26a4-4f0e-b360-2c447c8fdba2,leak site,#86,Ransomware,2026-12-08,claim_url
+onion,payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd[.]onion,leak site,#86,Ransomware,2026-12-08,claim_url
+domain,saati[.]com,victim,#86,Ransomware,2026-12-08,victim_site
+url,hxxp://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd[.]onion/posts/fc472ba9-159b-4942-8be3-e6a4ec31439a,leak site,#87,Ransomware,2026-12-08,claim_url
+onion,payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd[.]onion,leak site,#87,Ransomware,2026-12-08,claim_url
+domain,cecon[.]de,victim,#87,Ransomware,2026-12-08,victim_site
+url,hxxp://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd[.]onion/posts/819553b4-661d-4c59-b7e5-e6cb833f69be,leak site,#88,Ransomware,2026-12-08,claim_url
+onion,payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd[.]onion,leak site,#88,Ransomware,2026-12-08,claim_url
+domain,haecker-plan[.]de,victim,#88,Ransomware,2026-12-08,victim_site
+url,hxxps://patched[.]to/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-365802,post,#89,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#89,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-SOURCE-CODE-Source-Brazilian-CIAF-ERP-Saas-Main-Website-Admin-Panel-Databases-FullCode,post,#90,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#90,Data Leak,2026-12-08,published_url
+domain,ciaf[.]com[.]br,victim,#90,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#90,Data Leak,2026-12-08,forum_domain
+email,nfe@ciaf[.]com[.]br,mentioned,#90,Data Leak,2026-12-08,content_preview
+domain,mailu[.]ciaf[.]com[.]br,mentioned,#90,Data Leak,2026-12-08,content_preview
+domain,ciafonline[.]com[.]br,mentioned,#90,Data Leak,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/lybyan-moh-gov-ly-ministry-of-health-lybyan.718908/,post,#91,Data Breach,2026-12-08,published_url
+domain,moh[.]gov[.]ly,victim,#91,Data Breach,2026-12-08,victim_site
+domain,xforums[.]st,forum,#91,Data Breach,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-CLOUD-%E2%9C%A6%E2%9C%A6-LOG-S-%E2%9C%A6%E2%9C%A6-ULP-LOGS-PC-%E2%9C%A6%E2%9C%A6-3-85-GB-%E2%9C%A6%E2%9C%A6,post,#92,Logs,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#92,Logs,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#92,Logs,2026-12-08,forum_domain
+url,hxxps://demonforums[.]net/Thread-Request-%E2%9C%A6%E2%9C%A6-LOG-S-%E2%9C%A6%E2%9C%A6-ULP-LOGS-PC-%E2%9C%A6%E2%9C%A6-3-85-GB-%E2%9C%A6%E2%9C%A6,post,#93,Logs,2026-12-08,published_url
+domain,demonforums[.]net,forum,#93,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9C%A6%E2%9C%A6-LOG-S-%E2%9C%A6%E2%9C%A6-ULP-LOGS-PC-%E2%9C%A6%E2%9C%A6-3-85-GB-%E2%9C%A6%E2%9C%A6,post,#94,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#94,Logs,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-CLOUD-%E2%9C%A6%E2%9C%A6-LOG-S-%E2%9C%A6%E2%9C%A6-ULP-LOGS-PC-%E2%9C%A6%E2%9C%A6-3-85-GB-%E2%9C%A6%E2%9C%A6,post,#95,Logs,2026-12-08,published_url
+domain,breached[.]hn,forum,#95,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/mnit-jaipur-indian-database-leaked-100k-rows-students-teachers-other-staff-by-evil-markhors.718904/,post,#96,Data Leak,2026-12-08,published_url
+domain,mnit[.]ac[.]in,victim,#96,Data Leak,2026-12-08,victim_site
+domain,xforums[.]st,forum,#96,Data Leak,2026-12-08,forum_domain
+url,hxxps://t[.]me/c/1283513914/25315,post,#97,Data Breach,2026-12-08,published_url
+domain,payco[.]com,victim,#97,Data Breach,2026-12-08,victim_site
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298638/,post,#98,Accounts,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#98,Accounts,2026-12-08,published_url
+url,hxxps://patched[.]to/Thread-%E2%9C%A8%E2%9A%A1%EF%B8%8Fx685-usa-mail-access-mix%E2%9A%A1%EF%B8%8F%E2%9C%A8-06-12-365796,post,#99,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#99,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-%E2%9C%A8%E2%9A%A1%EF%B8%8Fx908-hotmail-mail-access%E2%9A%A1%EF%B8%8F%E2%9C%A8-06-12,post,#100,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#100,Logs,2026-12-08,victim_site
+domain,patched[.]to,forum,#100,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-MAYA-OS,post,#101,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#101,Data Leak,2026-12-08,published_url
+domain,postimg[.]cc,victim,#101,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#101,Data Leak,2026-12-08,forum_domain
+cve,CVE-2026-109865,vulnerability,#102,Critical CVE,2026-12-08,cve
+url,"hxxp://lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid[.]onion#SPG International, LLC",leak site,#103,Ransomware,2026-12-08,claim_url
+onion,lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid[.]onion,leak site,#103,Ransomware,2026-12-08,claim_url
+domain,spgusa[.]com,victim,#103,Ransomware,2026-12-08,victim_site
+cve,CVE-2026-107473,vulnerability,#104,Critical CVE,2026-12-08,cve
+url,hxxp://lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid[.]onion#TOUCHMARK,leak site,#105,Ransomware,2026-12-08,claim_url
+onion,lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid[.]onion,leak site,#105,Ransomware,2026-12-08,claim_url
+domain,touchmark[.]net,victim,#105,Ransomware,2026-12-08,victim_site
+url,hxxp://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid[.]onion/volume/0/familywall/,leak site,#106,Ransomware,2026-12-08,claim_url
+onion,kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid[.]onion,leak site,#106,Ransomware,2026-12-08,claim_url
+domain,familywall[.]com,victim,#106,Ransomware,2026-12-08,victim_site
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-I-have-no-idea-where-I-got-this-crazy-shit-lol,post,#107,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#107,Data Leak,2026-12-08,published_url
+domain,crime.rar,victim,#107,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#107,Data Leak,2026-12-08,forum_domain
+url,hxxps://zone-xsec[.]com/mirror/id/990398,post,#108,Defacement,2026-12-08,published_url
+domain,blackcommunityspeak[.]com,victim,#108,Defacement,2026-12-08,victim_site
+domain,zone-xsec[.]com,forum,#108,Defacement,2026-12-08,forum_domain
+domain,www[.]blackcommunityspeak[.]com,mentioned,#108,Defacement,2026-12-08,content_preview
+cve,CVE-2026-129572,vulnerability,#109,Critical CVE,2026-12-08,cve
+url,hxxps://zone-xsec[.]com/mirror/id/990397,post,#110,Defacement,2026-12-08,published_url
+domain,mtfk[.]my,victim,#110,Defacement,2026-12-08,victim_site
+domain,zone-xsec[.]com,forum,#110,Defacement,2026-12-08,forum_domain
+cve,CVE-2026-129565,vulnerability,#111,Critical CVE,2026-12-08,cve
+url,hxxps://zone-xsec[.]com/mirror/id/990396,post,#112,Defacement,2026-12-08,published_url
+domain,tskydesign[.]com,victim,#112,Defacement,2026-12-08,victim_site
+domain,zone-xsec[.]com,forum,#112,Defacement,2026-12-08,forum_domain
+ip,202[.]129[.]205[.]27,mentioned,#112,Defacement,2026-12-08,content_preview
+cve,CVE-2026-107475,vulnerability,#113,Critical CVE,2026-12-08,cve
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298625/,post,#114,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#114,Vulnerability,2026-12-08,published_url
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298637/,post,#115,Accounts,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#115,Accounts,2026-12-08,published_url
+domain,crypto[.]com,mentioned,#115,Accounts,2026-12-08,title
+cve,CVE-2026-115659,vulnerability,#116,Critical CVE,2026-12-08,cve
+url,hxxps://t[.]me/c/1283513914/25314,post,#117,Cyber Attack,2026-12-08,published_url
+domain,state[.]gov,victim,#117,Cyber Attack,2026-12-08,victim_site
+url,hxxps://patched[.]to/Thread-hotmail-%E2%9A%A1mail-access-full-private-fresh-365792,post,#118,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#118,Logs,2026-12-08,victim_site
+domain,patched[.]to,forum,#118,Logs,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298606/,post,#119,Accounts,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#119,Accounts,2026-12-08,published_url
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Old-2018-San-Antonio-BEXAR-COUNTY-CRIMINAL-JUSTICE-Court-records,post,#120,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#120,Data Leak,2026-12-08,published_url
+domain,birthdays.rar,victim,#120,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#120,Data Leak,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-TH-Sisaket-Provincial-Police-Database,post,#121,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#121,Data Breach,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#121,Data Breach,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-TH-Sisaket-Provincial-Police-Database,post,#122,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#122,Data Breach,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#122,Data Breach,2026-12-08,forum_domain
+cve,CVE-2026-129573,vulnerability,#123,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129571,vulnerability,#124,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129570,vulnerability,#125,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129569,vulnerability,#126,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129568,vulnerability,#127,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129567,vulnerability,#128,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129566,vulnerability,#129,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129562,vulnerability,#130,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129561,vulnerability,#131,Critical CVE,2026-12-08,cve
+url,hxxps://crackingx[.]com/threads/108451/,post,#132,Accounts,2026-12-08,published_url
+domain,crackingx[.]com,forum,#132,Accounts,2026-12-08,forum_domain
+cve,CVE-2026-129560,vulnerability,#133,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129559,vulnerability,#134,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129558,vulnerability,#135,Critical CVE,2026-12-08,cve
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298636/,post,#136,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#136,Vulnerability,2026-12-08,published_url
+cve,CVE-2026-129563,vulnerability,#137,Critical CVE,2026-12-08,cve
+cve,CVE-2026-129564,vulnerability,#138,Critical CVE,2026-12-08,cve
+url,hxxps://xss[.]mx/threads/150256/,post,#139,Logs,2026-12-08,published_url
+domain,xss[.]is,forum,#139,Logs,2026-12-08,forum_domain
+domain,openai[.]com,mentioned,#139,Logs,2026-12-08,content_preview
+domain,anthropic[.]com,mentioned,#139,Logs,2026-12-08,content_preview
+domain,portal[.]azure[.]com,mentioned,#139,Logs,2026-12-08,content_preview
+domain,aws[.]amazon[.]com,mentioned,#139,Logs,2026-12-08,content_preview
+url,hxxps://oguser[.]com/Thread-LF-DARK-TAG-BUDGET-1k,post,#140,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#140,Accounts,2026-12-08,forum_domain
+url,hxxps://xss[.]mx/threads/150255/,post,#141,Accounts,2026-12-08,published_url
+domain,xss[.]is,forum,#141,Accounts,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-365787,post,#142,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#142,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-X1116-MIX-MAIL-ACCESS-FRESH-HQ,post,#143,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#143,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-nova-x1116-mix-mail-access-fresh-hq,post,#144,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#144,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-4-2K-MIX-MAIL-ACCESS-HITS,post,#145,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#145,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-nova-4-2k-mix-mail-access-hit,post,#146,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#146,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-nova-x244-fedex-account-data-hq,post,#147,Data Leak,2026-12-08,published_url
+domain,fedex[.]com,victim,#147,Data Leak,2026-12-08,victim_site
+domain,patched[.]to,forum,#147,Data Leak,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-Release-Supreme-Validator-v1-0-Ebay-Netflix-PayPal-Amazon,post,#148,Data Breach,2026-12-08,published_url
+domain,leakforum[.]io,forum,#148,Data Breach,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-Israel-IAI-and-Rafael-Modern-Air-Defense-System-Design-Data-Leaked,post,#149,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#149,Data Leak,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#149,Data Leak,2026-12-08,forum_domain
+cve,CVE-2026-145737,vulnerability,#150,Critical CVE,2026-12-08,cve
+url,hxxps://leakforum[.]io/Thread-Leak-17-578-Private-FA-Good-Line-Fresh-2026-Mail-Pass,post,#151,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#151,Logs,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298635/,post,#152,Accounts,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#152,Accounts,2026-12-08,published_url
+url,hxxps://patched[.]to/Thread-nova-450k-ulp-logs-one-hand-hq,post,#153,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#153,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-2019-Condo-com,post,#154,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#154,Data Leak,2026-12-08,published_url
+domain,condo[.]com,victim,#154,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#154,Data Leak,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-2019-Comodo-Forums,post,#155,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#155,Data Leak,2026-12-08,published_url
+domain,comodo[.]com,victim,#155,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#155,Data Leak,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Other-450K-ULP-LOGS-FRESH-ONE-HAND,post,#156,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#156,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-br-9gd5l2qxkngaqn8cztoiuek78zjwab5qtt-2026-12-03t59_5_20.718803/,post,#157,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#157,Logs,2026-12-08,forum_domain
+ip,189[.]26[.]33[.]139,mentioned,#157,Logs,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-no-3xpj5dzdn69yif6mffqxtmfb0wo1bun3af-2026-12-03t73_18_39.718804/,post,#158,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#158,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-nova-3-5m-ulp-logs-hq,post,#159,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#159,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Other-3-5M-ULP-LOGS-HQ,post,#160,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#160,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-bd-9jmvf6jorow8pkf0kl3mz3t95a8iijl2ou-2026-12-03t66_20_19.718805/,post,#161,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#161,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ae-gmkgyed7n4mfyn0k1odz7l4ppqjnbjucco-2026-12-03t55_56_14.718806/,post,#162,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#162,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-bd-j56a3c7ybj6dkie0s7dcyg8lziqpx80n9j-2026-12-03t44_7_8.718807/,post,#163,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#163,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-eg-i36pwh6w0ie6z75kc12ntd388un826dfue-2026-12-03t13_29_50.718808/,post,#164,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#164,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ly-obikwzrjw5trszifse2ef3337jwh0m7nkm-2026-12-03t34_48_9.718809/,post,#165,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#165,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-hotmail-%E2%9A%A1mail-access-full-private-fresh-365775,post,#166,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#166,Logs,2026-12-08,victim_site
+domain,patched[.]to,forum,#166,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-id-vtb39efldkkl613ss17oef2szzmjot0kbp-2026-12-03t49_39_5.718810/,post,#167,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#167,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-RetroCrush-TV-243k-Users,post,#168,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#168,Data Leak,2026-12-08,published_url
+domain,retrocrush[.]tv,victim,#168,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#168,Data Leak,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-mx-4y3bsqi7r403f48us6qhi5cxui785jzmuy-2026-12-03t59_6_31.718811/,post,#169,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#169,Logs,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-Selling-discord-s--1325880,post,#170,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#170,Accounts,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-tz-h3ithai7bpy5270zwa8ta38lrqod9j5v1u-2026-12-03t41_40_19.718812/,post,#171,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#171,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pe-em3p49gnyuoaxi63jg62hrqlxr7h85g47u-2026-12-03t53_52_21.718813/,post,#172,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#172,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-id-wuu0balt2h73hw8h3si0z4j31lk2q3p8mn-2026-12-03t5_27_34.718814/,post,#173,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#173,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-j7vf73e4nzla891w2zwwm5xpwcegukc9p0-2026-12-03t25_33_19.718815/,post,#174,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#174,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-cj2py0ugjj1ciqpka5zmnvczp5eurua0ih-2026-12-03t55_25_12.718816/,post,#175,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#175,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-m7o9xzr2sezbgquwx3sf79bhid5i9zmzjk-2026-12-03t95_8_37.718817/,post,#176,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#176,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-zvpi2sqw2y1c9tp0nb6t0m60yingtplesm-2026-12-03t27_41_43.718818/,post,#177,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#177,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Other-PAID-FRESH-U-L-P-LEAK-27,post,#178,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#178,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-br-wgyiiviw5iq475mpowoepif6vz3nzkrwbk-2026-12-03t30_37_31.718819/,post,#179,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#179,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-mx-6a1vq2q24w6bfrchtu8ut8kgxlrj302v7s-2026-12-03t15_31_4.718820/,post,#180,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#180,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Leaks-Contributors-FR-30K-UNIV-BREST-FR,post,#181,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#181,Data Leak,2026-12-08,published_url
+domain,univ-brest[.]fr,victim,#181,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#181,Data Leak,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Leaks-Contributors-FR-101K-EDUCAGRI-FR,post,#182,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#182,Data Leak,2026-12-08,published_url
+domain,educagri[.]fr,victim,#182,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#182,Data Leak,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ma-wm1ynr3nasvvor5g5q6vmbek9dlnafbzu8-2026-12-03t92_34_34.718821/,post,#183,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#183,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ro-wbvmwmvig7kmskqrilmxzmn6v4erbolu4n-2026-12-03t24_49_22.718822/,post,#184,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#184,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-es-sl9tfbpwkv6c68kjsjd3v3eoattydf7306-2026-12-03t73_13_41.718753/,post,#185,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#185,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-fr-f0cyqccvk0dilkrm9z3u48lrridhz9mug4-2026-12-03t80_33_40.718754/,post,#186,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#186,Logs,2026-12-08,forum_domain
+ip,1[.]3[.]210[.]0,mentioned,#186,Logs,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pk-aw1rdp501pvszlfubswi3uiais2lalajd9-2026-12-03t5_4_29.718755/,post,#187,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#187,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-v6iy1k00uhairynylxx166h98kk2succ35-2026-12-03t2_20_25.718756/,post,#188,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#188,Logs,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-%E2%9D%A4%EF%B8%8E-9-3C-ROOT-USERNAMES-%E2%9D%A4%EF%B8%8E-10-USERNAMES-SOLD-SO-FAR,post,#189,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#189,Accounts,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pk-k9b2mqhrfbxs9tq9khl7incydasiubkhlv-2026-12-03t12_46_2.718757/,post,#190,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#190,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-vn-ln3jz6199ay64k3w33tvp6fu0aiqvgabmj-2026-12-03t82_31_52.718758/,post,#191,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#191,Logs,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-%E2%9D%A4%EF%B8%8E-10-3C-ROOT-USERNAMES-%E2%9D%A4%EF%B8%8E,post,#192,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#192,Accounts,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-hr-kcldrysoqg2ohyvm7uuqp3ubdfevq2ly1u-2026-12-03t1_56_56.718759/,post,#193,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#193,Logs,2026-12-08,forum_domain
+ip,160[.]187[.]147[.]119,campaign,#194,Threat Campaign,2026-12-08,indicators
+ip,124[.]46[.]130[.]180,campaign,#194,Threat Campaign,2026-12-08,indicators
+ip,103[.]77[.]242[.]187,campaign,#194,Threat Campaign,2026-12-08,indicators
+ip,103[.]65[.]234[.]235,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,fc2d46b472354eeae5fa0731355b22e7a3e13b1bcaccf3a1af0b892e7b6950c3,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,9dd4fee647b62d02ade742ee453f80d6ea8fadbbcdcb56991e332f417960c98e,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,7da540e25c30aa36d1c5187547c9c7b1cfd44f8c1aa09d1db6816b3f45167a5b,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,7964a27511ee4d0c4ffe1921f59e9129be31caddef21bf0aa37d004c64936b2c,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,72676932ca5fb1bfdf74b265479d16be53adb5f0a7e5798916da48c9fa2653a3,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,71a926da2998ea4052aafaf5a933858b193eae21c7a1d705ad4c233a827a1e39,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,6502bf0b73202c633b82513e13fa9654f8c5ac14a3b20aced73aaa437175b653,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,50e2e8c73fb0329ac0ce26796fadff7d0270e419680ead7b66a729bc4ae36e11,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,4b0ce33807da81f69dccb8d4c58456d3990b9fa5ee7c9a5c617e9880883c6d41,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,39479e33254781c0716f4a205676986d8c6242fa6e7846d31a8f3b75ea4f365a,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,322353355ad6d3adfc486ad268a630a6d160882c0ab2e76ea35a3907d4fab513,campaign,#194,Threat Campaign,2026-12-08,indicators
+sha256,0f40af41fed8afa2cdf929137feda6adc693d1a7c48cd44396bde3a3130e46a8,campaign,#194,Threat Campaign,2026-12-08,indicators
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-tz-j8acc9pbufp5dm6e8m7r3ly6vccymfshnl-2026-12-03t37_36_33.718760/,post,#195,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#195,Logs,2026-12-08,forum_domain
+url,hxxps://spear[.]st/Thread-Database-DEXTER-Corp-Private-URL-LOG-PASS-Cloud,post,#196,Logs,2026-12-08,published_url
+domain,spear[.]cx,forum,#196,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-gb-mek6q7n83fybitjrwaynjcqihna5rtu0io-2026-12-03t40_34_41.718761/,post,#197,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#197,Logs,2026-12-08,forum_domain
+url,hxxps://crackingx[.]com/threads/108439/,post,#198,Logs,2026-12-08,published_url
+domain,crackingx[.]com,forum,#198,Logs,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-COLLECTION-10-million-emails-data-crypto,post,#199,Data Leak,2026-12-08,published_url
+domain,breached[.]hn,forum,#199,Data Leak,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pk-yesi5l2e8j11fzmj27qz7o88nq2t7lnpdh-2026-12-03t89_4_18.718762/,post,#200,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#200,Logs,2026-12-08,forum_domain
+ip,103[.]152[.]101[.]51,mentioned,#200,Logs,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-de-z4tfd9x784ae0mbkyy4gc1w9uvvqie8bfo-2026-12-03t44_48_59.718763/,post,#201,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#201,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-qkamcldszyvrx73pc079cwmc6l0m1kxqlo-2026-12-03t33_29_5.718764/,post,#202,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#202,Logs,2026-12-08,forum_domain
+ip,140[.]141[.]215[.]139,mentioned,#202,Logs,2026-12-08,content_preview
+url,hxxps://patched[.]to/Thread-file-upload-%E2%9A%A1%EF%B8%8F57k-fresh-%E2%9A%A1%EF%B8%8Fcorporate%E2%9A%A1%EF%B8%8Fmail-access%E2%9C%89%EF%B8%8Fcracked%E2%9C%89%EF%B8%8F-by%E2%9C%89%EF%B8%8F-officemailaccess%E2%9A%A1%EF%B8%8F,post,#203,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#203,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Leaks-Contributors-TH-Royal-Thai-Ministry-of-Defence-10-728-identity-health-records-weapons-licenc,post,#204,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#204,Data Breach,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#204,Data Breach,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Email-Pass-%E2%9A%A1%EF%B8%8F57K-FRESH-%E2%9A%A1%EF%B8%8FCORPORATE%E2%9A%A1%EF%B8%8FMAIL-ACCESS%E2%9C%89%EF%B8%8FCracked%E2%9C%89%EF%B8%8F-By%E2%9C%89%EF%B8%8F-officemailaccess%E2%9A%A1%EF%B8%8F,post,#205,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#205,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-awr7cd1j6q32ed4gjvvwizp1as6brk5z0v-2026-12-03t0_56_10.718765/,post,#206,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#206,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-zy6tf3sxjs8k5y8n2f9hhz9gs3dueo73hb-2026-12-03t39_49_1.718766/,post,#207,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#207,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-365770,post,#208,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#208,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-dk-3qyle1z4i17gkt4y1fk95256ct7jb7uvo1-2026-12-03t37_7_0.718767/,post,#209,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#209,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-k93683ww2p9rgxiv345aiz8aum1boclk3j-2026-12-03t37_45_11.718768/,post,#210,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#210,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-my-ecmwi1nx682t6sc24sp8mptceg7iy0zdmv-2026-12-03t79_30_6.718772/,post,#211,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#211,Logs,2026-12-08,forum_domain
+ip,180[.]73[.]180[.]213,mentioned,#211,Logs,2026-12-08,content_preview
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9C%AA-3-12-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA,post,#212,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#212,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-vn-mdaij2lk9ubpf17nzpnwgvsr91pntjl02s-2026-12-03t8_28_17.718773/,post,#213,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#213,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-Secretline-top-StarLinkClouds-Url-Login-Pass-30-422-492-M%C4%B1ll%C4%B1on-L%C4%B1nes,post,#214,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#214,Logs,2026-12-08,forum_domain
+domain,secretline[.]top,mentioned,#214,Logs,2026-12-08,title
+url,hxxps://leakforum[.]io/Thread-%E2%AD%90%EF%B8%8F-6648-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-7-DEC-%E2%80%94-FRESH-CLOUD,post,#215,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#215,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-hq-4cbn30zsu1hayxvam3k792b9crvufzv7yf-2026-12-03t32_59_38.718774/,post,#216,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#216,Logs,2026-12-08,forum_domain
+sha1,42edcd8ebb13fafbb168f12591d7518ce0611fec,reference,#217,Critical CVE,2026-12-08,affected_products
+sha1,45cc8b28eddfdf83d497f9687594db7bf48df7e5,reference,#217,Critical CVE,2026-12-08,affected_products
+sha1,64530644f9b37ebb76ca14aeb83a77597a0034b7,reference,#217,Critical CVE,2026-12-08,affected_products
+sha1,4ba76de9875517d406e323e18b2038c98593ec5f,reference,#217,Critical CVE,2026-12-08,affected_products
+cve,CVE-2026-142372,vulnerability,#217,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-es-57xt40njszx3l7l3xup5hivmhb6y6dmues-2026-12-03t96_15_10.718775/,post,#218,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#218,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-id-cxj79iiji9dpyvkw0fo22vma6eufwys9lj-2026-12-03t36_29_16.718658/,post,#219,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#219,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ba-ueje9na3owy3r6k1afdcwtprzky9wyo3i6-2026-12-03t73_15_21.718659/,post,#220,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#220,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-es-4korjl7gqey6lex9saogi6sbmiabc36tiz-2026-12-03t2_45_29.718660/,post,#221,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#221,Logs,2026-12-08,forum_domain
+cve,CVE-2026-146733,vulnerability,#222,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-cn-krnkzztpxuice8oek1roijbkhzxo0avrqp-2026-12-03t84_10_39.718661/,post,#223,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#223,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-sa-y8rpm0h2fr5rms3dcsesrhifvb1xzy23nt-2026-12-03t38_45_31.718662/,post,#224,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#224,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-vn-cbauybbw6ar8r0nwnbeqhguqnhlkea73yz-2026-12-03t59_57_17.718663/,post,#225,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#225,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-file-upload-51-553-mixed-mail-pass-with-fa,post,#226,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#226,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-mo2rio6qwvyaepdf5z7hrxz9xw6gfhf0xr-2026-12-03t41_46_50.718664/,post,#227,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#227,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-51-553-Mixed-Mail-Pass-with-FA,post,#228,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#228,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Spirit-Airlines-65000-Azure-Employee-Dump-Name-Email-EmployeeID-Title-Phone,post,#229,Data Leak,2026-12-08,published_url
+domain,spiritair[.]com,victim,#229,Data Leak,2026-12-08,victim_site
+domain,cracked[.]st,forum,#229,Data Leak,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-5myq6t5yazq6pg4ujdlcqfesb2t85mh3hg-2026-12-03t36_24_28.718665/,post,#230,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#230,Logs,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298627/,post,#231,Cyber Attack,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#231,Cyber Attack,2026-12-08,published_url
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298628/,post,#232,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#232,Vulnerability,2026-12-08,published_url
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-5nzvmio2tum33sms2gkxiqwcpdndqe0c3q-2026-12-03t75_15_56.718666/,post,#233,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#233,Logs,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-DATABASE-Spirit-Airlines-65000-Azure-Employee-Dump-Name-Email-EmployeeID-Title-Phone,post,#234,Data Breach,2026-12-08,published_url
+domain,spirit[.]com,victim,#234,Data Breach,2026-12-08,victim_site
+domain,breached[.]hn,forum,#234,Data Breach,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pl-dju83jp0hwkasblxt37pkv2doh5diibjyx-2026-12-03t69_24_12.718667/,post,#235,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#235,Logs,2026-12-08,forum_domain
+url,hxxp://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion,leak site,#236,Ransomware,2026-12-08,claim_url
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion,leak site,#236,Ransomware,2026-12-08,claim_url
+domain,exxonmobil[.]com,victim,#236,Ransomware,2026-12-08,victim_site
+email,whitearmorrxd@proton[.]me,mentioned,#236,Ransomware,2026-12-08,description
+cve,CVE-2026-146732,vulnerability,#237,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-29p3xdppjmrsgqgfvgquu92d3d0mo9ri85-2026-12-03t62_12_55.718668/,post,#238,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#238,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-gh-6tgfj5f8w83n41vhmp1ibx7cknddw7a0r6-2026-12-03t69_49_7.718669/,post,#239,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#239,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-br-z3vihcrfby47hmyu457lzpe61vbstfzg8c-2026-12-03t66_23_57.718670/,post,#240,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#240,Logs,2026-12-08,forum_domain
+url,hxxps://spear[.]st/Thread-Database-Spirit-Airlines-65000-Azure-Employee-Dump-Name-Email-EmployeeID-Title-Phone,post,#241,Data Breach,2026-12-08,published_url
+domain,spirit[.]com,victim,#241,Data Breach,2026-12-08,victim_site
+domain,spear[.]cx,forum,#241,Data Breach,2026-12-08,forum_domain
+url,hxxp://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad[.]onion/post/skynet-italia/,leak site,#242,Ransomware,2026-12-08,claim_url
+onion,emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad[.]onion,leak site,#242,Ransomware,2026-12-08,claim_url
+domain,skynetitalia[.]net,victim,#242,Ransomware,2026-12-08,victim_site
+url,hxxp://skynetitalia[.]com/,mentioned,#242,Ransomware,2026-12-08,description
+domain,skynetitalia[.]com,mentioned,#242,Ransomware,2026-12-08,description
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Spirit-Airlines-65000-Azure-Employee-Dump-Name-Email-EmployeeID-Title-Phone,post,#243,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#243,Data Breach,2026-12-08,published_url
+domain,spirit[.]com,victim,#243,Data Breach,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#243,Data Breach,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-sg-tqo1wd7gdwlr3mur01lx01hagdneigirby-2026-12-03t79_44_27.718671/,post,#244,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#244,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-br-9fvgmycj9mcdjugxk8kzg5bq9hqhbtjqnw-2026-12-03t22_54_33.718672/,post,#245,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#245,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-uy-k3x5mh7d0v3zu29cz2ao88iop3byv9gg0u-2026-12-03t8_48_32.718673/,post,#246,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#246,Logs,2026-12-08,forum_domain
+cve,CVE-2026-120172,vulnerability,#247,Critical CVE,2026-12-08,cve
+cve,CVE-2026-120171,vulnerability,#248,Critical CVE,2026-12-08,cve
+cve,CVE-2026-120166,vulnerability,#249,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-fsx1tcsvqkql9tkntzes78yibiepa24r6i-2026-12-03t13_43_49.718674/,post,#250,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#250,Logs,2026-12-08,forum_domain
+cve,CVE-2026-120161,vulnerability,#251,Critical CVE,2026-12-08,cve
+url,hxxps://oguser[.]com/Thread-15-BIGGEST-ROOT-USERNAME-COLLECTION-ON-SITE,post,#252,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#252,Accounts,2026-12-08,forum_domain
+cve,CVE-2026-146731,vulnerability,#253,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ir-05y4ttjkhxlhrqv4s7yrkmptac5rwpgqw3-2026-12-03t91_9_33.718675/,post,#254,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#254,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-cn-i0x0updxa8p4u8xm8nvqh7gpbo9gq34esd-2026-12-03t48_1_48.718676/,post,#255,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#255,Logs,2026-12-08,forum_domain
+ip,4[.]2[.]5[.]4,mentioned,#255,Logs,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ma-v42s44teux15u0pkgdk695kdquawojye8k-2026-12-03t13_1_11.718677/,post,#256,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#256,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-fr-ixb487yt48c1dky645hb6l8le1ua2sjfg0-2026-12-03t99_50_25.718572/,post,#257,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#257,Logs,2026-12-08,forum_domain
+cve,CVE-2026-146462,vulnerability,#258,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-cg-qis6800i17p3p684w72i5577jatj8ievwd-2026-12-03t69_49_43.718573/,post,#259,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#259,Logs,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-THE-BEST-ROOT-USERNAMES-ON-SITE,post,#260,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#260,Accounts,2026-12-08,forum_domain
+url,hxxps://t[.]me/irela,mentioned,#260,Accounts,2026-12-08,content_preview
+url,hxxps://patched[.]to/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-365764,post,#261,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#261,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-th-lal9ghbkmcvr6of7a6vdex6dsfqgcqysr9-2026-12-03t81_54_34.718574/,post,#262,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#262,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-vn-f3ccejff2rraz0rv1emv04cg5k17a3b8vy-2026-12-03t49_19_58.718575/,post,#263,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#263,Logs,2026-12-08,forum_domain
+cve,CVE-2026-146730,vulnerability,#264,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-vn-5dozkeok6f6cfk9uwbhmymlw89fifkkzfi-2026-12-03t65_10_20.718576/,post,#265,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#265,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-fivbyla12rgcdykikoe4apbkezy77l5gq0-2026-12-03t73_47_31.718577/,post,#266,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#266,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-67-7K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-08-12,post,#267,Logs,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#267,Logs,2026-12-08,published_url
+domain,pwnforums[.]st,forum,#267,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ph-il2w4wye4ip8ec2gm949c8hvcj5jcw82j3-2026-12-03t39_14_37.718578/,post,#269,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#269,Logs,2026-12-08,forum_domain
+url,hxxps://crackingx[.]com/threads/108434/,post,#270,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#270,Logs,2026-12-08,victim_site
+domain,crackingx[.]com,forum,#270,Logs,2026-12-08,forum_domain
+url,hxxps://crackingx[.]com/threads/108435/,post,#271,Logs,2026-12-08,published_url
+domain,crackingx[.]com,forum,#271,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-67-7k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-08-12,post,#272,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#272,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/2-9k-hotmailvalid-mail-access-08-12.718884/,post,#273,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#273,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/67-7k-mix-valid-mail-access-08-12.718888/,post,#274,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#274,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-hr-2st2p3fhql1mm6o9oziu2c6mlxkw5vz92z-2026-12-03t60_25_36.718579/,post,#275,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#275,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-67-7K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-08-12,post,#276,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#276,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-mx-kj4nh4dhv1vmkav2w92vmnz9qakcq0ndew-2026-12-03t75_58_18.718580/,post,#277,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#277,Logs,2026-12-08,forum_domain
+url,hxxps://altenens[.]is/threads/27-1k-sparkles-mix-sparkles-valid-mail-access-08-12.3060807/unread,post,#278,Logs,2026-12-08,published_url
+domain,altenens[.]is,forum,#278,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/27-1k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-08-12.229039/,post,#279,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#279,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-27-1k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-08-12,post,#280,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#280,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-27-1K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-08-12,post,#281,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#281,Logs,2026-12-08,forum_domain
+url,hxxps://demonforums[.]net/Thread-27-1K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-08-12,post,#282,Logs,2026-12-08,published_url
+domain,demonforums[.]net,forum,#282,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-27-1K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-08-12,post,#283,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#283,Logs,2026-12-08,forum_domain
+url,hxxps://nulledbb[.]com/thread-27-1K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-08-12,post,#284,Logs,2026-12-08,published_url
+domain,nulledbb[.]com,forum,#284,Logs,2026-12-08,forum_domain
+cve,CVE-2026-146729,vulnerability,#285,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-tr-d23jtd5wi9r85kbupoi0oprqrwk95zn3a0-2026-12-03t6_42_4.718582/,post,#286,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#286,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-953o000xd2r8ep5avg4hl9e4qk5euc6jy0-2026-12-03t19_56_50.718583/,post,#287,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#287,Logs,2026-12-08,forum_domain
+url,hxxps://breached[.]st/threads/madagascar-govt-breach-2bzy-z7m5j7,post,#288,Cyber Attack,2026-12-08,published_url
+domain,breached[.]st,forum,#288,Cyber Attack,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-gb-fs8byh2uojgzlchfk8jvzbd4kxd1smqtbv-2026-12-03t92_43_30.718584/,post,#289,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#289,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-es-lyiqe1bjbac9xvelran3ppbjziynzkj27j-2026-12-03t31_52_36.718585/,post,#290,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#290,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-2-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-08-12,post,#291,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#291,Logs,2026-12-08,victim_site
+domain,cracked[.]st,forum,#291,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-id-5aloudxst12s9i9rz6chxxjl8grrwjrj6d-2026-12-03t58_29_26.718586/,post,#292,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#292,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pl-nnj4wlkt08idwpke0dmn5df8btcbq2ssjk-2026-12-03t8_58_4.718587/,post,#293,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#293,Logs,2026-12-08,forum_domain
+cve,CVE-2026-146728,vulnerability,#294,Critical CVE,2026-12-08,cve
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pl-4jxoee3xr0ghkropomgo3wkugo2yga0rku-2026-12-03t0_32_37.718588/,post,#295,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#295,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-2-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-08-12,post,#296,Logs,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#296,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#296,Logs,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#296,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/2-9k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-08-12.229017/,post,#297,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#297,Logs,2026-12-08,victim_site
+domain,darknetarmy[.]io,forum,#297,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-6p3wcd1nylzqvq7ls5kego0mbnf1oiq1j5-2026-12-03t13_18_55.718589/,post,#298,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#298,Logs,2026-12-08,forum_domain
+url,hxxps://altenens[.]is/threads/2-9k-high-voltagehotmailhigh-voltagevalid-mail-access-08-12.3060805/unread,post,#299,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#299,Logs,2026-12-08,victim_site
+domain,altenens[.]is,forum,#299,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pk-6upu2mmvy7tb75kqu2hrhdj1we1xcupih7-2026-12-03t70_48_13.718590/,post,#300,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#300,Logs,2026-12-08,forum_domain
+url,hxxps://demonforums[.]net/Thread-2-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-08-12,post,#301,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#301,Logs,2026-12-08,victim_site
+domain,demonforums[.]net,forum,#301,Logs,2026-12-08,forum_domain
+url,hxxps://nulledbb[.]com/thread-2-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-08-12,post,#302,Logs,2026-12-08,published_url
+domain,nulledbb[.]com,forum,#302,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-2-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-08-12,post,#303,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#303,Logs,2026-12-08,victim_site
+domain,leakforum[.]io,forum,#303,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ro-2x7vhl6vqce78snbd3w1xil00ajprntc9o-2026-12-03t62_38_39.718591/,post,#304,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#304,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-fi-akegocun3oqtre56qw12pesvx22nm5b1bj-2026-12-03t73_46_35.718592/,post,#305,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#305,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-sf-dxt2uznnkqk7npiu9ffd8wgk5m9xtjppzd-2026-12-03t77_12_6.718491/,post,#306,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#306,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-upwlq5thoyhgydhf3wpu6coc3zqfwmg7b1-2026-12-03t9_0_32.718492/,post,#307,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#307,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ee-lluri2857d27yklo7gojgheawh3ik71se4-2026-12-03t13_53_15.718493/,post,#308,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#308,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pk-udkgrnficlhehjm79akj9w4d5y9cjopre4-2026-12-03t15_11_57.718494/,post,#309,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#309,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-iq-a5mlnm195a0oobrhg7r5eee6y78pd9kris-2026-12-03t96_10_29.718495/,post,#310,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#310,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-file-upload-143-787-mixed-mail-pass-goods-lines,post,#311,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#311,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-hotmail-%E2%9A%A1mail-access-full-private-fresh-365759,post,#312,Logs,2026-12-08,published_url
+domain,hotmail[.]com,victim,#312,Logs,2026-12-08,victim_site
+domain,patched[.]to,forum,#312,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-bg-35janwryoksa2naaiv6l3dckweqwk8mpdz-2026-12-03t74_11_41.718496/,post,#313,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#313,Logs,2026-12-08,forum_domain
+ip,79[.]100[.]88[.]174,mentioned,#313,Logs,2026-12-08,content_preview
+url,hxxps://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/b195ff1f0afaceea5fa2,post,#314,Data Breach,2026-12-08,published_url
+onion,dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion,post,#314,Data Breach,2026-12-08,published_url
+domain,please.what,victim,#314,Data Breach,2026-12-08,victim_site
+url,hxxps://leakforum[.]io/Thread-Leak-143-787-Mixed-Mail-pass-Goods-lines,post,#315,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#315,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-9q36ls9i9gjfy7263zfmteecpbksrwp920-2026-12-03t39_58_34.718497/,post,#316,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#316,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-br-fchzqctmaq30f32j91keo6nktes28l490m-2026-12-03t81_35_32.718498/,post,#317,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#317,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-tr-ped65r7hiy1uaddrutqgc8pcvh4gbn5csm-2026-12-03t0_19_9.718499/,post,#318,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#318,Logs,2026-12-08,forum_domain
+ip,92[.]44[.]26[.]164,mentioned,#318,Logs,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pk-z3e1zp8rrjc60m7rvuupa98ksyalf3fki4-2026-12-03t24_49_29.718500/,post,#319,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#319,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-vn-ylq6f0s43w050e1lmf32jft5yn8yjkvnu2-2026-12-03t74_51_17.718501/,post,#320,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#320,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-pl-knwahmym2nemyx7cfyc3qeqanyl2g1qhc3-2026-12-03t16_1_54.718502/,post,#321,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#321,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/876x-hq-usa-by-jaxcloudadmin.718880/,post,#322,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#322,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-fr-5yl5k7f2lbmt2pxxslb9or10rjfdmtj2ch-2026-12-03t64_49_47.718503/,post,#323,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#323,Logs,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298624/,post,#324,Accounts,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#324,Accounts,2026-12-08,published_url
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ve-dvd6nl2xf0tbd3yep7rywyjepqnwxzt2jz-2026-12-03t37_22_33.718504/,post,#325,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#325,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-om54i4kpym8yo61pnqnc8pwifv4mvnun40-2026-12-03t11_45_50.718505/,post,#326,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#326,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-id-9l0wl3g2oa2op2khjc1b7yffui0ykayxub-2026-12-03t48_34_44.718506/,post,#327,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#327,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-us-6kd3de8uxsvd3s1tv1kgeci40kvqml2a4i-2026-12-03t51_18_11.718507/,post,#328,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#328,Logs,2026-12-08,forum_domain
+ip,152[.]89[.]204[.]197,mentioned,#328,Logs,2026-12-08,content_preview
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-ro-384ggjpceqfbn19nafhb7mnr4djk3svp2j-2026-12-03t91_43_33.718508/,post,#329,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#329,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-tr-e664lp2mll9deqfvsv14w92ijux03w20mh-2026-12-03t99_21_24.718509/,post,#330,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#330,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/stealer-log-by-x-forums-in-uvx5klaocnj4rkfkivmo9be5wwjden7pui-2026-12-03t36_13_22.718510/,post,#331,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#331,Logs,2026-12-08,forum_domain
+url,hxxps://oguser[.]com/Thread-XBOX-Low-Tier,post,#332,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#332,Accounts,2026-12-08,forum_domain
+url,hxxps://t[.]me/komirawrs,mentioned,#332,Accounts,2026-12-08,content_preview
+url,hxxps://t[.]me/ThighPictures,mentioned,#332,Accounts,2026-12-08,content_preview
+url,hxxps://breached[.]st/threads/r-china-database-contact-me-on-telegram-to-order-https-t-me-urgent729-i40h8w,post,#333,Data Breach,2026-12-08,published_url
+domain,airchina[.]com[.]cn,victim,#333,Data Breach,2026-12-08,victim_site
+domain,breached[.]st,forum,#333,Data Breach,2026-12-08,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/298622/,post,#334,Vulnerability,2026-12-08,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#334,Vulnerability,2026-12-08,published_url
+url,hxxps://oguser[.]com/Thread-elbow-quicksell,post,#335,Accounts,2026-12-08,published_url
+domain,oguser[.]com,forum,#335,Accounts,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-homboxstores-com-2026-115k,post,#336,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#336,Data Breach,2026-12-08,published_url
+domain,homboxstores[.]com,victim,#336,Data Breach,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#336,Data Breach,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-1-6K-Justapedia-org,post,#337,Defacement,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#337,Defacement,2026-12-08,published_url
+domain,justapedia[.]org,victim,#337,Defacement,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#337,Defacement,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-DATABASE-rootdata-com-472-054-LINES-crypto-database,post,#338,Data Breach,2026-12-08,published_url
+domain,rootdata[.]com,victim,#338,Data Breach,2026-12-08,victim_site
+domain,breached[.]hn,forum,#338,Data Breach,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-oraimo-com-400K-Order-Leaked-now,post,#339,Data Breach,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#339,Data Breach,2026-12-08,published_url
+domain,oraimo[.]com,victim,#339,Data Breach,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#339,Data Breach,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/12000x-hq-mix-by-jaxcloudadmin.718876/,post,#340,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#340,Logs,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-how-to-get-claude-for-free,post,#341,Accounts,2026-12-08,published_url
+domain,patched[.]to,forum,#341,Accounts,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/6648-logs-daily-drop-7-dec-fresh-cloud.718871/,post,#342,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#342,Logs,2026-12-08,forum_domain
+url,hxxps://xforums[.]st/threads/604-400k-url-log-pass-sample-plutonium.718872/,post,#343,Logs,2026-12-08,published_url
+domain,xforums[.]st,forum,#343,Logs,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-DATABASE-SELL-US-fintech-customer-database-%E2%80%94-918-records-SSN-bank-details,post,#344,Data Breach,2026-12-08,published_url
+domain,tappsecurities[.]com,victim,#344,Data Breach,2026-12-08,victim_site
+domain,breached[.]hn,forum,#344,Data Breach,2026-12-08,forum_domain
+url,hxxp://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid[.]onion/c/51,leak site,#345,Ransomware,2026-12-08,claim_url
+onion,zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid[.]onion,leak site,#345,Ransomware,2026-12-08,claim_url
+domain,meridianbioscience[.]com,victim,#345,Ransomware,2026-12-08,victim_site
+url,hxxps://ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd[.]onion/f/502fb5d1920a252b6c18a7c7,leak site,#346,Ransomware,2026-12-08,claim_url
+onion,ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd[.]onion,leak site,#346,Ransomware,2026-12-08,claim_url
+domain,nestle[.]com,victim,#346,Ransomware,2026-12-08,victim_site
+url,hxxps://t[.]me/c/3762223376/132,post,#347,Cyber Attack,2026-12-08,published_url
+url,hxxps://patched[.]to/Thread-%E2%AD%90%EF%B8%8F-6648-logs-%E2%9A%94%EF%B8%8F-daily-drop-7-dec-%E2%80%94-fresh-cloud,post,#348,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#348,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-NOUN-deavirtual-nou-edu-ng-1M,post,#349,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#349,Data Leak,2026-12-08,published_url
+domain,deavirtual[.]nou[.]edu[.]ng,victim,#349,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#349,Data Leak,2026-12-08,forum_domain
+url,hxxps://github[.]com/versity/versitygw/blob/aa52aa08d712/auth/iamldap.go#L159-L168,reference,#350,Open Source Vulnerability,2026-12-08,description
+cve,CVE-2026-64854,vulnerability,#350,Open Source Vulnerability,2026-12-08,cve
+url,hxxps://darknetarmy[.]st/threads/sell-windows-uac-bypass-0day.224350/,post,#351,Vulnerability,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#351,Vulnerability,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%8B%86-120k-url-login-pass-%E2%8B%86.224046/,post,#352,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#352,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%9A%A1-ulp-bot-11-7-m-url-log-pass-fresh-%E2%9A%A1.224263/,post,#353,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#353,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%9A%A1-ulp-bot-12-7-m-url-log-pass-fresh-%E2%9A%A1.225417/,post,#354,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#354,Logs,2026-12-08,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-COLLECTION-Connective-ca-Staff-Credentials,post,#355,Data Leak,2026-12-08,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#355,Data Leak,2026-12-08,published_url
+domain,connective[.]ca,victim,#355,Data Leak,2026-12-08,victim_site
+domain,pwnforums[.]st,forum,#355,Data Leak,2026-12-08,forum_domain
+url,hxxps://nulledbb[.]com/thread-604-400K-URL-LOG-PASS-Sample-Plutonium,post,#356,Logs,2026-12-08,published_url
+domain,nulledbb[.]com,forum,#356,Logs,2026-12-08,forum_domain
+url,hxxps://bf[.]st/Thread-CLOUD-%E2%AD%90%EF%B8%8F-6648-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-7-DEC-%E2%80%94-FRESH-CLOUD,post,#358,Logs,2026-12-08,published_url
+domain,breached[.]hn,forum,#358,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/pegasus-is-one-of-the-best-spyware-hack-android-iphone-just-need-a-victim-phone-number.228766/,post,#359,Malware,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#359,Malware,2026-12-08,forum_domain
+url,hxxps://crackingx[.]com/threads/108427/,post,#360,Logs,2026-12-08,published_url
+domain,crackingx[.]com,forum,#360,Logs,2026-12-08,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-604-400K-URL-LOG-PASS-Sample-Plutonium,post,#361,Logs,2026-12-08,published_url
+domain,leakforum[.]io,forum,#361,Logs,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-604-400K-URL-LOG-PASS-Sample-Plutonium,post,#362,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#362,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%AD%90%EF%B8%8F-6648-logs-%E2%9A%94%EF%B8%8F-daily-drop-7-dec-%E2%80%94-fresh-cloud.228867/,post,#363,Logs,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#363,Logs,2026-12-08,forum_domain
+url,hxxps://demonforums[.]net/Thread-604-400K-URL-LOG-PASS-Sample-Plutonium,post,#364,Logs,2026-12-08,published_url
+domain,demonforums[.]net,forum,#364,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/stealthy-crypto-drainer-1-600-000-profits-proved-trx-bnb-eth-530-wallets.228307/,post,#365,Data Breach,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#365,Data Breach,2026-12-08,forum_domain
+url,hxxps://patched[.]to/Thread-diamond-604-400k-url-log-pass-sample-plutonium,post,#366,Logs,2026-12-08,published_url
+domain,patched[.]to,forum,#366,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/ae-allsopp-allsopp-allsoppandallsopp-com-%E2%80%94-210k-records.228527/,post,#367,Data Breach,2026-12-08,published_url
+domain,allsoppandallsopp[.]com,victim,#367,Data Breach,2026-12-08,victim_site
+domain,darknetarmy[.]io,forum,#367,Data Breach,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-%E2%AD%90%EF%B8%8F-6648-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-7-DEC-%E2%80%94-FRESH-CLOUD,post,#368,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#368,Logs,2026-12-08,forum_domain
+url,hxxps://nulledbb[.]com/thread-%E2%AD%90%EF%B8%8F-6648-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-7-DEC-%E2%80%94-FRESH-CLOUD,post,#369,Logs,2026-12-08,published_url
+domain,nulledbb[.]com,forum,#369,Logs,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/leaked-pakistani-data-nadra-data-base-1000gb-full-identity-revords-of-all-pakistani-citizens.227713/,post,#370,Data Breach,2026-12-08,published_url
+domain,nadra[.]gov[.]pk,victim,#370,Data Breach,2026-12-08,victim_site
+domain,darknetarmy[.]io,forum,#370,Data Breach,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/development-website-software-phishing.226542/,post,#371,Phishing,2026-12-08,published_url
+domain,darknetarmy[.]io,forum,#371,Phishing,2026-12-08,forum_domain
+url,hxxps://darknetarmy[.]st/threads/vsoft-us-com-2-2m-unique-photos-of-scanned-checks-internal-bank-to-fed-line-software-soap-endpoints-functions-source-code-for-all-their-products.226847/,post,#372,Data Breach,2026-12-08,published_url
+domain,vsoft-us[.]com,victim,#372,Data Breach,2026-12-08,victim_site
+domain,darknetarmy[.]io,forum,#372,Data Breach,2026-12-08,forum_domain
+url,hxxps://cracked[.]st/Thread-Other-2gb-%E2%AD%90%EF%B8%8F-STEALER-LOGS-FULL-LOGS-%E2%AD%90%EF%B8%8F--2199919,post,#373,Logs,2026-12-08,published_url
+domain,cracked[.]st,forum,#373,Logs,2026-12-08,forum_domain
+url,hxxp://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid[.]onion/c/50,leak site,#375,Ransomware,2026-12-08,claim_url
+onion,zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid[.]onion,leak site,#375,Ransomware,2026-12-08,claim_url
