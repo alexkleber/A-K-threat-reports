@@ -1,0 +1,4328 @@
+{
+  "Event" : {
+    "analysis" : "2",
+    "Attribute" : [
+      {
+        "category" : "Network activity",
+        "comment" : "#1 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-file-upload-55-003-mixed-2026-11-03-04-31-14-good-line-fresh-type-mail-pass"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#1 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#2 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-Leak-2-604-Hotmail-Mail-Pass-with-FA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#2 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#2 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#3 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-Leak-55-003-mixed-2026-11-03-04-31-14-Good-Line-Fresh-type-Mail-Pass"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#3 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#4 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-hotmail-%E2%9A%A1mail-access-full-private-fresh-366171"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#4 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#4 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#5 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/oguser.com\/Thread-clannad"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#5 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "oguser.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#6 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/demonforums.net\/Thread-PACK-SQLi-Dumper-v9-6-TSP-Dork-generator-Keyword-Scraper-Dork-Searcher-EZ"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#6 · Vulnerability · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "demonforums.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#7 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-VERIFIED-ocelotlinks-com-%E2%80%94-72K-Kenyan-customer-sales-phone-address-cart-518K-catalog"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#7 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#7 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "ocelotlinks.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#7 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#8 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/zone-xsec.com\/mirror\/id\/990430"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#8 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "eroos.pl"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#8 · Defacement · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zone-xsec.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#9 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/zone-xsec.com\/mirror\/id\/990429"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#9 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "eroc.pl"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#9 · Defacement · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zone-xsec.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#10 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-hotmail-%E2%9A%A1mail-access-full-private-fresh-366164"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#10 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#10 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#11 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/oguser.com\/Thread-DARK-FINAL-OGU-WORD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#11 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "oguser.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#12 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%9C%AA-1-52-gb-%E2%9C%AA-cloud-s-%E2%9C%AA-ulp-log-s-%E2%9C%AA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#12 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#13 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-140900"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#14 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-SELLING-ocelotlinks-com-%E2%80%94-72K-Kenyan-customer-sales-phone-address-cart-518K-catalog"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#14 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#14 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "ocelotlinks.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#14 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#15 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-DATABASE-LEAKED-DATABASE-BY-MAJALENGKA-TIM"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#15 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#15 · Data Leak · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/officialtmh2023"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#16 · Malware · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298741\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#16 · Malware · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#17 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Document-%E2%9C%AA-1-52-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#17 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#18 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-Leak-%E2%9C%AA-1-52-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#18 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#19 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/demonforums.net\/Thread-Request-%E2%9C%AA-1-52-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#19 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "demonforums.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#20 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-CLOUD-%E2%9C%AA-1-52-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#20 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#20 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#21 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-CLOUD-%E2%9C%AA-1-52-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#21 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#22 · Malware · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298740\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#22 · Malware · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Payload delivery",
+        "comment" : "#23 · Critical CVE · reference",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "sha1",
+        "value" : "081d30d37b43dabb451c833b8ae27100c4072a83"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#23 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-144496"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#24 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/zone-xsec.com\/mirror\/id\/990428"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#24 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "mitraterpencilnusantara.co.id"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#24 · Defacement · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zone-xsec.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#24 · Defacement · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "ip-dst",
+        "value" : "91.108.100.161"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#25 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/337k-gmail-mail-pass-star2027check-mark-button.3061186\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#25 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "gmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#25 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#26 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Other-LEAK-TELEGRAM-BOT-KEY"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#26 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#27 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-366154"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#27 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#28 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/1283513914\/25332"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#29 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/zone-xsec.com\/mirror\/id\/990427"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#29 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "beztabu.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#29 · Defacement · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zone-xsec.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#30 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-DATABASE-Ronis-Australia-34-5K-Customers--216653"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#30 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#30 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#30 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#31 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/oguser.com\/Thread-love-twitter"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#31 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "oguser.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#32 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xreactor.org\/threads\/1-5m-mail-pass-gaming-roblox-uplay-psn-xbox.54853\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#33 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/2590737229\/1293"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#33 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "khuyencong.quangtri.gov.vn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#34 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20351"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#34 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cic.gov.vn"
+      },
+      {
+        "category" : "Payload delivery",
+        "comment" : "#34 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "email-src",
+        "value" : "shinyc0rpsss@xmpp.jp"
+      },
+      {
+        "category" : "Payload delivery",
+        "comment" : "#34 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "email-src",
+        "value" : "shinyhunters1337@onionmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#34 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xmpp.jp"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#34 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "onionmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#35 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-file-upload-55-003-mixed-2026-11-02-18-28-40-good-line-fresh-type-mail-pass"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#35 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#36 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Email-Pass-55-003-mixed-2026-11-02-18-28-40-Good-Line-Fresh-type-Mail-Pass"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#36 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Payload delivery",
+        "comment" : "#37 · Critical CVE · reference",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "sha1",
+        "value" : "920ea41cf4b7d3c7f32a6619a3407ff208e005ac"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#37 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-144747"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#38 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-Leak-55-003-mixed-2026-11-02-18-28-40-Good-Line-Fresh-type-Mail-Pass"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#38 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#39 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion\/post\/1ad985ad54016079387c"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#39 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#40 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%AD%90%EF%B8%8F-5560-logs-%E2%9A%94%EF%B8%8F-daily-drop-8-dec-%E2%80%94-fresh-cloud"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#40 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#41 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%9A%A18m-ulp-hq-private-url-log-pass%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#41 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#42 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298737\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#42 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#43 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Selling-Turkish-Airlines-THY-57000-Azure-Employee-Dump-Full-Name-Email-Title-Phone"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#43 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "turkishairlines.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#43 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#44 · Malware · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Selling-Saturn-Spoofer-Life-Time"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#44 · Malware · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#44 · Malware · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "saturnspoofer.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#45 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Selling-Taraba-State-College-Of-Health-Technology-Nigeria-1-2M-Lines"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#45 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "smp19.simplex.im"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#45 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#46 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-943k-Indonesia-seabank-co-id-Digital-bank-customer-PII-and-KYC-verification-re"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#46 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "seabank.co.id"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#46 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#47 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Selling-%F0%9F%87%BA%F0%9F%87%B8-ZoomInfo-%E2%80%94-Business-Intelligence-Database-%E2%80%94-2025"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#47 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zoominfo.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#47 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#48 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Selling-SELL-negares2-com-%E2%80%94-58-062-accounts-bcrypt-wallets-IBAN-%E2%80%94-full-DB-4-5GB"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#48 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "negares2.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#48 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#49 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-Selling-SAUDI-ARABIA-KYC-DATABASE-%E2%80%94-6-3M-PERSONS-w-ID-DOB-1-56M-EMAIL-2M-PHONE"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#49 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#50 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-366148"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#50 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#51 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/raidforums.im\/Thread-SELLING-Turkish-Airlines-THY-57000-Azure-Employee-Dump-Full-Name-Email-Title-Phone"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#51 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "turkishairlines.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#52 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/breached.st\/threads\/artex-hexstrike-rdp-setups-ai-llm-autonomous-hacking-pentesting-environments-attcksurface-i6c0x1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#52 · Vulnerability · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#53 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-Leak-52-028-Mixed-Mail-pass-Goods-lines"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#53 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#54 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-2024-ThePostMillennial-files-free-so-you-will-not-piss-moan"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#54 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#54 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "thepostmillennial.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#54 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#54 · Data Leak · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "gofile.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#55 · Cyber Attack · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion\/post\/c85115b6fda1290293fd"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#55 · Cyber Attack · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#56 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-SELLING-SELL-negarestock-ir-%E2%80%94-58-062-accounts-bcrypt-wallets-IBAN-%E2%80%94-full-DB-4-5GB"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#56 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#56 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "negarestock.ir"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#56 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#57 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-SELLING-SELL-SAUDI-ARABIA-KYC-DATABASE-%E2%80%94-6-3M-PERSONS-w-ID-DOB-1-56M-EMAIL-2M-PHONE"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#57 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#57 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#58 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298735\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#58 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#59 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-SELLING-SAUDI-ARABIA-KYC-DATABASE-%E2%80%94-6-3M-PERSONS-w-ID-DOB-1-56M-EMAIL-2M-PHONE"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#59 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#59 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "ndjson.gz"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#59 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#59 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "gofile.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#60 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-Full-PII-Historias-Cl%C3%ADnicas-Online-Programa-de-cl%C3%ADnicas-m%C3%A9dicas-en-la-nube"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#60 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#60 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "programahistoriasclinicas.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#60 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#61 · Phishing · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/tier1.one\/thread\/998"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#61 · Phishing · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "tier1.life"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#62 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298734\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#62 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#62 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "vantix.ouranex.ai"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#62 · Data Leak · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/vantix.ouranex.ai\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#64 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-DATABASE-SELL-negarestock-ir-%E2%80%94-58-062-accounts-bcrypt-wallets-IBAN-%E2%80%94-full-DB-4-5GB"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#64 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#64 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "negarestock.ir"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#64 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#65 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/breached.st\/threads\/cookies-amazon-gog-netflix-more-ig02nn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#65 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#65 · Logs · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "uploadery.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#66 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/star1-5mstar-mail-pass-gaming-roblox-uplay-psn-xbox-starcheck-mark-button.3061157\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#66 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#67 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-DATABASE-hmu-edu-krd-database-Medical-University"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#67 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hmu.edu.krd"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#67 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#67 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hmu.edu"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#68 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-366145"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#68 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#69 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/85m-star-url-login-pass-hq-starcheck-mark-button.3061154\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#69 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#70 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/raidforums.im\/Thread-700K-Person-Info-Kio-Mixco"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#71 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/url-login-passstar29-299-429-million-linesstarcheck-mark-button.3061155\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#71 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#72 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/raidforums.im\/Thread-DATABASE-Spirit-Airlines-65000-Azure-Employee-Dump-Name-Email-EmployeeID-Title-Phone-A"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#72 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "spirit.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#73 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/raidforums.im\/Thread-URL-LOGIN-PASS-Secretline-top-StarLinkClouds-Url-Login-Pass-26-308-047-M%C4%B1ll%C4%B1on-L%C4%B1nes"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#73 · Logs · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "secretline.top"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#74 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/raidforums.im\/Thread-URL-LOGIN-PASS-Secretline-top-StarLinkClouds-Url-Login-Pass-30-422-492-M%C4%B1ll%C4%B1on-L%C4%B1nes"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#74 · Logs · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "secretline.top"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#75 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/raidforums.im\/Thread-URL-LOGIN-PASS-Secretline-top-StarLinkClouds-Url-Login-Pass-29-299-429-M%C4%B1ll%C4%B1on-L%C4%B1nes"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#75 · Logs · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "secretline.top"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#76 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%9A%A113m-ulp-hq-private-url-log-pass%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#76 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#77 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/breached.st\/threads\/isi-ac-id-4ypsgs"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#77 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "isi.ac.id"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#77 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#78 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-DATABASE-SELL-negares2-com-%E2%80%94-58-062-accounts-bcrypt-wallets-IBAN-%E2%80%94-full-DB-4-5GB"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#78 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#78 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "negares2.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#78 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#78 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "gofile.io"
+      },
+      {
+        "category" : "Payload delivery",
+        "comment" : "#79 · Critical CVE · reference",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "sha1",
+        "value" : "faf94ed6612aab070a95e2837e812c83b0de57a0"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#79 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2025-71481"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#80 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-Merry-Christmas-another-large-VIN-number-file"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#80 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#80 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "numbers.rar"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#80 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#81 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/zone-xsec.com\/mirror\/id\/990426"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#81 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "stscomputer.in"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#81 · Defacement · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zone-xsec.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#82 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-COLLECTION-Milion%C2%A0-Mix-lines-Mail-Access"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#82 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#83 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-SISTEMA-DE-INFORMACI%C3%93N-DE-PRESTACIONES-DINERARIAS-SIPRED-2-2M-REGISTER"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#83 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#84 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-mixed-%E2%9A%A1mail-access-full-private-fresh-366143"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#84 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#85 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-DATABASE-10-million-emails-data-crypto"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#85 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#86 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/8m-ulp-hq-private-url-log-pass.719107\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#86 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#87 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/1480x-hq-mix-by-jaxcloudadmin.719106\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#87 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#88 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/157-8k-mix-valid-mail-access-09-12.719105\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#88 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#89 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/160x-hq-smtps-by-jaxcloudadmin.719108\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#89 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#90 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298733\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#90 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#91 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298732\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#91 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#92 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3855041145\/56"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#92 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "lefive.fr"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#93 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-URL-LOGIN-PASS-%E2%9A%A18M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#93 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#94 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3855041145\/55"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#94 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "printemps.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#95 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-%E2%9A%A18M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#95 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#95 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#96 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/nulledbb.com\/thread-%E2%9A%A18M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#96 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "nulledbb.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#97 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Email-Pass-%E2%9A%A18M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#97 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#98 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/crackingx.com\/threads\/108655\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#98 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "crackingx.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#99 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/high-voltage8m-ulp-hq-private-url-log-passhigh-voltage.3061115\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#99 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#100 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-2-large-sets-of-VIN-number-files-what-you-can-do-with-them"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#100 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#100 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "vin.zip"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#100 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#101 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/demonforums.net\/Thread-Email-Pass-%E2%9A%A18M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#101 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "demonforums.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#102 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-%E2%9A%A18M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#102 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#102 · Logs · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "daxus.pro"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#103 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/oguser.com\/Thread-new-anime-users"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#103 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "oguser.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#104 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20300"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#104 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "kuwait-airways.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#105 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-157-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#105 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#106 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/www.blackhatworld.com\/seo\/rent-old-agency-or-new-agency-meta-account.1864163\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#106 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "blackhatworld.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#107 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-SELLING-FR-23K-PRINTEMPS-COM"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#107 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#107 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "printemps.fr"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#107 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#108 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-SELLING-FR-192K-LEFIVE-FR"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#108 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#108 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "lefive.fr"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#108 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#109 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-%E2%9C%A8-2-4M-URL-LOGIN-PASS-%E2%9C%A8LEAK-PR%C4%B0VATE-URL-LOGIN-PASS%E2%9A%A1FRESH-UHQ%E2%9A%A1--2200398"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#109 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#110 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/5560-logs-daily-drop-8-dec-fresh-cloud.719102\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#110 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#111 · Phishing · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298730\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#111 · Phishing · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#112 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%9C%A8-2-4m-url-login-pass-%E2%9C%A8leak-private-url-login-pass%E2%9A%A1fresh-uhq%E2%9A%A1-366131"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#112 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#113 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/157-8k-sparkles-mix-sparkles-valid-mail-access-09-12.3061109\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#113 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#114 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-DATABASE-LU-7-2K-BABYSITTING-LU"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#114 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#114 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "babysitting.lu"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#114 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#115 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darknetarmy.st\/threads\/157-8k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-09-12.230134\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#115 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darknetarmy.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#116 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/nulledbb.com\/thread-157-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#116 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "nulledbb.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#117 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/demonforums.net\/Thread-157-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#117 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "demonforums.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#118 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-157-8k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#118 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#119 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/crackingx.com\/threads\/108652\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#119 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "crackingx.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#120 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-157-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#120 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#121 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-157-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#121 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#122 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/1-8k-hotmailvalid-mail-access-09-12.719103\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#122 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#123 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/www.blackhatworld.com\/seo\/rent-or-buy-meta-account.1864160\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#123 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "blackhatworld.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#124 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Other-8-December-Fresh-Leak-LOGS-High-Quality-Size-62GB"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#124 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#125 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298731\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#125 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#126 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-nova-8-december-fresh-leak-logs-high-quality-size-62gb"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#126 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#127 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148058"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#128 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148079"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#129 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148049"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#130 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147870"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#131 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147939"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#132 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147875"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#133 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147891"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#134 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147950"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#135 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147896"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#136 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147880"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#137 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147897"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#138 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147956"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#139 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148044"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#140 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147962"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#141 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147954"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#142 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147982"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#143 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147890"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#144 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147911"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#145 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148083"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#146 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147998"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#147 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147905"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#148 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148121"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#149 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148106"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#150 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148036"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#151 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148114"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#152 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148023"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#153 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148031"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#154 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147970"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#155 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147913"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#156 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-148045"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#157 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147933"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#158 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147484"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#159 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/www.blackhatworld.com\/seo\/aged-youtube-channels-2005-2010-millions-views-cheap-channelvault.1864157\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#159 · Accounts · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "blackhatworld.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#159 · Accounts · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "channelvault.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#160 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-%E2%AD%90%EF%B8%8F-5560-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-8-DEC-%E2%80%94-FRESH-CLOUD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#160 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#161 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-%E2%9A%A113M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#161 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#162 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-1-8K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#162 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#162 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#162 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#163 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-CLOUD-%E2%AD%90%EF%B8%8F-5560-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-8-DEC-%E2%80%94-FRESH-CLOUD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#163 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#163 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#164 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-1-8K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#164 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#164 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#165 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-CLOUD-%E2%9A%A113M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#165 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#165 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#166 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darknetarmy.st\/threads\/1-8k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-09-12.230127\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#166 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darknetarmy.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#167 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/altenens.is\/threads\/1-8k-high-voltagehotmailhigh-voltagevalid-mail-access-09-12.3061101\/unread"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#167 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "altenens.is"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#168 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-1-8k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#168 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#168 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#169 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-CLOUD-%E2%AD%90%EF%B8%8F-5560-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-8-DEC-%E2%80%94-FRESH-CLOUD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#169 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#170 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/crackingx.com\/threads\/108649\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#170 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#170 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "crackingx.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#171 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-1-8K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#171 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#172 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%AD%90%E2%AD%901-6gb-fresh-upp-logss-08-12-2026-from-stealer-logs-%E2%AD%90%E2%AD%90"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#172 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#173 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/nulledbb.com\/thread-1-8K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#173 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "nulledbb.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#174 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%AD%90%E2%AD%90280mb-fresh-ulp-from-logs-08-12-2026-uhqqq-rate-%E2%AD%90%E2%AD%90"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#174 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#175 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%AD%90%EF%B8%8Flogs-fresh-900mb-from-08-12-2026%E2%AD%90%EF%B8%8F-%E2%98%81"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#175 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#176 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darknetarmy.st\/threads\/%E2%AD%90%EF%B8%8F-5560-logs-%E2%9A%94%EF%B8%8F-daily-drop-8-dec-%E2%80%94-fresh-cloud.230125\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#176 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darknetarmy.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#177 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/demonforums.net\/Thread-1-8K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-09-12"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#177 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#177 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "demonforums.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#178 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-120-MK2-CLOUD-M-X-MK2-PRIVATE-BASE"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#178 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#179 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141830"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#180 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141742"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#181 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141685"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#182 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141719"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#183 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141869"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#184 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141702"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#185 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141898"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#186 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141710"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#187 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141874"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#188 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141700"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#189 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141778"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#190 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141870"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#191 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141908"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#192 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141823"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#193 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141837"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#194 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141701"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#195 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141861"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#196 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141889"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#197 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141736"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#198 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141796"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#199 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298727\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#199 · Accounts · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#200 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141844"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#201 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141785"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#202 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141858"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#203 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141766"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#204 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141714"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#205 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141783"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#206 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141884"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#207 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141859"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#208 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141782"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#209 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141725"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#210 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141707"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#211 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141805"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#212 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141722"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#213 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141711"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#214 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141847"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#215 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141840"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#216 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141691"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#217 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141857"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#218 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141885"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#219 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141729"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#220 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147482"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#221 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-%E2%AD%90%EF%B8%8F-5560-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-8-DEC-%E2%80%94-FRESH-CLOUD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#221 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#222 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/nulledbb.com\/thread-%E2%AD%90%EF%B8%8F-5560-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-8-DEC-%E2%80%94-FRESH-CLOUD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#222 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "nulledbb.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#223 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-%E2%AD%90%EF%B8%8F-5560-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-8-DEC-%E2%80%94-FRESH-CLOUD"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#223 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#224 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-2397-MK2-CLOUD-M-X-MK2-PRIVATE-BASE"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#224 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#224 · Logs · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "mail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#225 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-USA-DB-3-725-374"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#225 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#225 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#226 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20332"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#227 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-2020-People-who-WORK-for-a-living-what-they-do"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#227 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#227 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "linkedin.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#227 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#228 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298726\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#228 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#229 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20293"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#229 · Data Breach · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "idscan.net"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#230 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-%E2%9C%A8-2-5M-URL-LOGIN-PASS-%E2%9C%A8LEAK-PR%C4%B0VATE-URL-LOGIN-PASS%E2%9A%A1FRESH-UHQ%E2%9A%A1--2200386"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#230 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#231 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20290"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#231 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "instructure.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#232 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20289"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#232 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "ticketmaster.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#233 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/t.me\/c\/3500620464\/20286"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#234 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%E2%9C%A8-2-5m-url-login-pass-%E2%9C%A8leak-private-url-login-pass%E2%9A%A1fresh-uhq%E2%9A%A1-366121"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#234 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#235 · Defacement · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/zone-xsec.com\/mirror\/id\/990404"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#235 · Defacement · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "abelabogados.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#235 · Defacement · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "zone-xsec.com"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#236 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147650"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#237 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147652"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#238 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147653"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#239 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147660"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#240 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147665"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#241 · Critical CVE · reference",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "kerberos.io"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#241 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147672"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#242 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147847"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#243 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298725\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#243 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#244 · Open Source Vulnerability · reference",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "mongodb.tcp.cluster.example.com"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#244 · Open Source Vulnerability · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-126837"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#245 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/9700-good-mixmail-fresh-uhqgoodtimes-cloud.719098\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#245 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#247 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-file-upload-509-mk2-cloud-m-x-mk2-private-base"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#247 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#248 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-260k-Swiss-Data-Migros-ch-customer-crm-available"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#248 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "migros.ch"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#248 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#249 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298723\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#249 · Vulnerability · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#250 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/bf.st\/Thread-SELLING-Iraq-Vaccination-Centers-Database-Officials-Included-817k"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#250 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.hn"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#251 · Ransomware · leak site",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion\/site\/blog?uuid=8dcd6633-4b6f-4d29-9687-f065a628c1ee"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#251 · Ransomware · leak site",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#251 · Ransomware · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "sferaglobal.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#252 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-%F0%9F%9A%80-m-x-hotmail-mail-access-full-private-fresh-366108"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#252 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#252 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#253 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-132874"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#254 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/breached.st\/threads\/943k-indonesia-seabank-co-id-digital-bank-customer-pii-and-kyc-verification-records-gj8lre"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#254 · Data Breach · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "seabank.co.id"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#254 · Data Breach · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "breached.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#255 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/patched.to\/Thread-private-m-x-hotmail-mail-access-full-private-fresh-fresh-366107"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#255 · Logs · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "hotmail.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#255 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "patched.to"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#256 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Other-1-8gb-%E2%AD%90%EF%B8%8F-STEALER-LOGS-FULL-LOGS-%E2%AD%90%EF%B8%8F--2200369"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#256 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#257 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Other-85m-%E2%9A%A1-URL-LOGIN-PASS-HQ-%E2%9A%A1--2200368"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#257 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#258 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-138263"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#259 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion\/topic\/298721\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#259 · Data Breach · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#260 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-Bureau-van-Dijk-%E2%80%93-A-Moody-s-Analytics-Company"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#260 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#260 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "bvdinfo.com"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#260 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#260 · Data Leak · mentioned",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "gofile.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#261 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Email-Pass-700-%E2%9C%A8-HOTMAIL-MIX-VALID-MAIL-ACCESS-%E2%9C%A8--2200367"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#261 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#263 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/xforums.st\/threads\/logs-fresh-900mb-from-08-12-2026.719097\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#263 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "xforums.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#264 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "http:\/\/pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion\/Thread-2024-Planes-Pilots-Licenses-plus-No-Fly-List"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#264 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#264 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "gofile.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#264 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "pwnforums.st"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#265 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147358"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#266 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141475"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#267 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-141165"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#268 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darknetarmy.st\/threads\/%E2%AD%90%EF%B8%8Flogs-fresh-900mb-from-08-12-2026%E2%AD%90%EF%B8%8F-%E2%98%81.230102\/"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#268 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darknetarmy.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#269 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-%E2%AD%90%EF%B8%8FLOGS-FRESH-900MB-FROM-08-12-2026%E2%AD%90%EF%B8%8F-%E2%98%81"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#269 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#270 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/cracked.st\/Thread-Other-%E2%AD%90%EF%B8%8FLOGS-FRESH-900MB-FROM-08-12-2026%E2%AD%90%EF%B8%8F-%E2%98%81"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#270 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "cracked.st"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#271 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/leakforum.io\/Thread-Leak-%E2%AD%90%EF%B8%8FLOGS-FRESH-900MB-FROM-08-12-2026%E2%AD%90%EF%B8%8F-%E2%98%81"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#271 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "leakforum.io"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#272 · Data Leak · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/darkforums.ru\/Thread-DATABASE-MINSA-80-M-PANAMA"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#272 · Data Leak · victim",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "minsa.gob.pa"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#272 · Data Leak · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "darkforums.as"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#273 · Logs · post",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "url",
+        "value" : "https:\/\/nulledbb.com\/thread-%E2%AD%90%EF%B8%8FLOGS-FRESH-900MB-FROM-08-12-2026%E2%AD%90%EF%B8%8F-%E2%98%81"
+      },
+      {
+        "category" : "Network activity",
+        "comment" : "#273 · Logs · forum",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "domain",
+        "value" : "nulledbb.com"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#274 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-77631"
+      },
+      {
+        "category" : "External analysis",
+        "comment" : "#275 · Critical CVE · vulnerability",
+        "first_seen" : "2026-12-09T00:00:00Z",
+        "to_ids" : false,
+        "type" : "vulnerability",
+        "value" : "CVE-2026-147360"
+      }
+    ],
+    "date" : "2026-12-09",
+    "distribution" : "0",
+    "info" : "A.K Threat Hub Report — Period: 9 December 2026",
+    "Tag" : [
+      {
+        "name" : "tlp:clear"
+      }
+    ],
+    "threat_level_id" : "2"
+  }
+}
