@@ -1,8 +1,8 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 10 December 2026
 ====================================================================================================
-255 incidents, numbered as in the PDF report (#1 is the newest). Generated 10 December 2026, 08:38
-by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
+255 incidents, numbered as in the PDF report (#1 is the newest). Generated 11 December 2026, 06:48
+GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
 CATEGORIES
@@ -5496,7 +5496,7 @@ synchronization components....
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N
   Vendor             PaperCut
 
-#22   2026-12-10 06:26   MEDIUM (score 35)
+#22   2026-12-10 06:26   MEDIUM (score 40)
 CVE-2026-131840: The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User
 Registration & Login Form, User...
 ----------------------------------------------------------------------------------------------------
@@ -5590,7 +5590,7 @@ for WordPress is...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H
   Vendor             databasebackup
 
-#106   2026-12-10 03:49   MEDIUM (score 35)
+#106   2026-12-10 03:49   MEDIUM (score 45)
 CVE-2026-149213: Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability
 in validate_external_user...
 ----------------------------------------------------------------------------------------------------
@@ -5640,7 +5640,7 @@ chromic_pdf allows an...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
   Vendor             bitcrowd
 
-#163   2026-12-10 02:30   MEDIUM (score 35)
+#163   2026-12-10 02:30   HIGH (score 50)
 CVE-2026-148955: A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the
 function wfaStaCliCommand of...
 ----------------------------------------------------------------------------------------------------
@@ -5659,7 +5659,7 @@ function wfaStaCliCommand of...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#174   2026-12-10 02:15   MEDIUM (score 35)
+#174   2026-12-10 02:15   MEDIUM (score 45)
 CVE-2026-148954: A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is
 the function check of the...
 ----------------------------------------------------------------------------------------------------
@@ -5678,7 +5678,7 @@ the function check of the...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#186   2026-12-10 02:00   MEDIUM (score 35)
+#186   2026-12-10 02:00   MEDIUM (score 45)
 CVE-2026-148952: A vulnerability was determined in D-Link DIR-685 1.01/2.02b02. The affected element
 is the function...
 ----------------------------------------------------------------------------------------------------
@@ -5697,7 +5697,7 @@ is the function...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             D-Link
 
-#223   2026-12-10 00:49   MEDIUM (score 35)
+#223   2026-12-10 00:49   MEDIUM (score 45)
 CVE-2026-149139: AlchemyCMS 8.4.0 before 8.4.8 contains a stored cross-site scripting vulnerability
 that allows Editor or...
 ----------------------------------------------------------------------------------------------------
@@ -6549,7 +6549,7 @@ access
   Screenshot available  true
   Screenshot count      2
 
-#190   2026-12-10 01:44   HIGH (score 65)
+#190   2026-12-10 01:44   CRITICAL (score 85)
 Alleged sale of NemesIIS RCE exploit tool (CVE-2026-142748) for Windows IIS/ASP.NET
 ----------------------------------------------------------------------------------------------------
   Source type           Dark web forum monitoring
