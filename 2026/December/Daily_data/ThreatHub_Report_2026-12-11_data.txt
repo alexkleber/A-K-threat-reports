@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 11 December 2026
 ====================================================================================================
-173 incidents, numbered as in the PDF report (#1 is the newest). Generated 11 December 2026, 06:48
+173 incidents, numbered as in the PDF report (#1 is the newest). Generated 12 December 2026, 14:42
 GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
@@ -4027,7 +4027,7 @@ the shared upgrader in...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H
   Vendor             kite-org, Kite
 
-#145   2026-12-11 01:48   MEDIUM (score 35)
+#145   2026-12-11 01:48   MEDIUM (score 45)
 CVE-2026-149967: Pangolin before 1.27.0 contains an incorrect authorization vulnerability in
 createTarget() and updateTarget()...
 ----------------------------------------------------------------------------------------------------
@@ -4087,7 +4087,7 @@ arbitrary options-object...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
   Vendor             node-wkhtmltopdf
 
-#160   2026-12-11 00:32   MEDIUM (score 35)
+#160   2026-12-11 00:32   MEDIUM (score 40)
 CVE-2026-96779: NewClaw is a local-first cognitive assistant with persistent semantic memory, native
 tool calling, provider...
 ----------------------------------------------------------------------------------------------------
@@ -4452,7 +4452,7 @@ Istio authorization policy
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L
   CWEs               CWE-668, CWE-862, CWE-923
 
-#126   2026-12-11 02:27   MEDIUM (score 30)
+#126   2026-12-11 02:27   MEDIUM (score 40)
 GHSA-c84m-p8px-4wpx: Spiral Framework: Session id path traversal in spiral/session leading to
 arbitrary file write
 ----------------------------------------------------------------------------------------------------
