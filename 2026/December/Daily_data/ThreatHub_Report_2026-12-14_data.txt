@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 14 December 2026
 ====================================================================================================
-183 incidents, numbered as in the PDF report (#1 is the newest). Generated 14 December 2026, 06:00
+183 incidents, numbered as in the PDF report (#1 is the newest). Generated 15 December 2026, 07:29
 GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
@@ -4612,7 +4612,7 @@ the Swoole handler that...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
   Vendor             Yurunsoft
 
-#109   2026-12-14 04:02   MEDIUM (score 35)
+#109   2026-12-14 04:02   HIGH (score 50)
 CVE-2026-151154: FusionPBX through 5.6.5 contains an OS command injection vulnerability in the
 inbound fax hangup hook...
 ----------------------------------------------------------------------------------------------------
