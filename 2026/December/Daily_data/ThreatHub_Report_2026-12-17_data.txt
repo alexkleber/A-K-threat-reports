@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 17 December 2026
 ====================================================================================================
-258 incidents, numbered as in the PDF report (#1 is the newest). Generated 17 December 2026, 06:33
+258 incidents, numbered as in the PDF report (#1 is the newest). Generated 18 December 2026, 06:56
 GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
@@ -5844,7 +5844,7 @@ data that can lead to...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
   Vendor             davidfcarr
 
-#111   2026-12-17 03:25   MEDIUM (score 35)
+#111   2026-12-17 03:25   MEDIUM (score 45)
 CVE-2026-154719: @remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the
 sql tagged-template helper...
 ----------------------------------------------------------------------------------------------------
@@ -5921,7 +5921,7 @@ allows unauthenticated...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
   Vendor             AnalogJ
 
-#115   2026-12-17 03:25   MEDIUM (score 35)
+#115   2026-12-17 03:25   MEDIUM (score 40)
 CVE-2026-154738: HeadlessX before 2.2.0 contains a missing authentication vulnerability in the
 dashboard catch-all API proxy...
 ----------------------------------------------------------------------------------------------------
