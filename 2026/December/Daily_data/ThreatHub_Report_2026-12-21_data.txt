@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 21 December 2026
 ====================================================================================================
-170 incidents, numbered as in the PDF report (#1 is the newest). Generated 21 December 2026, 05:53
+170 incidents, numbered as in the PDF report (#1 is the newest). Generated 22 December 2026, 17:01
 GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
@@ -3870,7 +3870,7 @@ Buyer seeks 3-letter or single-character YouTube handle for personal use
 CRITICAL CVE — 9 incidents
 ====================================================================================================
 
-#74   2026-12-21 03:45   MEDIUM (score 35)
+#74   2026-12-21 03:45   HIGH (score 50)
 CVE-2026-156441: Quantum CatDV Server before 10.8.1 does not properly restrict creation of user
 accounts. A remote attacker...
 ----------------------------------------------------------------------------------------------------
@@ -3889,7 +3889,7 @@ accounts. A remote attacker...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N
   Vendor             Quantum
 
-#75   2026-12-21 03:45   MEDIUM (score 35)
+#75   2026-12-21 03:45   MEDIUM (score 45)
 CVE-2026-156256: A vulnerability was detected in Linksys Velop LN1100
 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the...
 ----------------------------------------------------------------------------------------------------
@@ -3931,7 +3931,7 @@ This impacts an unknown...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Linksys
 
-#109   2026-12-21 03:00   MEDIUM (score 35)
+#109   2026-12-21 03:00   MEDIUM (score 45)
 CVE-2026-156254: A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects
 the function ExecSysCommand...
 ----------------------------------------------------------------------------------------------------
@@ -3951,7 +3951,7 @@ the function ExecSysCommand...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Linksys
 
-#144   2026-12-21 01:30   MEDIUM (score 35)
+#144   2026-12-21 01:30   HIGH (score 50)
 CVE-2026-156245: A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an
 unknown part of the file...
 ----------------------------------------------------------------------------------------------------
@@ -3970,7 +3970,7 @@ unknown part of the file...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             TRENDnet
 
-#153   2026-12-21 01:16   MEDIUM (score 35)
+#153   2026-12-21 01:16   MEDIUM (score 40)
 CVE-2026-91974: xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks
 authentication on the /api/update...
 ----------------------------------------------------------------------------------------------------
@@ -3987,7 +3987,7 @@ authentication on the /api/update...
   CWEs         CWE-306
   Status       Received
 
-#159   2026-12-21 00:30   MEDIUM (score 35)
+#159   2026-12-21 00:30   MEDIUM (score 45)
 CVE-2026-156241: A security flaw has been discovered in Linksys Velop LN1100 1.0.9.216616. This
 impacts the function...
 ----------------------------------------------------------------------------------------------------
@@ -4029,7 +4029,7 @@ the function...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P
   Vendor             Linksys
 
-#170   2026-12-21 00:00   MEDIUM (score 35)
+#170   2026-12-21 00:00   MEDIUM (score 45)
 CVE-2026-156239: A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted
 element is the function...
 ----------------------------------------------------------------------------------------------------
