@@ -1,0 +1,3089 @@
+A.K THREAT HUB — INCIDENT DATA
+Period: 25 December 2026
+====================================================================================================
+112 incidents, numbered as in the PDF report (#1 is the newest). Generated 25 December 2026, 06:50
+GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
+[.]) and record counts are as claimed by the poster.
+
+CATEGORIES
+  Logs ...............................................................................     75    67%
+  Data Breach ........................................................................     15    13%
+  Accounts ...........................................................................      8     7%
+  Vulnerability ......................................................................      5     4%
+  Cyber Attack .......................................................................      3     3%
+  Ransomware .........................................................................      3     3%
+  Critical CVE .......................................................................      2     2%
+  Malware ............................................................................      1     1%
+
+====================================================================================================
+LOGS — 75 incidents
+====================================================================================================
+
+#1   2026-12-25 08:47   LOW (score 10)
+URL:LOGIN:PASS [ULP] URLS
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:47
+  UUID                  2b8d9790-8ba2-4c89-89f6-c6e9fb69b113
+  Actors                MonkeyBase
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Darknet Army
+  Forum domain          darknetarmy[.]io
+  Forum code            DNA
+  Board                 Info Stealers Logs
+  URL                   hxxps://darknetarmy[.]st/threads/%E2%AD%90%EF%B8%8F%E2%98%81url-login-pass%E2%AD%90%EF%B8%8F-ulp-%E2%AD%90%EF%B8%8Furls%E2%AD%90%EF%B8%8F.255053/
+  Preview               The source is a post with a title labeled 'URL:LOGIN:PASS [ULP] URLS' and no
+                        body text. The title suggests a collection of URL, login and password
+                        combinations, a format often associated with credential dumps. The source
+                        does not state its origin, contents, size or whether the data is genuine, so
+                        these details cannot be confirmed from the source alone.
+  Screenshot available  true
+  Screenshot count      1
+
+#2   2026-12-25 08:46   LOW (score 10)
+URL:LOGIN:PASS combo list advertised with no accessible body content
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:46
+  UUID                  2b328c0a-1376-4c50-b8b2-e078e689035e
+  Actors                gsmfix
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Combolists & Dumps
+  URL                   hxxps://crackingx[.]com/threads/110472/
+  Preview               The thread title indicates a URL:LOGIN:PASS credential combo list tagged as
+                        ULP and URLS, but no post body is available to confirm quantities, target
+                        services, or freshness. No victim organization or country can be supported
+                        from the available evidence.
+  Screenshot available  true
+  Screenshot count      1
+
+#4   2026-12-25 08:42   LOW (score 10)
+URL:LOGIN:PASS[ULP]URLS
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:42
+  UUID                  01244e37-f440-4bc2-8970-3996965a8c2b
+  Actors                maicolpg19
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Cloud Logs
+  URL                   hxxps://leakforum[.]io/Thread-%E2%AD%90%EF%B8%8F%E2%98%81URL-LOGIN-PASS%E2%AD%90%EF%B8%8F-ULP-%E2%AD%90%EF%B8%8FURLS%E2%AD%90%EF%B8%8F--45782
+  Preview               The source is a post titled URL:LOGIN:PASS [ULP] URLS, which suggests a list
+                        of website URLs paired with login credentials in a URL:login:password
+                        format. The source text is empty, so no contents, victims, origin, or
+                        verification details can be confirmed from it.
+  Screenshot available  true
+  Screenshot count      1
+
+#6   2026-12-25 08:40   LOW (score 10)
+URL:login:password combo list posted with no accessible body content
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:40
+  UUID                  bc605054-df77-4ea1-b55c-02ada45e6f63
+  Actors                hangover934
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Altenens
+  Forum domain          altenens[.]is
+  Forum code            AE
+  Board                 Combo List
+  URL                   hxxps://altenens[.]is/threads/star-url-login-passstar-ulp-starurlsstar.3067664/unread
+  Preview               The thread title references a URL:LOGIN:PASS format credential combo list
+                        described as ULP URLs, but no post body is available to confirm quantity,
+                        target services, or validation claims. The AE section hint and title suggest
+                        credential combo material, which is not verified by the body.
+  Screenshot available  true
+  Screenshot count      1
+
+#7   2026-12-25 08:38   LOW (score 10)
+URL:LOGIN:PASS (ULP) credential log lists advertised by hangover2055
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:38
+  UUID                  87f36f75-29e8-4235-aee8-0186e8c5f53b
+  Actors                hangover2055
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 NulledBB
+  Forum domain          nulledbb[.]com
+  Forum code            NB
+  Board                 Dumps
+  URL                   hxxps://nulledbb[.]com/thread-%E2%AD%90%EF%B8%8F%E2%98%81URL-LOGIN-PASS%E2%AD%90%EF%B8%8F-ULP-%E2%AD%90%EF%B8%8FURLS%E2%AD%90%EF%B8%8F--2380754
+  Preview               The thread advertises URL:LOGIN:PASS (ULP) credential lists, apparently
+                        stealer-style logs organized by URL. The post body contains no further
+                        details such as quantity, source, price, or specific targeted services.
+  Actor credits         3.37K
+  Actor posts           1,899
+  Actor rank            Fulltime Member
+  Actor reactions       12
+  Actor reputation      0
+  Screenshot available  true
+  Screenshot count      1
+
+#8   2026-12-25 08:05   LOW (score 10)
+[6537 LOGS] DAILY DROP 24 DEC — FRESH CLOUD
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:05
+  UUID                  82096a13-8391-427c-84e7-aa55822a633a
+  Actors                daxus
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 DarkForums
+  Forum domain          darkforums[.]as
+  Forum code            DF
+  Board                 Stealer Logs
+  URL                   hxxps://darkforums[.]ru/Thread-%E2%AD%90%EF%B8%8F-6537-LOGS-%E2%9A%94%EF%B8%8F-DAILY-DROP-24-DEC-%E2%80%94-FRESH-CLOUD
+  Preview               The quoted source contains only a headline and no body text. The headline
+                        advertises a daily drop of 6,537 logs dated 24 December, described as fresh
+                        cloud. The source does not state what the logs contain, where they came
+                        from, or how they were obtained, so these details cannot be verified from
+                        it.
+  Screenshot available  true
+  Screenshot count      1
+
+#13   2026-12-25 07:37   LOW (score 16)
+Combo list of 17,586 mixed mail:pass credentials with FA entries
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:37
+  UUID                  78fb991e-e1c0-447b-9ac2-2e3704a0f5a8
+  Actors                hqcombospace
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-17-586-mixed-mail-pass-with-fa
+  Preview               The thread offers a combo list of 17,586 mixed email:password entries,
+                        described in the title as including FA. The body is hidden behind a
+                        registration/login wall, so no further details about targets, validation, or
+                        freshness could be verified.
+  Actor credits         0
+  Actor joined          Aug 2023
+  Actor posts           832
+  Actor rank            Member
+  Actor reactions       46
+  Actor reputation      0
+  Actor threads         832
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#14   2026-12-25 07:23   LOW (score 22)
+Actor shares 400K ULP logs described as fresh, ultra-high-quality, one-hand
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:23
+  UUID                  ea7b68b3-c963-4008-9c71-d9b178a8ce28
+  Actors                Cloudredhat
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-nova-400k-ulp-logs-uhq-fresh-one-hand
+  Preview               The thread advertises 400K ULP (URL:login:password) log entries described as
+                        UHQ, fresh and one-hand. The download content is hidden behind registration,
+                        so no specific victim, target services or further details are available.
+  Actor credits         0
+  Actor joined          Nov 2026
+  Actor posts           771
+  Actor rank            Nova
+  Actor reactions       45
+  Actor reputation      8
+  Actor threads         770
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#15   2026-12-25 07:16   LOW (score 10)
+X1523 mixed mail access combo list offered
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:16
+  UUID                  8eddcf03-025b-4d0c-979f-ff05083c4b80
+  Actors                Cloudredhat
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-nova-x1523-mix-mail-access-hq
+  Preview               The thread title advertises a mixed mail access list named X1523, which
+                        suggests email account credential material. The body is hidden behind a
+                        registration requirement, so the quantity, format, and validation claims
+                        cannot be verified.
+  Actor credits         0
+  Actor joined          Nov 2026
+  Actor posts           768
+  Actor rank            Nova
+  Actor reactions       45
+  Actor reputation      8
+  Actor threads         767
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#16   2026-12-25 07:13   LOW (score 10)
+Mixed mail access listing offered in X3971 thread
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:13
+  UUID                  2bb3d9e9-8fda-40c0-b344-b35c6073e31a
+  Actors                Cloudredhat
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-nova-x3971-mix-mail-access-hq
+  Preview               The thread title refers to a mixed mail access collection labeled X3971,
+                        suggesting email account credential material. The body is hidden behind a
+                        registration requirement, so no quantity, validation claims, or target
+                        details can be verified.
+  Actor credits         0
+  Actor joined          Nov 2026
+  Actor posts           767
+  Actor rank            Nova
+  Actor reactions       45
+  Actor reputation      8
+  Actor threads         766
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#17   2026-12-25 07:03   LOW (score 10)
+⎝ 3900 ⎠ GOOD MIXMAIL FRESH UHQGOODTIMES CLOUD
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:03
+  UUID                  bbbe5849-7417-4053-8c1f-badd7daa19fe
+  Actors                Lexser01
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Mail Access & Combolists
+  URL                   hxxps://xforums[.]st/threads/3900-good-mixmail-fresh-uhqgoodtimes-cloud.722518/
+  Preview               The source provides only a title and no body text. The title appears to be a
+                        promotional listing advertising a set of 3,900 items described as a GOOD
+                        MIXMAIL, FRESH and UHQ, with a GOODTIMES CLOUD label. The listings purpose
+                        and the nature of the items are not stated in the source and cannot be
+                        verified from it.
+  Screenshot available  true
+  Screenshot count      1
+
+#20   2026-12-25 06:01   LOW (score 10)
+[3.4K] Hotmail Valid Mail Access 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 06:01
+  UUID                  abd844c7-0913-46ef-b797-d58de0d12478
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Mail Access & Combolists
+  URL                   hxxps://xforums[.]st/threads/3-4k-hotmailvalid-mail-access-25-12.722511/
+  Preview               A listing titled [3.4K] Hotmail Valid Mail Access 25.12 appears to advertise
+                        about 3,400 Hotmail mail accounts described as valid access, with the 25.12
+                        label possibly indicating a date or batch. The source provides no body text,
+                        so the seller, price, verification claims and collection method are not
+                        stated. The title suggests a possible sale of compromised email account
+                        access, which is unconfirmed from the source alone.
+  Screenshot available  true
+  Screenshot count      1
+
+#21   2026-12-25 05:54   LOW (score 10)
+Trax shares USA and Europe mail access mix combo list dated 24.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:54
+  UUID                  d5aabc74-7291-4699-9408-c837af28957b
+  Actors                Trax
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-%E2%8F%B9%E2%98%83%EF%B8%8Fx714-usa-europe-mail-access-mix%E2%98%83%EF%B8%8F%E2%8F%B9-24-12
+  Preview               The thread advertises a mail access mix covering USA and Europe, dated
+                        24.12, as an old-data release. The body states the material was first shared
+                        in closed groups 4-7+ days before going public, but the content itself is
+                        hidden behind a registration wall and no record count is visible.
+  Actor credits         0
+  Actor joined          Aug 2024
+  Actor posts           5,212
+  Actor rank            Royal
+  Actor reactions       587
+  Actor reputation      2
+  Actor threads         4,395
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#22   2026-12-25 05:44   LOW (score 10)
+Actor shares 496 Hotmail mail access entries labeled as old data
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:44
+  UUID                  14124523-e7c3-4beb-9c9b-4f0e503b5fd4
+  Actors                Trax
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-%E2%8F%B9%E2%98%83%EF%B8%8Fx496-hotmail-mail-access%E2%98%83%EF%B8%8F%E2%8F%B9-24-12
+  Preview               The thread advertises 496 Hotmail mail access entries, described as old data
+                        and labeled HOTMAIL VIP CLOUD. The post says the data was first shared in
+                        closed groups 4-7+ days before going public, and the body content is hidden
+                        behind a registration requirement.
+  Actor credits         0
+  Actor joined          Aug 2024
+  Actor posts           5,210
+  Actor rank            Royal
+  Actor reactions       587
+  Actor reputation      2
+  Actor threads         4,394
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#24   2026-12-25 05:27   LOW (score 16)
+Combo list of 54,821 private mail:pass credentials described as fresh for 2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:27
+  UUID                  5cf48b16-1cd3-4e68-977f-d4ede13cf843
+  Actors                AiCombo
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-54-821-private-fa-good-line-fresh-2026-mail-pass
+  Preview               The thread title advertises a file of 54,821 private email:password
+                        (Mail:Pass) combo entries described as fresh for 2026. No post body was
+                        available, so the title is the only evidence and no target service, country,
+                        or validation details can be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#25   2026-12-25 05:25   LOW (score 10)
+Mixed mail access list offered in combo list section
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:25
+  UUID                  59b24f6d-d719-466b-af1f-8d2e4a33e45e
+  Actors                Cloudredhat
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-nova-x285-mix-mail-access-hq
+  Preview               The thread title advertises a mixed mail access list labeled as an access
+                        HQ. The post body is hidden behind a registration requirement, so no record
+                        count, provider list, or validation claims could be verified.
+  Actor credits         0
+  Actor joined          Nov 2026
+  Actor posts           764
+  Actor rank            Nova
+  Actor reactions       45
+  Actor reputation      8
+  Actor threads         763
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#26   2026-12-25 05:24   LOW (score 16)
+Actor offers 54,821 private email:password combo entries described as fresh for 2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:24
+  UUID                  9d2bdfc7-5091-45d4-a152-75810be358d2
+  Actors                AiCombo
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Combolist
+  URL                   hxxps://leakforum[.]io/Thread-Leak-54-821-Private-FA-Good-Line-Fresh-2026-Mail-Pass
+  Preview               The thread title claims a combo list of 54,821 private mail:password
+                        entries, described as fresh and of good quality for 2026. The post body is
+                        hidden behind a registration wall, so no further details on target services,
+                        country, or validation are available.
+  Actor joined          Aug 2026
+  Actor posts           1.031
+  Actor rank            Posting Freak
+  Actor reactions       32
+  Actor reputation      0
+  Actor threads         1.031
+  Screenshot available  true
+  Screenshot count      1
+
+#28   2026-12-25 05:12   LOW (score 10)
+Approximately 3.4K Hotmail valid mail access credentials offered
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:12
+  UUID                  d063d390-702b-49e7-aa94-d4595e037bd2
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Darknet Army
+  Forum domain          darknetarmy[.]io
+  Forum code            DNA
+  Board                 Combolists
+  URL                   hxxps://darknetarmy[.]st/threads/3-4k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-25-12.254815/
+  Preview               The thread title claims about 3.4K Hotmail accounts with valid mail access,
+                        dated 25.12. No post body was available to verify the credential format,
+                        validation method, or freshness beyond the title.
+  Screenshot available  true
+  Screenshot count      1
+
+#29   2026-12-25 05:11   LOW (score 10)
+Hotmail valid mail access combo list, approximately 3.4K entries, dated 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:11
+  UUID                  c3dca806-5640-4d44-b1ce-8191b4b3154c
+  Actors                IamGhost
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Combolists
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-3-4K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-25-12
+  Preview               The thread title advertises a Hotmail valid mail access list of about 3.4K
+                        entries, labeled with the date 25.12. No post body content is available, so
+                        the claimed validity and access details cannot be verified.
+  Screenshot available  true
+  Screenshot count      1
+
+#30   2026-12-25 05:10   LOW (score 10)
+Combo list of approximately 3.4K Hotmail valid mail access entries
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:10
+  UUID                  c7b81ebb-6bec-42f4-9bb1-bd0bf8db471a
+  Actors                redcloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Altenens
+  Forum domain          altenens[.]is
+  Forum code            AE
+  Board                 Combo List
+  URL                   hxxps://altenens[.]is/threads/3-4k-high-voltagehotmailhigh-voltagevalid-mail-access-25-12.3067642/unread
+  Preview               The thread title advertises roughly 3.4K Hotmail valid mail access entries,
+                        labeled with a 25.12 date marker. No post body was available, so the
+                        quantity and validity claim are taken only from the title and no further
+                        details about format or freshness can be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#31   2026-12-25 05:09   LOW (score 10)
+Hotmail valid mail access combo list of about 3.4K accounts, dated 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:09
+  UUID                  0ed7f6e6-e1f6-4ee7-a1f2-673d95071ab8
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-3-4k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-25-12
+  Preview               The thread title advertises a Hotmail valid mail access combo list
+                        containing approximately 3.4K entries, labeled with the date 25.12. No post
+                        body is available, so the validity and format of the credentials cannot be
+                        verified.
+  Screenshot available  true
+  Screenshot count      1
+
+#32   2026-12-25 05:09   LOW (score 10)
+Hotmail valid mail access list, approximately 3.4K entries, dated 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:09
+  UUID                  316af19c-1a35-4144-94d2-792f6143a7ec
+  Actors                Unknown
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Combolists
+  URL                   hxxps://demonforums[.]net/Thread-3-4K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-25-12
+  Preview               The thread title advertises a list of approximately 3.4K Hotmail mail access
+                        entries described as valid, labeled with the date 25.12. No post body was
+                        available, so the credential format, validation method and sourcing cannot
+                        be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#33   2026-12-25 05:08   LOW (score 10)
+3.4K valid Hotmail mail access credentials offered (25.12 batch)
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:08
+  UUID                  e497a736-fe71-435e-a0c9-c74a7cb8c0f7
+  Actors                tutuba4m
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 NulledBB
+  Forum domain          nulledbb[.]com
+  Forum code            NB
+  Board                 Dumps
+  URL                   hxxps://nulledbb[.]com/thread-3-4K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-25-12
+  Preview               The thread title advertises roughly 3.4K valid Hotmail mail access entries
+                        labeled 25.12. No post body is available, so format, validation method, and
+                        price are not stated.
+  Screenshot available  true
+  Screenshot count      1
+
+#34   2026-12-25 05:07   LOW (score 10)
+Actor offers 3.4K Hotmail valid mail access credentials dated 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:07
+  UUID                  59623d2b-b6d2-4974-8611-2bcd077b468a
+  Actors                redcloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Combolists & Dumps
+  URL                   hxxps://crackingx[.]com/threads/110459/
+  Preview               The thread title claims about 3.4K Hotmail valid mail access entries,
+                        labeled with the date 25.12. No post body was available, so the quantity and
+                        date are the only concrete details supported by the title.
+  Screenshot available  true
+  Screenshot count      1
+
+#35   2026-12-25 05:05   LOW (score 22)
+Actor shares 455K fresh ULP logs (URL:login:password)
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:05
+  UUID                  a5b3a079-e0d1-4db5-8c07-5a8bb1e4a8bd
+  Actors                Cloudredhat
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-nova-455k-ulp-logs-fresh-hq
+  Preview               The thread title advertises 455K fresh, high-quality ULP
+                        (URL:login:password) logs. The post body is hidden behind a login wall, so
+                        no further details about sources, targeted services, or delivery are
+                        available.
+  Actor credits         0
+  Actor joined          Nov 2026
+  Actor posts           758
+  Actor rank            Nova
+  Actor reactions       45
+  Actor reputation      8
+  Actor threads         757
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#36   2026-12-25 05:02   LOW (score 16)
+Mail access combo list of about 26.8K valid mail accounts
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:02
+  UUID                  47080584-965f-4bf0-b61b-4569f3d9ce1f
+  Actors                IamGhost
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Combolists
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-26-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-25-12
+  Preview               The thread title advertises a mix of roughly 26.8K mail access entries
+                        described as valid, dated 25.12. No post body was available, so the claimed
+                        validity and credential format could not be verified.
+  Screenshot available  true
+  Screenshot count      1
+
+#37   2026-12-25 05:02   LOW (score 16)
+Mixed valid mail access combo list of about 26.8K entries, dated 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:02
+  UUID                  5b4a940b-d0e5-44b7-b707-4a4af3d966a2
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Darknet Army
+  Forum domain          darknetarmy[.]io
+  Forum code            DNA
+  Board                 Combolists
+  URL                   hxxps://darknetarmy[.]st/threads/26-8k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-25-12.254797/
+  Preview               The thread title advertises a mixed set of about 26.8K valid mail access
+                        entries labeled 25.12. No post body is available, so the credential format,
+                        target mail services and validation method cannot be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#38   2026-12-25 05:00   LOW (score 16)
+[26.8K] Mix Valid Mail Access 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:00
+  UUID                  f467a044-fe9e-4116-9fc2-22563acff597
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Mail Access & Combolists
+  URL                   hxxps://xforums[.]st/threads/26-8k-mix-valid-mail-access-25-12.722510/
+  Preview               The source is a bare title with no body text. It appears to advertise a set
+                        of about 26.8K valid mail access entries, labeled as a mix and dated 25.12.
+                        The source does not state what the entries contain, how they were obtained,
+                        or who posted them, so these details cannot be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#39   2026-12-25 04:59   LOW (score 16)
+Mixed valid mail access combo list offered, quantity of 26.8K
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:59
+  UUID                  5288980f-e3db-4e3e-9a2a-2b712895bf41
+  Actors                redcloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Altenens
+  Forum domain          altenens[.]is
+  Forum code            AE
+  Board                 Combo List
+  URL                   hxxps://altenens[.]is/threads/26-8k-sparkles-mix-sparkles-valid-mail-access-25-12.3067640/unread
+  Preview               The thread title claims a mixed list of valid mail access credentials dated
+                        25.12, with a stated quantity of 26.8K entries. No post body was available,
+                        so the country, target services, and validation details could not be
+                        confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#40   2026-12-25 04:59   LOW (score 16)
+Mixed valid mail access batch of 26.8K entries offered (25.12)
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:59
+  UUID                  b122405c-9631-49f5-b5b4-dae36f9325fe
+  Actors                tutuba4m
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 NulledBB
+  Forum domain          nulledbb[.]com
+  Forum code            NB
+  Board                 Dumps
+  URL                   hxxps://nulledbb[.]com/thread-26-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-25-12
+  Preview               The thread title advertises a mixed batch of 26.8K valid mail access entries
+                        labeled 25.12. No post body was available, so no further details such as
+                        format, price, or targeted services are supported.
+  Screenshot available  true
+  Screenshot count      1
+
+#41   2026-12-25 04:58   LOW (score 16)
+Mixed valid mail access combo list of approximately 26.8K entries
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:58
+  UUID                  4c86d3d7-3e41-40c0-8435-fbcf74eeacb3
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Combolist
+  URL                   hxxps://leakforum[.]io/Thread-26-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-25-12
+  Preview               The thread title advertises a mixed list of mail access credentials
+                        described as valid, dated 25.12, with about 26.8K entries. No post body was
+                        available to confirm the format, target services, or validation results.
+  Screenshot available  true
+  Screenshot count      1
+
+#42   2026-12-25 04:58   LOW (score 16)
+Mixed valid mail access combo list containing 26.8K entries, dated 25.12
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:58
+  UUID                  72010941-27a0-44d3-a3d5-cf50d5a4f302
+  Actors                RedCloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-26-8k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-25-12
+  Preview               The thread title advertises a mixed combo list of valid mail access
+                        credentials, listed as 26.8K entries and labeled with the date 25.12. No
+                        post body was available, so the country, targeted services and validation
+                        method cannot be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#43   2026-12-25 04:58   LOW (score 16)
+Mixed valid mail access combo list of about 26.8K entries
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:58
+  UUID                  34b8721d-ca09-48fe-bd9f-e00e37e8ae81
+  Actors                Unknown
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Combolists
+  URL                   hxxps://demonforums[.]net/Thread-26-8K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-25-12
+  Preview               The thread title advertises a mixed list of approximately 26.8K valid mail
+                        access entries, dated 25.12. No post body was available, so the specific
+                        mail providers, credential format, and validation method cannot be
+                        confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#44   2026-12-25 04:56   LOW (score 16)
+Mixed set of 26.8K valid mail access entries advertised as private and UHQ
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:56
+  UUID                  7e19f6cc-d86f-499f-a29e-1609d2a52818
+  Actors                redcloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Combolists & Dumps
+  URL                   hxxps://crackingx[.]com/threads/110457/
+  Preview               The post advertises a mixed set of valid mail access entries, described as
+                        private and UHQ, with a stated date of 25.12.2026. The title gives a count
+                        of 26.8K, while the download filename references 26.7K, and buyers are
+                        directed to a Telegram contact, @tutuba5m.
+  Actor joined          4 Apr 2025
+  Actor points          77
+  Actor posts           0
+  Actor rank            Thunder
+  Actor reactions       810
+  Screenshot available  true
+  Screenshot count      1
+
+#46   2026-12-25 04:48   LOW (score 16)
+26K mixed-country cracked SMTP mail access offered by @smtps4you
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:48
+  UUID                  d521be72-1867-4bee-8e65-5e7a93fd6511
+  Actors                smtps4youaws
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Sellers Section
+  URL                   hxxps://crackingx[.]com/threads/110456/
+  Preview               The thread title advertises 26K cracked SMTP mail access entries from mixed
+                        countries, attributed to @smtps4you. No post body was available, so no
+                        pricing, format, or validation details are supported.
+  Screenshot available  true
+  Screenshot count      1
+
+#47   2026-12-25 04:48   LOW (score 16)
+Mixed-country mail access SMTP credential list of 26K entries cracked by actor smtps4you
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:48
+  UUID                  0c79b7d6-2794-421a-8b32-2f931ad07765
+  Actors                smtps4foryou
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-26k%E2%9C%85mix-country%E2%9C%85mail-access%E2%9C%89%EF%B8%8Fsmtps-cracked-by-smtps4you%E2%9C%85
+  Preview               The thread title advertises a file of about 26K mixed-country mail access
+                        SMTP credentials that the actor says were cracked. No post body was
+                        available, so the country breakdown, validation status, and formats are
+                        unverified.
+  Screenshot available  true
+  Screenshot count      1
+
+#48   2026-12-25 04:48   LOW (score 16)
+Mixed-country email access combo list with 26K SMTP credentials cracked by smtps4you
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:48
+  UUID                  aeb79bac-f583-4474-86d6-96a93dab0b8f
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Combolists
+  URL                   hxxps://demonforums[.]net/Thread-Email-Pass-26K%E2%9C%85MIX-COUNTRY%E2%9C%85MAIL-ACCESS%E2%9C%89%EF%B8%8FSMTPs-Cracked-By-smtps4you%E2%9C%85
+  Preview               The thread title describes a mixed-country combo list of roughly 26,000
+                        email access entries, described as mail access and SMTP credentials,
+                        attributed to the handle smtps4you. No post body was available, so the
+                        country mix, validation status, and credential format cannot be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#50   2026-12-25 04:25   LOW (score 10)
+Hotmail mail:pass combo list with FA offered for download
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:25
+  UUID                  0ec0a7d0-43b2-476e-81dc-2c63ce547110
+  Actors                hqcombospace
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-1-425-hotmail-mail-pass-with-fa
+  Preview               The thread title claims a file of 1,425 Hotmail mail:pass combinations,
+                        described as including FA. The post body is hidden behind a registration
+                        prompt, so the format, validation status and freshness of the credentials
+                        cannot be confirmed.
+  Actor credits         0
+  Actor joined          Aug 2023
+  Actor posts           830
+  Actor rank            Member
+  Actor reactions       46
+  Actor reputation      0
+  Actor threads         830
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#52   2026-12-25 04:17   LOW (score 10)
+ULP 2.083.030 sorterrequest[.]cloud
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:17
+  UUID                  296d8627-8ee4-483b-ae98-94e2c767b2fb
+  Actors                SorterRequest
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Logs
+  URL                   hxxps://xforums[.]st/threads/ulp-2-083-030-sorterrequest-cloud.722503/
+  Preview               The quoted source provides only a title, which references ULP 2.083.030 and
+                        the domain sorterrequest[.]cloud. It contains no body text, so its content,
+                        context and claims cannot be verified or summarized further.
+  Screenshot available  true
+  Screenshot count      1
+
+#55   2026-12-25 03:46   LOW (score 10)
+Hotmail mail access listing dated 23.12 with no accessible body
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:46
+  UUID                  c6575b25-bab1-4a4e-8add-7c5dd303f960
+  Actors                Trax
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-%E2%8F%B9%E2%9C%88%EF%B8%8Fx974-hotmail-mail-access%E2%9C%88%EF%B8%8F%E2%8F%B9-23-12
+  Preview               The thread title advertises Hotmail mail access material dated 23.12, and
+                        the thread is in a combo list section. No post body was available, so
+                        quantity, price, and validation claims cannot be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#56   2026-12-25 03:31   LOW (score 10)
+Actor shares 150 Minecraft cookies
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:31
+  UUID                  20d4e835-6824-415b-aea0-8139c165e7b3
+  Actors                royahassam
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Combolists & Dumps
+  URL                   hxxps://crackingx[.]com/threads/110449/
+  Preview               The actor posts a drop of 150 Minecraft cookies, described in the post as
+                        Minecraft cookie material. The post body is minimal and provides no further
+                        details on validation, collection method, or delivery terms.
+  Actor joined          26 Nov 2026
+  Actor points          1
+  Actor posts           1
+  Actor rank            Newbie
+  Actor reactions       0
+  Screenshot available  true
+  Screenshot count      1
+
+#57   2026-12-25 03:26   MEDIUM (score 30)
+ULP list of 2,083,030 entries tied to sorterrequest[.]cloud shared in dumps section
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:26
+  UUID                  1607d59c-695c-4150-8a26-be56d7d329d2
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Dumps
+  URL                   hxxps://demonforums[.]net/Thread-%E1%95%99-%E2%80%A2%CC%80-%E1%97%9C-%E2%80%A2%CC%81-%E1%95%97-ULP-2-083-030-sorterrequest-cloud-%E1%95%99-%E2%80%A2%CC%80-%E1%97%9C-%E2%80%A2%CC%81-%E1%95%97
+  Preview               The thread title advertises a ULP (URL:login:password) dump of 2,083,030
+                        entries associated with sorterrequest[.]cloud. No post body is available, so
+                        the contents, format details, and any victim cannot be verified.
+  Screenshot available  true
+  Screenshot count      1
+
+#68   2026-12-25 02:50   LOW (score 16)
+22,890 Hotmail email:password combo entries with 2FA reportedly included
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:50
+  UUID                  f7334683-98ca-4cf6-ab69-bf1c2fb891f2
+  Actors                hqcombospace
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-22-890-hotmail-mail-pass-with-fa
+  Preview               The thread title claims a file of 22,890 Hotmail mail:pass entries with FA,
+                        which is likely a reference to two-factor authentication status. No post
+                        body content was available to verify the credential format, validation
+                        status, or source of the combo.
+  Screenshot available  true
+  Screenshot count      1
+
+#69   2026-12-25 02:46   LOW (score 16)
+Combo list of 22,890 Hotmail mail:pass credentials with FA claimed
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:46
+  UUID                  66717873-b39b-4a57-b2f0-ffba3e4e5a4d
+  Actors                hqcombo
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Combolist
+  URL                   hxxps://leakforum[.]io/Thread-Leak-22-890-Hotmail-Mail-Pass-with-FA
+  Preview               The thread offers a combo list of 22,890 Hotmail email:password pairs, with
+                        the title indicating two-factor authentication (FA) is present on the
+                        entries. The body is hidden behind a registration or login prompt, so no
+                        further details on validation or freshness are visible.
+  Actor joined          Aug 2026
+  Actor posts           730
+  Actor rank            Senior Member
+  Actor reactions       30
+  Actor reputation      0
+  Actor threads         730
+  Screenshot available  true
+  Screenshot count      1
+
+#70   2026-12-25 02:27   LOW (score 10)
+Actor advertises cloud of mixed data types from targets in 65+ countries across multiple continents
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:27
+  UUID                  19cb105f-04f5-429c-a7f3-4e1d2b9f5cf3
+  Actors                tmsa7f16
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Unknown
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Forum 9
+  URL                   hxxps://crackingx[.]com/threads/110444/
+  Preview               The thread title says a cloud holds many types of data from any target
+                        across more than 65 countries in Europe, Asia, Africa, America and
+                        Australia. No post body is available, so no specific victim, data fields,
+                        volume or price can be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#71   2026-12-25 02:25   LOW (score 22)
+Actor offers 101.8K mail access entries described as fresh
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:25
+  UUID                  a480a6b5-920e-4712-b230-68ac54358e34
+  Actors                vultapower
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-%E2%9A%A1-mail-access-101-8k-fresh-%E2%9A%A1
+  Preview               The thread title advertises 101.8K mail access entries described as fresh,
+                        posted by vultapower. No post body is available, so the data format, source,
+                        validation and pricing are not stated.
+  Screenshot available  true
+  Screenshot count      1
+
+#73   2026-12-25 02:15   LOW (score 10)
+Listing Advertising 5 GB of WHITE CLOUD Logs, Dated 24 Dec, Described as Fresh Logs
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:15
+  UUID                  fe5b7d82-b15b-4e6b-9372-ebecee5bab5d
+  Actors                whitefreelogs
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Logs
+  URL                   hxxps://xforums[.]st/threads/logs-white-cloud-5-gb-24-dec-fresh-logs.722496/
+  Preview               A marketplace-style listing, with the title as its only available content,
+                        advertises 5 GB of WHITE CLOUD logs dated 24 Dec and describes them as
+                        fresh. The sellers claims are unverified. The listings wording suggests it
+                        offers compromised-credential or infostealer-style log data for sale, but
+                        the source does not confirm the datas origin, contents or authenticity, and
+                        no seller or platform details are provided.
+  Screenshot available  true
+  Screenshot count      1
+
+#74   2026-12-25 02:13   LOW (score 10)
+Hermes Traffic advertises daily stealer log subscriptions with a free sample
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:13
+  UUID                  a969b204-069e-4019-8c54-ae21d09cc52c
+  Actors                MultaSupport
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-hermes-traffic-freebie-logs
+  Preview               The actor MultaSupport advertises Hermes Traffic, a service reselling daily
+                        stealer logs reposted from sources such as FateTraffic, Moon, Russia34 and
+                        Roy, with about an hour of delay from the original drop. Pricing is $25 for
+                        a weekly subscription and $85 for a monthly subscription, a freebie sample
+                        is offered behind hidden content, and the contact is @HermesTSupport.
+  Actor credits         0
+  Actor joined          Jun 2026
+  Actor posts           278
+  Actor rank            Nova
+  Actor reactions       14
+  Actor reputation      0
+  Actor threads         278
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#75   2026-12-25 02:10   LOW (score 10)
+Actor seeks recommendations for cookie link sources and private cookie links for any domain
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:10
+  UUID                  0c635675-793a-40d5-9a1c-aedda61ba415
+  Actors                anpa43
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               tor
+  URL                   hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300126/
+  Preview               The user anpa43 asks the community to recommend the best cookie link
+                        provider currently on the market. They also ask whether anyone can supply
+                        private cookie links covering all domains, and ask for contact to arrange a
+                        deal.
+  Actor joined          01/17/25
+  Actor posts           70
+  Actor rank            Paid registration
+  Actor reputation      0
+  Screenshot available  true
+  Screenshot count      1
+
+#76   2026-12-25 02:09   MEDIUM (score 30)
+Alleged sale of 1000+ compromised Netflix accounts with authentication cookies
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:09
+  UUID                  858b2dc4-882d-4cdc-af3e-127e15058682
+  Actors                OpenG1ftbot
+  Victim                Netflix
+  Country               USA
+  Sector                Entertainment/Streaming
+  Victim site           netflix[.]com
+  Network               telegram
+  URL                   hxxps://t[.]me/openG1ft/82
+  Preview               Threat actor offering 1000+ stolen Netflix accounts from multiple countries
+                        (Japan, US, UK, EU) for $50. Accounts include full metadata, cookies for
+                        direct login without OTP, and billing information. Seller claims accounts
+                        are active and current members across various subscription tiers (Basic,
+                        Standard, Premium).
+  Screenshot available  true
+  Screenshot count      2
+
+#78   2026-12-25 02:04   MEDIUM (score 30)
+1.1 million URL:login:password high-quality credential logs shared by blackcloudd
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:04
+  UUID                  3dd377a4-735c-4c45-abcf-703d32d6642a
+  Actors                blackcloudd
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-%E2%98%81-1-1-million-url-login-pass-hq-%E2%98%81
+  Preview               The thread title advertises 1.1 million URL:login:password entries described
+                        as high quality. No post body is available, so the source, target services,
+                        and any validation claims cannot be confirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#79   2026-12-25 02:04   LOW (score 10)
+Actor shares 5 GB of fresh White Cloud stealer logs dated 24 December
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:04
+  UUID                  b894139a-8401-4b61-892c-a62f7f5d9b01
+  Actors                whitefreelogs
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-%E2%AD%90%EF%B8%8F-logs-white-cloud-5-gb-24-dec-fresh-logs-%E2%AD%90%EF%B8%8F
+  Preview               The thread title advertises a 5 GB set of fresh White Cloud logs dated 24
+                        December. No post body is available, so contents, victims, and delivery
+                        method are not specified.
+  Screenshot available  true
+  Screenshot count      1
+
+#80   2026-12-25 02:03   LOW (score 10)
+Actor advertises cloud of data from any target across 65+ countries on all continents
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:03
+  UUID                  5937f17e-dca0-43fd-a8c0-97962b862574
+  Actors                x32x32x32x32x2xxa
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 BlackBones
+  Forum domain          blackbones[.]cc
+  Forum code            BLACKBONES
+  Board                 Virtual Carding
+  URL                   hxxps://blackbones[.]cc/threads/many-type-of-data-from-any-target-and-65-country-from-continents-of-europe-asia-africa-america-australia-in-this-cloud.27621/
+  Preview               The thread title claims a cloud offering many types of data from any target
+                        across more than 65 countries in Europe, Asia, Africa, America and
+                        Australia. The post has no body text, so no specific data fields,
+                        quantities, prices or victims are given.
+  Actor joined          Dec 25, 2026
+  Actor points          0
+  Actor posts           1
+  Actor rank            Registered
+  Actor reactions       0
+  Screenshot available  true
+  Screenshot count      1
+
+#82   2026-12-25 01:59   LOW (score 10)
+Actor offers 5 GB of fresh White Cloud stealer logs dated 24 December
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:59
+  UUID                  c303f64b-c227-4c54-a4ed-0219ee186450
+  Actors                whitelogs
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 NulledBB
+  Forum domain          nulledbb[.]com
+  Forum code            NB
+  Board                 Cracking
+  URL                   hxxps://nulledbb[.]com/thread-%E2%AD%90%EF%B8%8F-LOGS-WHITE-CLOUD-5-GB-24-DEC-FRESH-LOGS-%E2%AD%90%EF%B8%8F
+  Preview               The thread title advertises a 5 GB batch of fresh logs labeled White Cloud,
+                        dated 24 December. No post body was available, so no further details such as
+                        pricing, contents, or delivery method are supported.
+  Screenshot available  true
+  Screenshot count      1
+
+#83   2026-12-25 01:58   LOW (score 10)
+Listing Titled LOGS WHITE CLOUD [5 GB] 24 DEC FRESH LOGS
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:58
+  UUID                  4eb04b96-91b3-4027-9f26-99fbccaf5f00
+  Actors                whitefreelogs
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  URL                   hxxps://raidforums[.]im/Thread-CLOUD-%E2%AD%90%EF%B8%8F-LOGS-WHITE-CLOUD-5-GB-24-DEC-FRESH-LOGS-%E2%AD%90%EF%B8%8F
+  Preview               A post with the title LOGS WHITE CLOUD [ 5 GB ] 24 DEC FRESH LOGS advertises
+                        a 5 GB set of logs dated 24 December, described as fresh. The source
+                        contains only this title and no body text, so the posts contents, seller,
+                        price, and the nature of the logs cannot be confirmed from the source.
+  Screenshot available  true
+  Screenshot count      1
+
+#84   2026-12-25 01:57   LOW (score 10)
+Actor offers fresh 5 GB cloud logs dated 24 December
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:57
+  UUID                  aa0c5f3d-5f09-4f2e-ab47-02d0c1889743
+  Actors                whitelogs
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Cloud Logs
+  URL                   hxxps://leakforum[.]io/Thread-Leak-%E2%AD%90%EF%B8%8F-LOGS-WHITE-CLOUD-5-GB-24-DEC-FRESH-LOGS-%E2%AD%90%EF%B8%8F
+  Preview               The thread advertises a 5 GB set of fresh cloud logs labeled WHITE CLOUD and
+                        dated 24 December. The body is hidden behind a registration wall, so no
+                        further details such as log fields, country, or price are verifiable.
+  Actor joined          Sep 2026
+  Actor posts           33
+  Actor rank            Member
+  Actor reactions       10
+  Actor reputation      0
+  Actor threads         33
+  Screenshot available  true
+  Screenshot count      1
+
+#86   2026-12-25 01:48   MEDIUM (score 30)
+Combo list of 45 million URL:login:password entries advertised as high-quality private ULP data
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:48
+  UUID                  12e768b5-7a65-4bda-a49c-3e1ba26f1fa4
+  Actors                Alio221
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Altenens
+  Forum domain          altenens[.]is
+  Forum code            AE
+  Board                 Combo List
+  URL                   hxxps://altenens[.]is/threads/high-voltage-45m-uhq-ulp-url-login-password-private-100-24-12-2026high-voltage.3067611/unread
+  Preview               The thread advertises a combo list of about 45 million entries in
+                        URL:LOGIN:PASSWORD (ULP) format, described with the labels UHQ (ultra high
+                        quality) and private with a stated 100% validity claim. No post body was
+                        available, so the country, target services and collection method cannot be
+                        verified.
+  Screenshot available  true
+  Screenshot count      1
+
+#87   2026-12-25 01:47   MEDIUM (score 30)
+45M URL:LOGIN:PASSWORD ULP credential lines advertised as private, dated 24/12/2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:47
+  UUID                  b87e1ef1-b6fb-42ca-b50b-77b8c0cedebf
+  Actors                Unknown
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Dumps
+  URL                   hxxps://demonforums[.]net/Thread-Request-%E2%9A%A1-45M-UHQ-ULP-URL-LOGIN-PASSWORD-PRIVATE-100-24-12-2026%E2%9A%A1
+  Preview               The thread title advertises roughly 45 million URL:LOGIN:PASSWORD (ULP)
+                        credential entries, described as UHQ and private, with a date of 24/12/2026.
+                        No post body is available, so no specific victim, price, or delivery details
+                        are supported.
+  Screenshot available  true
+  Screenshot count      1
+
+#88   2026-12-25 01:47   LOW (score 10)
+[45M] - UHQ ULP || URL:LOGIN:PASSWORD || PRIVATE 100% || - 24/12/2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:47
+  UUID                  9e72526d-09ce-42da-96c6-cc4f6655cc84
+  Actors                crazyjay
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Cloud Logs
+  URL                   hxxps://leakforum[.]io/Thread-Leak-%E2%9A%A1-45M-UHQ-ULP-URL-LOGIN-PASSWORD-PRIVATE-100-24-12-2026%E2%9A%A1
+  Preview               The source is a post whose title advertises a 45-million-entry credential
+                        list in URL:LOGIN:PASSWORD format, described as UHQ (ultra high quality),
+                        PRIVATE and 100%, dated 24/12/2026. The source text is empty, so the posts
+                        contents, sellers, provenance and the accuracy of these claims cannot be
+                        verified from this material.
+  Screenshot available  true
+  Screenshot count      1
+
+#89   2026-12-25 01:46   MEDIUM (score 30)
+Combo list of about 45 million URL:login:password credentials advertised as high-quality private ULP
+data
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:46
+  UUID                  0509a8ea-25c5-487f-bbc6-b40e0f57ae94
+  Actors                mr_daadaa
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Combolists & Dumps
+  URL                   hxxps://crackingx[.]com/threads/110441/
+  Preview               The thread advertises a combo list of approximately 45 million
+                        URL:login:password (ULP) entries, described as private and 100% quality,
+                        dated 24/12/2026. The post body contains only a download link prompt, so no
+                        target services, validation details, or victim information are verifiable.
+  Actor joined          16 Sep 2025
+  Actor points          78
+  Actor posts           5
+  Actor rank            Newbie
+  Actor reactions       561
+  Screenshot available  true
+  Screenshot count      1
+
+#96   2026-12-25 01:12   MEDIUM (score 30)
+1.1 Million - URL Login Pass HQ
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:12
+  UUID                  9da9a953-d07c-4ab8-b1ba-a177b3da6058
+  Actors                blackcloud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Logs
+  URL                   hxxps://xforums[.]st/threads/1-1-million-url-login-pass-hq.722489/
+  Preview               The source consists only of a title with no body text. The title advertises
+                        a claimed collection of 1.1 million URL login credentials, described as high
+                        quality (HQ). The source gives no details on origin, contents, or
+                        verification, so the claim is unconfirmed.
+  Screenshot available  true
+  Screenshot count      1
+
+#98   2026-12-25 00:58   MEDIUM (score 30)
+Post Titled 1.1 Million - URL Login Pass HQ Advertising Login Credentials
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:58
+  UUID                  ce8180a5-446e-4bcb-b8c6-c205a00b7772
+  Actors                blackcloudx
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Darknet Army
+  Forum domain          darknetarmy[.]io
+  Forum code            DNA
+  Board                 Info Stealers Logs
+  URL                   hxxps://darknetarmy[.]st/threads/%E2%98%81-1-1-million-url-login-pass-hq-%E2%98%81.254369/
+  Preview               A post titled 1.1 Million - URL Login Pass HQ advertises roughly 1.1 million
+                        URL, login and password entries, according to its title. The source contains
+                        no body text, so its claims, origin, and the authenticity of any data are
+                        unverified. The title suggests a possible credential-leak or
+                        credential-trading listing, which is a concern for account security, but no
+                        further details are available from this source.
+  Screenshot available  true
+  Screenshot count      1
+
+#99   2026-12-25 00:58   MEDIUM (score 30)
+1.1 million URL:login:password logs advertised as high quality
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:58
+  UUID                  a0b1d915-55d5-41ce-9342-cd1f98f0be10
+  Actors                blackcloudx
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 NulledBB
+  Forum domain          nulledbb[.]com
+  Forum code            NB
+  Board                 Dumps
+  URL                   hxxps://nulledbb[.]com/thread-%E2%98%81-1-1-MILLION-URL-LOGIN-PASS-HQ-%E2%98%81
+  Preview               The thread title advertises 1.1 million URL:login:password entries described
+                        as high quality (HQ). No post body is available, so the source, price,
+                        targeted services and delivery method are not stated.
+  Screenshot available  true
+  Screenshot count      1
+
+#100   2026-12-25 00:57   LOW (score 10)
+1.1 MILLION - URL LOGIN PASS HQ
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:57
+  UUID                  11e269b8-6586-4370-8e83-327a8612babe
+  Actors                blackkcloudd
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  URL                   hxxps://raidforums[.]im/Thread-URL-LOGIN-PASS-%E2%98%81-1-1-MILLION-URL-LOGIN-PASS-HQ-%E2%98%81
+  Preview               The source is a short promotional-style title claiming a collection of 1.1
+                        million URL, login, and password combinations. The body text is empty, so no
+                        further details, origin, or verification of the claim are available. The
+                        listings wording suggests a possible advertisement for stolen credentials,
+                        but this cannot be confirmed from the source alone.
+  Screenshot available  true
+  Screenshot count      1
+
+#101   2026-12-25 00:57   MEDIUM (score 30)
+Approximately 1.1 million URL:login:password logs advertised
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:57
+  UUID                  d87fa1de-b225-46ab-852c-247e5e1607a6
+  Actors                alex2022
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Cloud Logs
+  URL                   hxxps://leakforum[.]io/Thread-Leak-%E2%98%81-1-1-MILLION-URL-LOGIN-PASS-HQ-%E2%98%81
+  Preview               The thread title claims about 1.1 million URL:login:password log entries,
+                        described as high quality. The body is hidden behind a registration or login
+                        wall, so no further details on log source, geography, or validation are
+                        available.
+  Actor joined          Jun 2026
+  Actor posts           137
+  Actor rank            Member
+  Actor reactions       36
+  Actor reputation      1
+  Actor threads         137
+  Screenshot available  true
+  Screenshot count      1
+
+#102   2026-12-25 00:52   LOW (score 10)
+Fresh ~3GB Logs Pack
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:52
+  UUID                  c5b07d33-0c8f-4f45-98ed-03eb96e2e3a1
+  Actors                emirb1234124
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Darknet Army
+  Forum domain          darknetarmy[.]io
+  Forum code            DNA
+  Board                 Info Stealers Logs
+  URL                   hxxps://darknetarmy[.]st/threads/fresh-3gb-logs-pack.254347/
+  Preview               The source is a short listing titled Fresh ~3gb logs pack with no body text.
+                        It advertises a pack of roughly 3 GB of logs described as fresh. The source
+                        does not state the contents, origin, seller, or price, so the nature of the
+                        data cannot be verified. In underground marketplaces, logs often refers to
+                        stolen data, but the source does not confirm that here.
+  Screenshot available  true
+  Screenshot count      1
+
+#104   2026-12-25 00:47   LOW (score 10)
+Actor Gotcha210 offers fresh logs pack of about 3GB
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:47
+  UUID                  91b41c51-8c8f-475b-965b-e5747552d13a
+  Actors                Gotcha210
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 ASCarding
+  Forum domain          ascarding[.]net
+  Forum code            AS
+  Board                 Forum 56
+  URL                   hxxps://ascarding[.]net/threads/20932/
+  Preview               The thread title advertises a fresh logs pack of roughly 3GB posted by
+                        Gotcha210. No post body was available, so log type, contents, price and
+                        delivery details are unknown.
+  Screenshot available  true
+  Screenshot count      1
+
+#105   2026-12-25 00:47   LOW (score 10)
+Actor shares fresh logs pack of about 3GB in freebie section
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:47
+  UUID                  d24a9367-63c7-48d4-b66d-ff66d8f9e64d
+  Actors                ticks
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 BlackBones
+  Forum domain          blackbones[.]cc
+  Forum code            BLACKBONES
+  Board                 Freebie
+  URL                   hxxps://blackbones[.]cc/threads/fresh-3gb-logs-pack.27619/
+  Preview               The thread title indicates the actor ticks is sharing a fresh logs pack of
+                        roughly 3GB in a freebie section. No post body was available, so the log
+                        type, contents and any targeted services are unknown.
+  Screenshot available  true
+  Screenshot count      1
+
+#106   2026-12-25 00:47   LOW (score 10)
+Fresh ~3GB Logs Pack
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:47
+  UUID                  c24997c7-5af9-44a3-af61-84e167caf38c
+  Actors                mahinluxe
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Cloud Logs
+  URL                   hxxps://leakforum[.]io/Thread-Fresh-3gb-logs-pack
+  Preview               The source is a short listing titled Fresh ~3gb logs pack with no body text.
+                        It advertises a pack of roughly 3 GB of logs described as fresh. The source
+                        does not state what the logs contain, where they were obtained, or who is
+                        offering them. In threat-intelligence contexts, logs often refers to stolen
+                        credential or infostealer data, but the source itself does not confirm this.
+  Screenshot available  true
+  Screenshot count      1
+
+#107   2026-12-25 00:46   LOW (score 10)
+Fresh logs pack of approximately 3 GB offered
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:46
+  UUID                  c3fd3e25-7ef8-464b-a758-18d37c9d842e
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Dumps
+  URL                   hxxps://demonforums[.]net/Thread-Fresh-3gb-logs-pack
+  Preview               The thread title advertises a fresh logs pack of roughly 3 GB. No post body
+                        is available, so the log type, contents, price and delivery method are not
+                        stated.
+  Screenshot available  true
+  Screenshot count      1
+
+#108   2026-12-25 00:35   LOW (score 16)
+Actor advertises 46,541 fresh stealer logs from Eagle live traffic
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:35
+  UUID                  85018766-7b24-4a8b-9526-dedbab6f1623
+  Actors                Alio221
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Altenens
+  Forum domain          altenens[.]is
+  Forum code            AE
+  Board                 Combo List
+  URL                   hxxps://altenens[.]is/threads/starnew-stealer-logs-46541-fresh-from-eagle-live-traffic-logs-24-12-2026-star.3067603/unread
+  Preview               The thread title claims 46,541 fresh stealer logs sourced from Eagle live
+                        traffic and dated 24/12/2026. The post body is unavailable, so the stolen
+                        data fields, geography and any victim details cannot be verified.
+  Screenshot available  true
+  Screenshot count      1
+
+#109   2026-12-25 00:33   LOW (score 16)
+New Stealer Logs: 46,541 (Fresh) from Eagle Live Traffic Logs, 24/12/2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:33
+  UUID                  2472e83f-995a-40b1-864c-f225df1b3aef
+  Actors                crazyjay
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 LeakForum
+  Forum domain          leakforum[.]io
+  Forum code            LF
+  Board                 Cloud Logs
+  URL                   hxxps://leakforum[.]io/Thread-Leak-%E2%AD%90%EF%B8%8FNEW-STEALER-LOGS-46541-FRESH-FROM-EAGLE-LIVE-TRAFFIC-LOGS-24-12-2026-%E2%AD%90%EF%B8%8F
+  Preview               A post with this headline advertises 46,541 freshly collected stealer logs,
+                        attributed to Eagle Live traffic logs and dated 24/12/2026. The source
+                        contains no body text, so the claims cannot be verified and no further
+                        details about the origin, contents or distribution of the logs are
+                        available.
+  Screenshot available  true
+  Screenshot count      1
+
+#110   2026-12-25 00:31   LOW (score 16)
+Fresh stealer logs (46,541) from Eagle live traffic dated 24/12/2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:31
+  UUID                  615984c1-a250-4264-a80b-ecc37707dbda
+  Actors                Unknown
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 Demonforums
+  Forum domain          demonforums[.]net
+  Forum code            DM
+  Board                 Dumps
+  URL                   hxxps://demonforums[.]net/Thread-Request-%E2%AD%90%EF%B8%8FNEW-STEALER-LOGS-46541-FRESH-FROM-EAGLE-LIVE-TRAFFIC-LOGS-24-12-2026-%E2%AD%90%EF%B8%8F
+  Preview               The thread title advertises 46,541 fresh stealer logs sourced from Eagle
+                        live traffic, dated 24/12/2026. No post body was available, so no further
+                        details about contents, price, or delivery are supported.
+  Screenshot available  true
+  Screenshot count      1
+
+#111   2026-12-25 00:29   LOW (score 16)
+Stealer logs allegedly totaling 46,541 entries, fresh, from Eagle live traffic logs dated 24/12/2026
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:29
+  UUID                  f2bfe547-f24c-4957-b8bd-ec3e6d46c079
+  Actors                mr_daadaa
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 CrackingX
+  Forum domain          crackingx[.]com
+  Forum code            CX
+  Board                 Combolists & Dumps
+  URL                   hxxps://crackingx[.]com/threads/110434/
+  Preview               The actor advertises a download of 46,541 fresh stealer logs described as
+                        live traffic logs from Eagle, dated 24/12/2026. The post body contains only
+                        a download link prompt, so no further details on log fields, geography, or
+                        validation are provided.
+  Actor joined          16 Sep 2025
+  Actor points          78
+  Actor posts           5
+  Actor rank            Newbie
+  Actor reactions       561
+  Screenshot available  true
+  Screenshot count      1
+
+#112   2026-12-25 00:09   LOW (score 22)
+Actor offers 101.8K fresh mail access entries
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:09
+  UUID                  7f8d7ffc-40cc-473e-bcae-41797fc85c49
+  Actors                vultapower
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Credentials
+  Network               openweb
+  Forum                 XForums
+  Forum domain          xforums[.]st
+  Forum code            XF
+  Board                 Other Leaks
+  URL                   hxxps://xforums[.]st/threads/mail-access-101-8k-fresh.722485/
+  Preview               The thread title advertises 101.8K fresh mail access entries posted by
+                        vultapower. No post body is available, so no further details such as format,
+                        price, or targeted services are supported.
+  Screenshot available  true
+  Screenshot count      1
+
+====================================================================================================
+DATA BREACH — 15 incidents
+====================================================================================================
+
+#10   2026-12-25 07:51   HIGH (score 65)
+Alleged breach of Bolivias Ministry of Health system exposing SEGIP personal identification data
+offered for sale
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:51
+  UUID                  4e7f8091-0c82-4d34-9dc8-0b04f83cbbd6
+  Actors                kyc
+  Victim                Ministerio de Salud de Bolivia (MINSALUD)
+  Country               Bolivia
+  Sector                Government - Health
+  Victim site           Unknown
+  Data type             Personal Data
+  Network               openweb
+  Forum                 DarkForums
+  Forum domain          darkforums[.]as
+  Forum code            DF
+  Board                 Leaks Market
+  URL                   hxxps://darkforums[.]ru/Thread-Selling-BOLIVIA-MINSALUD-SEGIP-300
+  Preview               The actor claims to have breached the Bolivian Health Government (MINSALUD)
+                        system, which held data originating from SEGIP (Servicio General de
+                        Identificación Personal), and is selling the full dump for $300 with pricing
+                        and proof via DM. The listed fields include id, names, surnames, document
+                        number, date of birth, sex, marital status, nationality, address, phone,
+                        email, place of birth, department and municipality.
+  Actor joined          Dec 2026
+  Actor posts           10
+  Actor rank            Members
+  Actor reputation      0
+  Actor threads         10
+  Screenshot available  true
+  Screenshot count      1
+
+#12   2026-12-25 07:39   CRITICAL (score 70)
+Alleged breach of Bolivian Ministry of Health system exposing SEGIP personal identification records,
+offered for 300 USD in Monero
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:39
+  UUID                  3ee3490d-8082-4986-9b5c-9a93f76ac9a8
+  Actors                kyc
+  Victim                Ministerio de Salud (MINSALUD)
+  Country               Bolivia
+  Sector                Government
+  Victim site           Unknown
+  Data type             Personal Data
+  Network               openweb
+  Forum                 DarkForums
+  Forum domain          darkforums[.]as
+  Forum code            DF
+  Board                 Databases
+  URL                   hxxps://darkforums[.]ru/Thread-DATABASE-LEAK-MINSALUD-SEGIP-PAID
+  Preview               The actor claims to have breached the Health Government (MINSALUD) system,
+                        which held data from SEGIP (the General Personal Identification Service).
+                        The listed fields include id, names, surnames, document number, date of
+                        birth, sex, marital status, nationality, address, phone, email, place of
+                        birth, department and municipality. A JSON sample is shown and the dataset
+                        is priced at 300 USD in Monero, with the full content hidden behind a reply
+                        wall.
+  Actor joined          Dec 2026
+  Actor posts           9
+  Actor rank            Members
+  Actor reputation      0
+  Actor threads         9
+  Screenshot available  true
+  Screenshot count      2
+
+#23   2026-12-25 05:31   HIGH (score 62)
+Saudi medical database with ~980,000 patients allegedly offered for sale as full dump or access
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 05:31
+  UUID                  501ede6a-6586-468e-aae4-e861e1fe5ae8
+  Actors                shizonameee
+  Victim                Unknown
+  Country               Saudi Arabia
+  Sector                Healthcare
+  Victim site           Unknown
+  Data type             Medical Records
+  Network               openweb
+  Forum                 Spear
+  Forum domain          spear[.]cx
+  Forum code            SP
+  Board                 Databases
+  URL                   hxxps://spear[.]st/Thread-Saudi-Arabia-Middle-East-Medical-database-%E2%80%94-980k-patients-%E2%80%94-full-dump-or-access
+  Preview               The actor is selling a private, non-public Saudi medical database said to
+                        cover multiple healthcare providers, offered as a full dump or access.
+                        Rounded figures claimed are ~980,000 patients, ~1,090,000 patient profiles,
+                        ~984,000 auth/OAuth records and ~66,000 consultations, with fields including
+                        full name, phone, date of birth and address.
+  Actor credits         10
+  Actor joined          Dec 2026
+  Actor posts           1
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         1
+  Screenshot available  true
+  Screenshot count      1
+
+#49   2026-12-25 04:33   CRITICAL (score 70)
+Alleged PW[.]live database of over 42.1 million records exposed, including user emails and school
+activity events
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:33
+  UUID                  e9e77a22-04c9-4f48-b678-a30c29c5226b
+  Actors                Marx1337
+  Victim                PW
+  Country               India
+  Sector                Education
+  Victim site           pw[.]live
+  Data type             Database Dump
+  Network               openweb
+  Forum                 XSS
+  Forum domain          xss[.]is
+  Forum code            XSS
+  Board                 Section 105
+  URL                   hxxps://xss[.]mx/threads/150480/
+  Preview               The actor Marx1337 advertises a PW[.]live database of roughly 42.1 million
+                        records spread across several CSV files, including cn_26_27.csv (41M
+                        records, 29 GB) and events.csv (883.9K records). The samples show user email
+                        addresses, school codes, event types, school names, user agents and
+                        timestamps, and the post cites Similarweb and Semrush traffic estimates to
+                        show the platforms scale.
+  Actor rank            RAM
+  Screenshot available  true
+  Screenshot count      2
+
+#51   2026-12-25 04:23   CRITICAL (score 85)
+Actor offers per-person lookups from alleged Comune di Roma registry of ~2.8M residents
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:23
+  UUID                  8388149f-8acd-47b8-bdaa-8b802aa6eb4c
+  Actors                Flozy
+  Victim                Comune di Roma
+  Country               Italy
+  Sector                Government
+  Victim site           Unknown
+  Data type             Personal Data
+  Network               openweb
+  Forum                 BreachForums
+  Forum domain          breached[.]hn
+  Forum code            BF3
+  Board                 Sellers Place
+  URL                   hxxps://bf[.]st/Thread-SELLING-Rome-registry-2-8M-residents-one-record-at-a-time
+  Preview               The actor claims to hold the full Comune di Roma resident archive of about
+                        2.8 million people and offers individual lookups by name, tax code or
+                        address rather than selling the database. Returned fields are name, surname,
+                        codice fiscale, date of birth, sex and address. Prices range from €6 per
+                        lookup to €280 for 100, plus €18 per street number, €60 per street and from
+                        €120 for borough extractions, delivered as CSV/Excel/JSON within 24 hours.
+  Actor joined          Nov 2024
+  Actor posts           14
+  Actor rank            VIP
+  Actor reputation      0
+  Actor threads         7
+  Screenshot available  true
+  Screenshot count      1
+
+#61   2026-12-25 03:12   CRITICAL (score 70)
+Database of 2.1M US financial users offered for sale
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:12
+  UUID                  5f812d27-40de-4e25-8dde-d6116ad58e47
+  Actors                reaperr
+  Victim                Unknown
+  Country               USA
+  Sector                Financial Services
+  Victim site           Unknown
+  Data type             Database Dump
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Sellers Place
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-SELLING-US-Financial-users-DB-2-1M
+  Preview               The actor reaperr advertises a database of 2.1M financial users tagged as
+                        US. No post body is available, so the specific source organization, data
+                        fields, and price are not stated.
+  Screenshot available  true
+  Screenshot count      1
+
+#62   2026-12-25 03:02   HIGH (score 50)
+Collection of 87 Odoo database backups from unprotected managers offered for $120, including Proalca
+and KRMAN
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:02
+  UUID                  8e901900-b9b6-4701-a7d2-3a74887cd9dc
+  Actors                bossman1337
+  Victim                Paste
+  Country               Unknown
+  Sector                Unknown
+  Victim site           paste[.]rs
+  Data type             Database Dump
+  Network               openweb
+  Forum                 BreachForums
+  Forum domain          breached[.]hn
+  Forum code            BF3
+  Board                 Leaks Market
+  URL                   hxxps://bf[.]st/Thread-SELLING-Odoo-DBs-%E2%80%94-87-full-backups-Proalca-KRMAN-Estrella-Cartotec-%E2%80%94-120-OBO
+  Preview               The actor sells 87 full Odoo database backups allegedly pulled from public
+                        unprotected database managers, including Proalca (VE) with 5,571 partners
+                        and 95 bank accounts, and KRMAN (LY) with 5,660 partners and 5,951 orders.
+                        The post also claims 346 user logins and 184 password hashes extracted, 15
+                        cracked admin/admin accounts, and a 10-record plaintext sample. The price is
+                        $120 OBO in BTC/XMR/USDT, with escrow offered.
+  Actor joined          Dec 2026
+  Actor posts           10
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         10
+  Screenshot available  true
+  Screenshot count      1
+
+#63   2026-12-25 03:01   HIGH (score 56)
+KRMAN (Libya) database backup with 5,660 partners and 5,951 orders offered for $70
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:01
+  UUID                  1d0565cf-4c0b-49a4-868d-6d808b8b8d86
+  Actors                bossman1337
+  Victim                KRMAN
+  Country               Libya
+  Sector                Unknown
+  Victim site           krman[.]ly
+  Data type             Database Dump
+  Network               openweb
+  Forum                 BreachForums
+  Forum domain          breached[.]hn
+  Forum code            BF3
+  Board                 Leaks Market
+  URL                   hxxps://bf[.]st/Thread-SELLING-KRMAN-Libya-%E2%80%94-5-660-partners-5-615-phones-5-951-orders-%E2%80%94-70-OBO
+  Preview               The actor offers a 79 MB database backup of KRMAN (krman[.]ly, Libya),
+                        allegedly pulled from an unprotected database manager. It reportedly
+                        contains 5,660 partners/contacts, 5,615 unique phone numbers, 5,951 sale
+                        orders, 4,869 payments, 20,000+ account moves and 34 staff users with 31
+                        password hashes. The price is $70 OBO payable in BTC/XMR/USDT, with escrow
+                        offered and a sample of 10 plaintext contact records provided.
+  Actor joined          Dec 2026
+  Actor posts           10
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         10
+  Screenshot available  true
+  Screenshot count      1
+
+#64   2026-12-25 02:58   HIGH (score 50)
+Database and SuperAdmin access for French tyre shop gr-pneus[.]fr offered for $250
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:58
+  UUID                  e5059c4a-163e-40d6-871d-5c8ada3cce33
+  Actors                bossman1337
+  Victim                Sellinggr Pneus
+  Country               France
+  Sector                Retail
+  Victim site           gr-pneus[.]fr
+  Data type             Database Dump
+  Network               openweb
+  Forum                 BreachForums
+  Forum domain          breached[.]hn
+  Forum code            BF3
+  Board                 Leaks Market
+  URL                   hxxps://bf[.]st/Thread-SELLING-gr-pneus-fr-%E2%80%94-1-919-cust-1-641-orders-571-3DS-SuperAdmin-PayPal-LIVE-%E2%80%94-250
+  Preview               The actor offers a database and SuperAdmin panel access for the French tyre
+                        shop gr-pneus[.]fr for $250 OBO (BTC/XMR/USDT, escrow available). The
+                        dataset reportedly includes 1,919 customers, 2,178 addresses, 1,641 orders,
+                        571 masked Monetico 3DS records, 9 staff bcrypt hashes, and a live PayPal
+                        app with payout/refund/vault scopes, plus Gmail SMTP, Google API, reCAPTCHA
+                        and Colissimo credentials. A 10-record plaintext sample is linked; the actor
+                        states 3DS rows are masked or hashed and PayPal balan…
+  Actor joined          Dec 2026
+  Actor posts           4
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         4
+  Screenshot available  true
+  Screenshot count      1
+
+#66   2026-12-25 02:56   HIGH (score 50)
+Proalca (Venezuela) database backup allegedly sold for $120, with 5,571 partners and 95 bank
+accounts
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:56
+  UUID                  ab053ae2-d922-460f-a53f-1d38de33f9f3
+  Actors                bossman1337
+  Victim                Proalca
+  Country               Venezuela
+  Sector                Unknown
+  Victim site           grupoproalca[.]com
+  Data type             Database Dump
+  Network               openweb
+  Forum                 BreachForums
+  Forum domain          breached[.]hn
+  Forum code            BF3
+  Board                 Leaks Market
+  URL                   hxxps://bf[.]st/Thread-SELLING-Proalca-VE-%E2%80%94-5-571-partners-1-132-emails-95-bank-accounts-%E2%80%94-120-OBO
+  Preview               The actor offers a database backup of Proalca (grupoproalca[.]com,
+                        Venezuela) for $120 OBO, payable in BTC, XMR or USDT with escrow available.
+                        The post claims it was pulled from an unprotected database manager and
+                        contains 5,571 partners (1,132 emails, 893 phones), 95 bank accounts across
+                        17 banks, 173,791 account moves, 30,889 payments, 2,572 sale orders, and 60
+                        users with 50 pbkdf2-sha512 hashes. It also lists two ~1.2 GB dump.sql
+                        databases, database.secret and iot_token, and a 10-record plainte…
+  Actor joined          Dec 2026
+  Actor posts           4
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         4
+  Screenshot available  true
+  Screenshot count      1
+
+#81   2026-12-25 02:02   HIGH (score 62)
+Alleged Spanish Gymnastics Federation database with 143,082 lines and ID/passport PDFs offered for
+sale
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:02
+  UUID                  36e73e90-0c8d-4f2d-80e2-2ca745501f3e
+  Actors                camillelellouche
+  Victim                Spanish Gymnastics Federation
+  Country               Spain
+  Sector                Sports
+  Victim site           ibb[.]co
+  Data type             Personal Data
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Sellers Place
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-140K-SPANISH-GYM-FEDERATION-WITH-CNI-PASSPORT
+  Preview               The actor is selling a database allegedly from the Spanish Gymnastics
+                        Federation, totaling 9.55 GB with 143,082 lines and about 10,000 PDF files.
+                        The PDFs reportedly contain front/back national ID (CNI) scans, licence and
+                        information documents, passports, and NIE assignment certificates. Samples
+                        are linked and the price is via private message.
+  Actor joined          Sep 2026
+  Actor posts           38
+  Actor rank            Member
+  Actor reputation      30
+  Actor threads         17
+  Screenshot available  true
+  Screenshot count      1
+
+#85   2026-12-25 01:54   CRITICAL (score 71)
+Alleged data breach of Ecological University of Bolivia and Siglo XX National University - Student
+records and personal information leaked
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:54
+  UUID                  fe135293-535d-4666-b10b-2abcad5b967b
+  Actors                SHINYHUNTERS
+  Victim                Ecological University of Bolivia; Siglo XX National University
+  Country               Bolivia
+  Sector                Education
+  Victim site           Unknown
+  Network               telegram
+  URL                   hxxps://t[.]me/c/3500620464/22732
+  Preview               SHINYHUNTERS threat actor claims to have breached two Bolivian universities:
+                        Ecological University of Bolivia (35,000+ student records, 9,500
+                        photographs) and Siglo XX National University (18,000+ student records,
+                        4,000 photographs). Leaked data includes student IDs, full names, contact
+                        information, academic records, dates/places of birth, nationality, marital
+                        status, family information, and photographs. Threat actor provided official
+                        contact channels including Telegram, XMPP, and email for comm…
+  Screenshot available  true
+  Screenshot count      5
+
+#94   2026-12-25 01:21   MEDIUM (score 35)
+Tip: verify cdn[.]bf[.]st archive size and 7z header with a Range request before downloading
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:21
+  UUID                  776c92a2-c026-490d-8c32-258aacf21aeb
+  Actors                leakscout2952
+  Victim                Tip
+  Country               Unknown
+  Sector                Unknown
+  Victim site           cdn[.]bf[.]st
+  Data type             Unknown
+  Network               openweb
+  URL                   hxxps://raidforums[.]im/Thread-Tip-check-the-cdn-bf-st-size-against-the-torrent-entry-before-downloading
+  Preview               The post is a practical tip for mirroring _BF.7z files from cdn[.]bf[.]st:
+                        send a Range: bytes=0-63 request first and compare the total size with the
+                        BF_CDN torrent entry. An HTTP 206 response plus the 7z magic bytes
+                        377abcaf271c indicates a complete file, avoiding truncated uploads. It names
+                        no victim and offers no dataset.
+  Actor joined          Dec 2026
+  Actor posts           9
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         4
+  Screenshot available  true
+  Screenshot count      1
+
+#95   2026-12-25 01:13   HIGH (score 50)
+JASP-K9 customer invoice database allegedly sold after IDOR exposure
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:13
+  UUID                  d0e18c2c-c937-4678-88ba-508d7b1f1387
+  Actors                2sp
+  Victim                JASP-K9
+  Country               France
+  Sector                Retail
+  Victim site           jaspk9[.]fr
+  Data type             Database Dump
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Sellers Place
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-SELLING-FR-JASPK9-FR
+  Preview               The actor offers the full JASP-K9 database, allegedly obtained through an
+                        IDOR vulnerability. JASP-K9 is a French company, founded in June 2024 and
+                        based in Sénas, that makes custom patches, mugs and merchandise. The listed
+                        fields include invoice and order details, delivery and billing names,
+                        addresses and phone numbers, product lines, totals, payment method and
+                        carrier. A sample link is provided and escrow is accepted.
+  Actor joined          Dec 2026
+  Actor posts           1
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         1
+  Screenshot available  true
+  Screenshot count      1
+
+#103   2026-12-25 00:47   CRITICAL (score 85)
+Alleged sale of Instituto de la Propiedad de Honduras vehicle license plate database with 3.5
+million records
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 00:47
+  UUID                  a8f73901-74f0-49d3-ba5d-8d98e0071278
+  Actors                Versatile
+  Victim                Instituto de la Propiedad de Honduras
+  Country               Honduras
+  Sector                Government
+  Victim site           Unknown
+  Data type             Database Dump
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Databases
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-Instituto-de-la-Propiedad-de-Honduras-Vehicle-license-plate-database
+  Preview               The actor offers for sale a database allegedly from the Property Institute
+                        of Honduras covering vehicle license plates, with about 3.5 million records.
+                        Listed fields include plate, plate type, make, model, year, color, engine,
+                        VIN, chassis, location, validity, document, serial number and condition. The
+                        asking price is $1000, with contact via @Versatile and @salvation.
+  Actor joined          Dec 2026
+  Actor posts           1
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         1
+  Screenshot available  true
+  Screenshot count      1
+
+====================================================================================================
+ACCOUNTS — 8 incidents
+====================================================================================================
+
+#3   2026-12-25 08:43   LOW (score 10)
+Buyer seeks the @plasma username across all platforms
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:43
+  UUID                  7ea6b60f-93bf-4879-a9dc-eaf37663a8e0
+  Actors                Unknown
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 OGUsers
+  Forum domain          oguser[.]com
+  Forum code            OG
+  URL                   hxxps://oguser[.]com/Thread-Looking-for-plasma-on-all-plat-s
+  Preview               The thread title indicates a request to acquire the handle @plasma on all
+                        platforms. No post body or further details such as price or specific
+                        platforms were available.
+  Screenshot available  true
+  Screenshot count      1
+
+#5   2026-12-25 08:42   LOW (score 10)
+Actor seeks the @plasma username across all platforms
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:42
+  UUID                  7c9fb6d2-aab9-4029-8a40-2e8b91068a62
+  Actors                misoriented
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 OGUsers
+  Forum domain          oguser[.]com
+  Forum code            OG
+  URL                   hxxps://oguser[.]com/Thread-Looking-for-plasma-on-all-plat-s--1328407
+  Preview               The actor misoriented is looking to acquire the username @plasma on all
+                        platforms. Interested sellers are asked to send a direct message on Telegram
+                        (t[.]me/misoriented) with their prices.
+  Actor credits         0
+  Actor joined          Sep 2025
+  Actor posts           0
+  Actor rank            Fortune Upgrade
+  Actor reputation      0
+  Actor threads         5
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#11   2026-12-25 07:40   LOW (score 10)
+Seller advertises sniped short Discord usernames with daily restocks
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 07:40
+  UUID                  7d996c5e-1c2e-4709-8451-022c19de625e
+  Actors                sentezz
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 OGUsers
+  Forum domain          oguser[.]com
+  Forum code            OG
+  URL                   hxxps://oguser[.]com/Thread-DC-INsANE-NAMESNIPES-SHOP-EVERY-DAY-NEW-RESTOCK
+  Preview               The actor sentezz advertises a shop selling sniped Discord usernames,
+                        listing in-stock handles such as a7p and u70 with prices (C: 270 and C:
+                        250/B: 270) and one already sold (c6r). The post claims new restocks every
+                        2-3 days, accounts in good standing with Outlook-based OGEs, and lists
+                        Telegram and Discord contact handles.
+  Actor credits         380
+  Actor joined          Sep 2026
+  Actor posts           5
+  Actor rank            Solar Upgrade
+  Actor reputation      11
+  Actor threads         2
+  Actor vouches         1
+  Screenshot available  true
+  Screenshot count      1
+
+#53   2026-12-25 04:05   LOW (score 10)
+Actor offers 490 MixMail access accounts with Windy Cloud daily updates and private pricing
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 04:05
+  UUID                  1c16e3fc-a15c-455b-a082-9dea08e7083c
+  Actors                hitmanpro9999
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-490x-mixmail-access
+  Preview               The actor advertises 490 MixMail access items and claims daily updates and
+                        private conditions for Windy Cloud. Listed prices are 20 USD for 7 days and
+                        50 USD for 1 month, with contact via Telegram handle @hitmanpro_9999.
+  Actor credits         0
+  Actor joined          Oct 2025
+  Actor posts           474
+  Actor rank            Nova
+  Actor reactions       170
+  Actor reputation      22
+  Actor threads         452
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#59   2026-12-25 03:21   LOW (score 22)
+MailCL0ud shares 207k Hotmail access accounts
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:21
+  UUID                  941a7591-5eee-4fe2-8407-1d6f5e558410
+  Actors                MailCL0ud
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Other Leaks
+  URL                   hxxps://patched[.]to/Thread-nova-%E2%AD%90%EF%B8%8F207k-hotmail-access%E2%AD%90%EF%B8%8F
+  Preview               The thread title advertises 207k Hotmail access entries posted by MailCL0ud.
+                        The post content is hidden behind a login wall, so the format, validity and
+                        delivery details cannot be verified.
+  Actor credits         0
+  Actor joined          Jan 2025
+  Actor posts           1,070
+  Actor rank            Nova
+  Actor reactions       62
+  Actor reputation      4
+  Actor threads         1,068
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#67   2026-12-25 02:56   LOW (score 10)
+Actor sells access to 3730 MixMail accounts with daily updates and private pricing
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:56
+  UUID                  37cf0351-d42f-4a07-9041-df9806c2493a
+  Actors                hitmanpro9999
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 Patched
+  Forum domain          patched[.]to
+  Forum code            PT
+  Board                 Combolist
+  URL                   hxxps://patched[.]to/Thread-file-upload-3730x-mixmail-access
+  Preview               The actor advertises access to 3730 MixMail accounts, described as Windy
+                        Cloud daily updates and private conditions. Listed prices are $20 for 7 days
+                        and $50 for one month, with contact via the Telegram handle @hitmanpro_9999.
+  Actor credits         0
+  Actor joined          Oct 2025
+  Actor posts           473
+  Actor rank            Nova
+  Actor reactions       170
+  Actor reputation      22
+  Actor threads         451
+  Actor vouches         0
+  Screenshot available  true
+  Screenshot count      1
+
+#72   2026-12-25 02:16   LOW (score 10)
+Actor seeks to buy an OG myanimelist username
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:16
+  UUID                  d31e8d12-da88-41ea-92cb-6b9ca18cb2c2
+  Actors                why
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               openweb
+  Forum                 OGUsers
+  Forum domain          oguser[.]com
+  Forum code            OG
+  URL                   hxxps://oguser[.]com/Thread-myanimelist--1328373
+  Preview               The actor why says they want to buy an OG (original/short) MyAnimeList (MAL)
+                        username and asks interested sellers to contact them on the site or via
+                        Telegram. No price or quantity is given.
+  Actor credits         13,160
+  Actor joined          Nov 2025
+  Actor posts           84
+  Actor rank            Void Upgrade
+  Actor reputation      62
+  Actor threads         19
+  Actor vouches         8
+  Screenshot available  true
+  Screenshot count      1
+
+#92   2026-12-25 01:23   LOW (score 10)
+Actor seeks to buy ready-made Kinguin and G2A accounts for gift sales or verification
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:23
+  UUID                  6c63db76-1df1-4e6e-8d40-7197eee2145d
+  Actors                NuzenTraf
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Accounts
+  Network               tor
+  URL                   hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300124/
+  Preview               The actor NuzenTraf wants to buy ready-made Kinguin and G2A accounts, to be
+                        used for selling gift cards or for verification. Contact is via forum
+                        private message, and the post states a price of 1 dollar per profile.
+  Actor joined          06/13/24
+  Actor posts           7
+  Actor rank            Paid registration
+  Actor reputation      2
+  Screenshot available  true
+  Screenshot count      1
+
+====================================================================================================
+VULNERABILITY — 5 incidents
+====================================================================================================
+
+#9   2026-12-25 08:00   LOW (score 20)
+Underground Forum Post Seeking Developer for Online Shop Sniffer Installation
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 08:00
+  UUID                  d1bf7d0b-2bca-44cb-90df-43ae0b66728e
+  Actors                epstein
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Unknown
+  Network               tor
+  URL                   hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300134/
+  Preview               An underground forum user posts a recruitment ad seeking a coder to install
+                        a sniffer on online shops, asking interested applicants to contact them
+                        privately. The post says candidates should understand various content
+                        management systems and be able to work with all form types, and should have
+                        backdoor skills for popular CMS platforms. It also requires a forum
+                        registration history of at least three years. The term sniffer here likely
+                        refers to malicious code that captures data from shop checkouts…
+  Actor joined          04/29/26
+  Actor posts           15
+  Actor rank            Paid registration
+  Actor reputation      3
+  Screenshot available  true
+  Screenshot count      1
+
+#54   2026-12-25 03:57   LOW (score 20)
+Russian-language advertisement for rented malware loader and botnet access
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:57
+  UUID                  664dee14-737f-4e44-a1be-b05b4098148e
+  Actors                Null0
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Unknown
+  Network               tor
+  URL                   hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300131/
+  Preview               A Russian-language post advertises a resident loader for rent, claiming it
+                        persists across reboots and keeps infected machines (bots) online in a
+                        control panel. The post lists features including SOCKS backconnect, remote
+                        command execution, screen viewing, file management, data and file collection
+                        from infected hosts, and shellcode execution, and claims it evades most
+                        leading EDR products. It offers monthly rental at $2,000 per bot, with
+                        servers and proxies included, invites team partnerships on …
+  Actor joined          11/24/26
+  Actor posts           1
+  Actor rank            Paid registration
+  Actor reputation      0
+  Screenshot available  true
+  Screenshot count      1
+
+#58   2026-12-25 03:21   LOW (score 20)
+Private Mailer [TALE] spoof any mail [100% inbox rate]
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:21
+  UUID                  c3bb50d4-41ff-448d-a82f-9af58d64768d
+  Actors                x_x
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Unknown
+  Network               tor
+  URL                   hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300127/
+  Preview               An underground advertisement for a paid bulk-email service called Private
+                        Tale Mailer claims it can achieve a 100% inbox delivery rate, citing more
+                        than 100 API keys and 500 SMTP servers, with custom template options. The
+                        seller offers access to a private SMTP pool for 1000 USD a month, with
+                        limited spots, and says it targets major email providers, including Gmail,
+                        web[.]de and QQ. The ads claims are unverified and the sellers contact
+                        channels are omitted from this summary.
+  Actor joined          08/17/25
+  Actor posts           239
+  Actor rank            Paid registration
+  Actor reputation      14
+  Screenshot available  true
+  Screenshot count      2
+
+#60   2026-12-25 03:13   MEDIUM (score 40)
+Australian consumer users database with 1.2M records offered for $1000
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 03:13
+  UUID                  0e32c7be-3481-41bd-aee6-24f92452ede5
+  Actors                reaperr
+  Victim                Unknown
+  Country               Australia
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Personal Data
+  Network               tor
+  Forum                 PwnForums
+  Forum domain          pwnforums[.]st
+  Forum code            PF
+  Board                 Sellers Place
+  URL                   hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-SELLING-AU-High-end-consumer-audience-users-DB-1-2M
+  Preview               The actor reaperr is selling a database of Australian users described as a
+                        high-end consumer audience, with 1.2M lines. Fields include first name, last
+                        name, email, phone, city, province and postal code. The price is $1000,
+                        forum guarantor/escrow is accepted, and contact is via XMPP
+                        reaper@exploit[.]im or Telegram @reaperkilled. No specific victim
+                        organization is named.
+  Actor joined          Aug 2026
+  Actor posts           16
+  Actor rank            MVP
+  Actor reputation      21
+  Actor threads         2
+  Screenshot available  true
+  Screenshot count      1
+
+#65   2026-12-25 02:57   LOW (score 20)
+Blind SQLi access and extracted staff data for crm[.]unl[.]ua (Ukrainian National Lottery) offered
+for $150
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:57
+  UUID                  58310904-befb-4d81-bc80-bede8164bb7e
+  Actors                bossman1337
+  Victim                Ukrainian National Lottery
+  Country               Ukraine
+  Sector                Gambling / Lottery
+  Victim site           unl[.]ua
+  Data type             Database Dump
+  Network               openweb
+  Forum                 BreachForums
+  Forum domain          breached[.]hn
+  Forum code            BF3
+  Board                 Leaks Market
+  URL                   hxxps://bf[.]st/Thread-SELLING-UNL-crm-unl-ua-%E2%80%94-513k-accounts-433k-emails-live-SQLi-32-user-hashes-%E2%80%94-150-OBO
+  Preview               The actor offers read-only blind time-based SQL injection access to
+                        crm[.]unl[.]ua plus extracted staff data, claiming 513,368 accounts, 433,140
+                        email addresses and 32 users with password hashes (admin bcrypt, 31
+                        md5-crypt). The package includes the injection URL, extractor scripts, a
+                        timing PoC, 18 outbound_email rows and a 10-record sample. The bulk data is
+                        not dumped; the buyer must run the extraction. Price is $150 OBO in
+                        BTC/XMR/USDT with escrow.
+  Actor joined          Dec 2026
+  Actor posts           4
+  Actor rank            Member
+  Actor reputation      0
+  Actor threads         4
+  Screenshot available  true
+  Screenshot count      1
+
+====================================================================================================
+CYBER ATTACK — 3 incidents
+====================================================================================================
+
+#18   2026-12-25 06:41   MEDIUM (score 30)
+ShinyHunters Threat Actor Account Migration and Contact Channel Update
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 06:41
+  UUID                  b76e561a-b689-47e3-a392-afc6eee88fb8
+  Actors                ShinyHunters
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Network               telegram
+  URL                   hxxps://t[.]me/c/3500620464/22746
+  Preview               ShinyHunters, a known threat actor group, announced the deletion of their
+                        primary account (@shinycorpsa) and provided alternative official contact
+                        channels including Telegram handles (@medhelin, @ognfeo), XMPP address
+                        (shinyc0rpsss@xmpp[.]jp), and email (shinyhunters1337@onionmail[.]com). The
+                        group warned against impersonators and directed users to use only the listed
+                        channels for official communications.
+  Screenshot available  true
+  Screenshot count      1
+
+#77   2026-12-25 02:06   MEDIUM (score 30)
+Alleged ShinyHunters Threat Group Contact Information and Operational Infrastructure
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 02:06
+  UUID                  40c718d7-9e6f-4a5f-9af3-a2a02af108f2
+  Actors                ShinyHunters
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Network               telegram
+  URL                   hxxps://t[.]me/c/3500620464/22740
+  Preview               ShinyHunters threat group posted official contact information for data
+                        acquisition and sales, including Session ID, Telegram channel/group links,
+                        XMPP address, and email contact. This represents active threat actor
+                        infrastructure and communication methods.
+  Screenshot available  true
+  Screenshot count      1
+
+#97   2026-12-25 01:05   MEDIUM (score 45)
+Self-described former Elysium staff member claims market was not seized, hacked or exit scammed
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:05
+  UUID                  21ca258f-6524-4955-9262-cf11a5f832ce
+  Actors                FormerElysium 🍼
+  Victim                I know what happened to Elysium admin
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Unknown
+  Network               tor
+  Forum                 Dread
+  URL                   hxxps://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/9d33ed814adc6ca28637
+  Preview               A user posting as FormerElysium says they are a former Elysium staff member
+                        and claims the market was not seized, exit scammed or hacked, and that no
+                        buyer or vendor data was compromised. They say they have no PGP key to sign
+                        the post but could verify their identity to Root or Hugbunter, having passed
+                        messages between Root and the market admin. These claims are unverified.
+  Screenshot available  true
+  Screenshot count      1
+
+====================================================================================================
+RANSOMWARE — 3 incidents
+====================================================================================================
+
+#19   2026-12-25 06:29   HIGH (score 67)
+CSX Group (Whitearmor)
+----------------------------------------------------------------------------------------------------
+  Source type  Ransomware leak-site tracker
+  Date         2026-12-25 06:29
+  UUID         Q1NYIEdyb3VwQFdoaXRlYXJtb3I
+  Actors       Whitearmor
+  Victim       CSX Group
+  Country      USA
+  Sector       Transportation
+  Description  CSX Corporation is one of North America's largest Class I railroads, running some
+               20,000 route miles across 23 states, the District of Columbia and two Canadian
+               provinces, ...
+
+               The following data was compromised :
+
+               Roughly about 180,154 rows containing employee, visitor, vendor, fleet and payroll
+               records. ... The workforce data covers 30,307 named employees (28,708 with a work
+               email), their worker IDs and contractor flag, plus the SPLAN visitor log: 20,811
+               visitor records for 6,993 unique visitors from 2,038 companies and 675 CSX sponsors.
+
+               The vendor and fleet data covers 123,230 vendor records (117,713 suppliers, contacts
+               with email, phone and full address) and 5,806 fleet vehicles with VINs, plates, make
+               and model.
+
+               For the full portfolio of visiting companies and suppliers, ... Sodexo, Wabtec,
+               Staples, Schindler, FreshPoint, Suddath, United Way, Moyer, River City Fab, Lay
+               Construction, Velociti Janitorial, Cogburn, ...
+
+               The data includes BUT is not limited to: workerId, name, email, userId, memId,
+               contractor, ssn, dateOfBirth, homeAddress, phone, personalEmail, bankRoutingNumber,
+               bankAccountNumber, payslip, grossPay, netPay, taxWithholding, sponsor, company,
+               visitDate, visitTime, status, regNum, appointmentId, vendorName, contactEmail,
+               contactPhone, contactName, streetAddress, city, state, postalCode, vin, licensePlate,
+               make, model.
+
+               Our demand is $2,000,000 in Bitcoin or Monero
+
+               We await to hear from you.
+  Attack date  2026-12-25
+  Claim url    hxxp://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion
+
+#91   2026-12-25 01:29   CRITICAL (score 70)
+UniNet (Vexy Ransomware)
+----------------------------------------------------------------------------------------------------
+  Source type           Ransomware leak-site tracker
+  Date                  2026-12-25 01:29
+  UUID                  VW5pTmV0QFZleHkgUmFuc29td2FyZQ
+  Actors                Vexy Ransomware
+  Victim                UniNet
+  Country               Indonesia
+  Sector                Education
+  Victim site           tus[.]net[.]id
+  Description           Thai government office that runs the national education and research network
+                        for universities and colleges.
+  Attack date           2026-12-24
+  Data size             1 GB
+  Infostealer exposure  employees 0, users 12, third parties 0
+
+#93   2026-12-25 01:22   HIGH (score 55)
+AAR CORP (Falcon)
+----------------------------------------------------------------------------------------------------
+  Source type  Ransomware leak-site tracker
+  Date         2026-12-25 01:22
+  UUID         QUFSIENPUlBARmFsY29u
+  Actors       Falcon
+  Victim       AAR CORP
+  Country      USA
+  Sector       Government & Defense
+  Description  Aerospace & Defense - (NYSE: AIR) - You have now been given a final deadline to reach
+               out to our Tox. Failure to respond will result in the publication of your
+               data.Consider this your final warning.
+  Attack date  2026-12-24
+  Claim url    hxxp://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd[.]onion/companies
+
+====================================================================================================
+CRITICAL CVE — 2 incidents
+====================================================================================================
+
+#27   2026-12-25 05:18   MEDIUM (score 35)
+CVE-2026-159629: The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability
+in FilesystemBasedFilestore....
+----------------------------------------------------------------------------------------------------
+  Source type  Vulnerability database
+  Date         2026-12-25 05:18
+  UUID         CVE-2026-159629
+  Description  The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in
+               FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP
+               entities to escape the filestore root. Attackers can send Metadata PDUs or filestore
+               requests with '../' or '..\' file names to create, overwrite, rename, or delete files
+               outside the configured root directory.
+  CVSS score   9.1
+  CVSS vector  CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H
+  CWEs         CWE-22
+  Status       Received
+
+#45   2026-12-25 04:51   MEDIUM (score 35)
+CVE-2026-159640: Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal
+vulnerability in...
+----------------------------------------------------------------------------------------------------
+  Source type        Vulnerability database
+  Date               2026-12-25 04:51
+  UUID               CVE-2026-159640
+  Description        Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path
+                     traversal vulnerability in generateApplyPatchesCommand() that allows
+                     authenticated users to inject shell commands via an unsanitized patch filePath.
+                     Attackers with service create permission can store a patch via patch.create or
+                     patch.saveFileAsPatch containing command substitution or ../ sequences to
+                     execute commands or modify files outside the code directory during deployment.
+  Affected products  dokploy 0.28.0 <0.31.0
+  Aliases            CVE-2026-159640, GHSA-8xp2-6jc7-f5f8
+  Assigner           VulnCheck
+  CVSS score         9.4
+  CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H
+  Vendor             Dokploy
+
+====================================================================================================
+MALWARE — 1 incident
+====================================================================================================
+
+#90   2026-12-25 01:40   LOW (score 25)
+Electrum fake balance flash tool shared via Mega and mirror links
+----------------------------------------------------------------------------------------------------
+  Source type           Dark web forum monitoring
+  Date                  2026-12-25 01:40
+  UUID                  620d3b0d-cf61-40cf-9604-2f0abae53f2a
+  Actors                BaraNonStop
+  Victim                Unknown
+  Country               Unknown
+  Sector                Unknown
+  Victim site           Unknown
+  Data type             Unknown
+  Network               openweb
+  Forum                 NulledBB
+  Forum domain          nulledbb[.]com
+  Forum code            NB
+  Board                 Cracking
+  URL                   hxxps://nulledbb[.]com/thread-Electrum-Fake-Balance-Flash-Tool-2027
+  Preview               The actor BaraNonStop shares a tool called Electrum Fake Balance Flash Tool
+                        2027, which is presumably meant to display fake balances in the Electrum
+                        wallet, via Mega and mirror download links. The post also promotes a
+                        Telegram channel (/blackhatfrenchOfficiel) offering hacking tools, spam
+                        courses and more.
+  Actor credits         10
+  Actor posts           5
+  Actor rank            Lurker
+  Actor reactions       0
+  Actor reputation      0
+  Screenshot available  true
+  Screenshot count      1
+
+Generated by A.K Threat Hub.
