@@ -1,7 +1,7 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 25 December 2026
 ====================================================================================================
-112 incidents, numbered as in the PDF report (#1 is the newest). Generated 25 December 2026, 06:50
+112 incidents, numbered as in the PDF report (#1 is the newest). Generated 26 December 2026, 07:07
 GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
@@ -3031,7 +3031,7 @@ in FilesystemBasedFilestore....
   CWEs         CWE-22
   Status       Received
 
-#45   2026-12-25 04:51   MEDIUM (score 35)
+#45   2026-12-25 04:51   MEDIUM (score 45)
 CVE-2026-159640: Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal
 vulnerability in...
 ----------------------------------------------------------------------------------------------------
