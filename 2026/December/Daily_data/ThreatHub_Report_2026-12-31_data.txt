@@ -1,8 +1,8 @@
 A.K THREAT HUB — INCIDENT DATA
 Period: 31 December 2026
 ====================================================================================================
-161 incidents, numbered as in the PDF report (#1 is the newest). Generated 31 December 2026, 06:31
-GMT by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
+161 incidents, numbered as in the PDF report (#1 is the newest). Generated 1 January 2027, 09:35 GMT
+by A.K Threat Hub. Every field is copied from the collected data; addresses are defanged (hxxps,
 [.]) and record counts are as claimed by the poster.
 
 CATEGORIES
@@ -3322,7 +3322,7 @@ vulnerability in the default TikZ...
   CVSS vector        CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
   Vendor             Yuzu tech, yuzutech
 
-#26   2026-12-31 06:14   MEDIUM (score 35)
+#26   2026-12-31 06:14   MEDIUM (score 45)
 CVE-2026-162918: OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints
 (/playwright/artisan...
 ----------------------------------------------------------------------------------------------------
@@ -3514,7 +3514,7 @@ attempts vulnerability in...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
   Vendor             croffasia
 
-#75   2026-12-31 04:29   MEDIUM (score 35)
+#75   2026-12-31 04:29   MEDIUM (score 45)
 CVE-2026-162896: OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability
 that allows unauthenticated...
 ----------------------------------------------------------------------------------------------------
@@ -3574,7 +3574,7 @@ vulnerability in...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
   Vendor             Dolibarr
 
-#116   2026-12-31 02:40   MEDIUM (score 35)
+#116   2026-12-31 02:40   MEDIUM (score 45)
 CVE-2026-162808: BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability
 that allows remote attackers...
 ----------------------------------------------------------------------------------------------------
@@ -3593,7 +3593,7 @@ that allows remote attackers...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
   Vendor             BaaRai
 
-#117   2026-12-31 02:40   MEDIUM (score 35)
+#117   2026-12-31 02:40   MEDIUM (score 45)
 CVE-2026-162809: BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability
 that allows...
 ----------------------------------------------------------------------------------------------------
@@ -3613,7 +3613,7 @@ that allows...
   CVSS vector        CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
   Vendor             BaaRai
 
-#118   2026-12-31 02:39   MEDIUM (score 35)
+#118   2026-12-31 02:39   MEDIUM (score 45)
 CVE-2026-162819: BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote
 attackers to execute...
 ----------------------------------------------------------------------------------------------------
@@ -3633,7 +3633,7 @@ attackers to execute...
   CVSS vector        CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N
   Vendor             BaaRai
 
-#119   2026-12-31 02:39   MEDIUM (score 35)
+#119   2026-12-31 02:39   MEDIUM (score 45)
 CVE-2026-162826: BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because
 sandboxCheckBrowserInput inspects...
 ----------------------------------------------------------------------------------------------------
