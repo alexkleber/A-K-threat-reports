@@ -1,0 +1,480 @@
+type,value,role,incident,category,date,field
+url,hxxps://breached[.]st/threads/mrjayotp-otp-bot-v-1-0-09dzdw,post,#1,Phishing,2027-01-02,published_url
+domain,breached[.]st,forum,#1,Phishing,2027-01-02,forum_domain
+url,hxxps://breached[.]st/threads/mrjayotp-otp-bot-v-1-0-nia10i,post,#2,Phishing,2027-01-02,published_url
+domain,breached[.]st,forum,#2,Phishing,2027-01-02,forum_domain
+url,hxxps://breached[.]st/threads/mrjayotp-otp-bot-v-1-0-up2tgz,post,#3,Phishing,2027-01-02,published_url
+domain,breached[.]st,forum,#3,Phishing,2027-01-02,forum_domain
+url,hxxps://oguser[.]com/Thread-Kick-com-OG-Users-6x-4Ls,post,#4,Accounts,2027-01-02,published_url
+domain,oguser[.]com,forum,#4,Accounts,2027-01-02,forum_domain
+domain,kick[.]com,mentioned,#4,Accounts,2027-01-02,title
+url,hxxps://bf[.]st/Thread-DB-RU-ISP-Rusteko-M-16-Zelenograd-%E2%80%94-518-subs-passports-addresses-406-PPPoE-c,post,#5,Data Breach,2027-01-02,published_url
+domain,breached[.]hn,forum,#5,Data Breach,2027-01-02,forum_domain
+url,hxxps://oguser[.]com/Thread-bussdown-1-2k,post,#6,Accounts,2027-01-02,published_url
+domain,oguser[.]com,forum,#6,Accounts,2027-01-02,forum_domain
+url,hxxps://oguser[.]com/Thread-BUYING-ALL-4L-FOR-5-NOW,post,#7,Accounts,2027-01-02,published_url
+domain,oguser[.]com,forum,#7,Accounts,2027-01-02,forum_domain
+url,hxxps://t[.]me/iured,mentioned,#7,Accounts,2027-01-02,content_preview
+cve,CVE-2026-163817,vulnerability,#8,Critical CVE,2027-01-02,cve
+url,hxxps://darkforums[.]ru/Thread-Source-Code-wp-file-leak-check-sh-forgotten-files-a-WP-admin-leaves-behind,post,#9,Vulnerability,2027-01-02,published_url
+domain,darkforums[.]as,forum,#9,Vulnerability,2027-01-02,forum_domain
+domain,wp-file-leak-check[.]sh,reference,#9,Vulnerability,2027-01-02,title
+domain,wp-recon[.]sh,reference,#9,Vulnerability,2027-01-02,content_preview
+domain,gravatar-check[.]sh,reference,#9,Vulnerability,2027-01-02,content_preview
+url,hxxps://darkpro[.]net/threads/kraken-usa-lead-3-millions-by-databases-lake.25953/,post,#10,Data Breach,2027-01-02,published_url
+domain,kraken[.]com,victim,#10,Data Breach,2027-01-02,victim_site
+domain,darkpro[.]net,forum,#10,Data Breach,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-1-6K-%E2%9C%A8-Mix-Mail-%E2%9C%A8-Valid-Mail-Access--46968,post,#11,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#11,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-%E2%9C%AA-1-6-gb-%E2%9C%AA-cloud-s-%E2%9C%AA-ulp-log-s-%E2%9C%AA,post,#12,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#12,Logs,2027-01-02,forum_domain
+url,hxxps://demonforums[.]net/Thread-Email-Pass-1-6K-%E2%9C%A8-Mix-Mail-%E2%9C%A8-Valid-Mail-Access,post,#13,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#13,Logs,2027-01-02,forum_domain
+domain,marinemax[.]com,victim,#14,Ransomware,2027-01-02,victim_site
+domain,boatyard[.]com,mentioned,#14,Ransomware,2027-01-02,title
+url,hxxps://patched[.]to/Thread-file-upload-1-6k-%E2%9C%A8-mix-mail-%E2%9C%A8-valid-mail-access-%F0%9F%94%A5,post,#15,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#15,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-%E2%AD%90%EF%B8%8F%E2%98%81url-login-pass%E2%AD%90%EF%B8%8F-ulp-%E2%AD%90%EF%B8%8Furls%E2%AD%90%EF%B8%8F-374715,post,#16,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#16,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-owa-microsoft-outlook-urls-login-pass,post,#17,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#17,Logs,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/wordpress-admin-url-urls-login-pass.724344/,post,#18,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#18,Logs,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/smtp-valid-mail-pass.724345/,post,#19,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#19,Logs,2027-01-02,forum_domain
+url,hxxps://t[.]me/Golden_falcon_team/794,post,#20,Cyber Attack,2027-01-02,published_url
+url,hxxps://bf[.]st/Thread-SELLING-Advantage-Healthcare-Systems-USA-%E2%80%94-1-642-Patients-SSN-DOB-DL-Injury-Claim,post,#21,Data Breach,2027-01-02,published_url
+domain,advantagehcs[.]com,victim,#21,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#21,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Mastersoft-ERP-India-%E2%80%94-133-552-School-Students-DOB-Mobile-Address-Caste,post,#22,Data Breach,2027-01-02,published_url
+domain,mastersofterp[.]in,victim,#22,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#22,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-BP-Deepwater-Horizon-Claims-USA-%E2%80%94-11-219-Claimants-SSN-Address-Law-Firm,post,#23,Data Breach,2027-01-02,published_url
+domain,bp[.]com,victim,#23,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#23,Data Breach,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/uk-dl-passport-nin-%E2%80%94-verified-sets.259138/,post,#24,Accounts,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#24,Accounts,2027-01-02,forum_domain
+cve,CVE-2026-163815,vulnerability,#25,Critical CVE,2027-01-02,cve
+url,hxxps://xforums[.]st/threads/o-o-ulp-10-609-039-sorterrequest-cloud-o-o.724338/,post,#26,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#26,Logs,2027-01-02,forum_domain
+domain,sorterrequest[.]cloud,mentioned,#26,Logs,2027-01-02,title
+url,hxxps://xforums[.]st/threads/owa-microsoft-outlook-urls-login-pass.724339/,post,#27,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#27,Logs,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/url-login-pass-ulp-urls.724341/,post,#28,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#28,Logs,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/21-9k-hotmail-valid-mail-access-02-01.724336/,post,#29,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#29,Logs,2027-01-02,forum_domain
+url,hxxps://xss[.]mx/threads/150564/,post,#30,Phishing,2027-01-02,published_url
+domain,xss[.]is,forum,#30,Phishing,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/10-6k-mix-valid-mail-access-02-01.724337/,post,#31,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#31,Logs,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/owa-microsoft-outlook-urls-login-pass.724340/,post,#32,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#32,Logs,2027-01-02,forum_domain
+url,hxxps://oguser[.]com/Thread-sending-mails-from-x-com,post,#33,Phishing,2027-01-02,published_url
+domain,x[.]com,victim,#33,Phishing,2027-01-02,victim_site
+domain,oguser[.]com,forum,#33,Phishing,2027-01-02,forum_domain
+cve,CVE-2026-163814,vulnerability,#34,Critical CVE,2027-01-02,cve
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%AD%90%EF%B8%8FSMTP%E2%AD%90%EF%B8%8FVALID-MAIL-PASS%E2%AD%90%EF%B8%8F--46964,post,#35,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#35,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-%E2%AD%90%EF%B8%8FSMTP%E2%AD%90%EF%B8%8FVALID-MAIL-PASS%E2%AD%90%EF%B8%8F--2381466,post,#36,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#36,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-%E2%9C%85%E2%AD%90%EF%B8%8FWORDPRESS%E2%9C%85%E2%AD%90%EF%B8%8FADMIN%E2%AD%90%EF%B8%8FURL-URLS%E2%AD%90%EF%B8%8FLOGIN-PASS--46963,post,#37,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#37,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%AD%90%EF%B8%8Fsmtp%E2%AD%90%EF%B8%8Fvalid-mail-pass%E2%AD%90%EF%B8%8F.259122/,post,#38,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#38,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111891/,post,#39,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#39,Logs,2027-01-02,forum_domain
+url,hxxps://altenens[.]is/threads/starsmtpstarvalid-mail-passstar.3069674/unread,post,#40,Logs,2027-01-02,published_url
+domain,altenens[.]is,forum,#40,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%9C%85%E2%AD%90%EF%B8%8Fwordpress%E2%9C%85%E2%AD%90%EF%B8%8Fadmin%E2%AD%90%EF%B8%8Furl-urls%E2%AD%90%EF%B8%8Flogin-pass.259117/,post,#41,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#41,Logs,2027-01-02,forum_domain
+url,hxxps://t[.]me/c/3500620464/23261,post,#42,Data Breach,2027-01-02,published_url
+url,hxxps://t[.]me/c/3500620464/23260,post,#43,Data Breach,2027-01-02,published_url
+url,hxxps://t[.]me/c/3500620464/23248,post,#44,Data Breach,2027-01-02,published_url
+url,hxxps://leakforum[.]io/Thread-Leak-75-311-Mixed-Mail-Pass-with-FA,post,#45,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#45,Logs,2027-01-02,forum_domain
+url,hxxps://t[.]me/c/3500620464/23246,post,#46,Data Breach,2027-01-02,published_url
+url,hxxps://t[.]me/c/3500620464/23241,post,#47,Data Breach,2027-01-02,published_url
+domain,espacecrem[.]com,victim,#47,Data Breach,2027-01-02,victim_site
+email,admin@admin[.]com,mentioned,#47,Data Breach,2027-01-02,content_preview
+domain,www[.]espace[.]ae,mentioned,#47,Data Breach,2027-01-02,content_preview
+domain,admin[.]com,mentioned,#47,Data Breach,2027-01-02,content_preview
+url,hxxps://t[.]me/c/3500620464/23239,post,#48,Data Breach,2027-01-02,published_url
+domain,japanpost[.]jp,victim,#48,Data Breach,2027-01-02,victim_site
+url,hxxps://t[.]me/c/3500620464/23237,post,#49,Data Breach,2027-01-02,published_url
+domain,eneos[.]co[.]jp,victim,#49,Data Breach,2027-01-02,victim_site
+url,hxxps://darknetarmy[.]st/threads/owa-microsoft-outlook-urls-login-pass.259101/,post,#50,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#50,Logs,2027-01-02,forum_domain
+url,hxxps://t[.]me/c/3500620464/23235,post,#51,Data Breach,2027-01-02,published_url
+url,hxxps://leakforum[.]io/Thread-OWA-Microsoft-Outlook-URLS-LOGIN-PASS,post,#52,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#52,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-OWA-Microsoft-Outlook-URLS-LOGIN-PASS,post,#53,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#53,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%AD%90%EF%B8%8F%E2%98%81url-login-pass%E2%AD%90%EF%B8%8F-ulp-%E2%AD%90%EF%B8%8Furls%E2%AD%90%EF%B8%8F.259095/,post,#54,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#54,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111884/,post,#55,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#55,Logs,2027-01-02,forum_domain
+url,hxxps://altenens[.]is/threads/star-url-login-passstar-ulp-starurlsstar.3069665/unread,post,#56,Logs,2027-01-02,published_url
+domain,altenens[.]is,forum,#56,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-%E2%AD%90%EF%B8%8F%E2%98%81URL-LOGIN-PASS%E2%AD%90%EF%B8%8F-ULP-%E2%AD%90%EF%B8%8FURLS%E2%AD%90%EF%B8%8F--46951,post,#57,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#57,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-%E2%AD%90%EF%B8%8F%E2%98%81URL-LOGIN-PASS%E2%AD%90%EF%B8%8F-ULP-%E2%AD%90%EF%B8%8FURLS%E2%AD%90%EF%B8%8F--2381450,post,#58,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#58,Logs,2027-01-02,forum_domain
+url,hxxps://oguser[.]com/Thread-3C-3L-or-Clean-4L,post,#59,Accounts,2027-01-02,published_url
+domain,oguser[.]com,forum,#59,Accounts,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-Long-term-buyer-Azure-OpenAI-Gemi-AWS-B-Claude-Anthropic-official-keys,post,#60,Accounts,2027-01-02,published_url
+domain,breached[.]hn,forum,#60,Accounts,2027-01-02,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-CLOUD-%E2%9C%AA-1-6-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA,post,#61,Logs,2027-01-02,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#61,Logs,2027-01-02,published_url
+domain,pwnforums[.]st,forum,#61,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9A%93%EF%B8%8E-2-4K-%E2%9A%A1-Hotmail-%E2%9A%A1Valid-Mail-Access-%E2%9A%93%EF%B8%8E--46948,post,#62,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#62,Logs,2027-01-02,forum_domain
+url,hxxps://demonforums[.]net/Thread-Email-Pass-%E2%9A%93%EF%B8%8E-2-4K-%E2%9A%A1-Hotmail-%E2%9A%A1Valid-Mail-Access-%E2%9A%93%EF%B8%8E--244446,post,#63,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#63,Logs,2027-01-02,forum_domain
+url,hxxps://demonforums[.]net/Thread-Request-%E2%9C%AA-1-6-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA,post,#64,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#64,Logs,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Document-%E2%9C%AA-1-6-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA,post,#65,Logs,2027-01-02,published_url
+domain,darkforums[.]as,forum,#65,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9C%AA-1-6-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA,post,#66,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#66,Logs,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-CLOUD-%E2%9C%AA-1-6-GB-%E2%9C%AA-CLOUD-S-%E2%9C%AA-ULP-LOG-S-%E2%9C%AA,post,#67,Logs,2027-01-02,published_url
+domain,breached[.]hn,forum,#67,Logs,2027-01-02,forum_domain
+url,hxxps://oguser[.]com/Thread-BUYING-ALL-DISCORD-QUICKSALES-2LS-3LS-3CS-ALL-BADGES,post,#68,Accounts,2027-01-02,published_url
+domain,oguser[.]com,forum,#68,Accounts,2027-01-02,forum_domain
+url,hxxps://t[.]me/c/3500620464/23234,post,#69,Data Breach,2027-01-02,published_url
+domain,fractal[.]id,victim,#69,Data Breach,2027-01-02,victim_site
+url,hxxps://leakforum[.]io/Thread-Leak-%E1%95%99-%E2%80%A2%CC%80-%E1%97%9C-%E2%80%A2%CC%81-%E1%95%97-ULP-10-609-039-sorterrequest-cloud-%E1%95%99-%E2%80%A2%CC%80-%E1%97%9C-%E2%80%A2%CC%81-%E1%95%97,post,#70,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#70,Logs,2027-01-02,forum_domain
+domain,sorterrequest[.]cloud,mentioned,#70,Logs,2027-01-02,title
+url,hxxps://demonforums[.]net/Thread-%E1%95%99-%E2%80%A2%CC%80-%E1%97%9C-%E2%80%A2%CC%81-%E1%95%97-ULP-10-609-039-sorterrequest-cloud-%E1%95%99-%E2%80%A2%CC%80-%E1%97%9C-%E2%80%A2%CC%81-%E1%95%97,post,#71,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#71,Logs,2027-01-02,forum_domain
+domain,sorterrequest[.]cloud,mentioned,#71,Logs,2027-01-02,title
+url,hxxps://crackingx[.]com/threads/111877/,post,#72,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#72,Logs,2027-01-02,forum_domain
+url,hxxp://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion/post/clayton-homes,leak site,#73,Ransomware,2027-01-02,claim_url
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion,leak site,#73,Ransomware,2027-01-02,claim_url
+url,hxxps://breached[.]st/threads/wts-ops-gateway-access-payout-dossier-100million-day-crypto-exchange-50k-usd-in-xmr-negotiable-escrow-only-rk9z5j,post,#74,Cyber Attack,2027-01-02,published_url
+domain,breached[.]st,victim,#74,Cyber Attack,2027-01-02,victim_site
+url,hxxps://darkforums[.]ru/Thread-rule34-xyz-DATABASE,post,#75,Vulnerability,2027-01-02,published_url
+domain,rule34[.]xyz,victim,#75,Vulnerability,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#75,Vulnerability,2027-01-02,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-21-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-02-01,post,#76,Logs,2027-01-02,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#76,Logs,2027-01-02,published_url
+domain,pwnforums[.]st,forum,#76,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/10-6k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-02-01.258987/,post,#77,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#77,Logs,2027-01-02,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-10-6K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-02-01,post,#78,Logs,2027-01-02,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#78,Logs,2027-01-02,published_url
+domain,pwnforums[.]st,forum,#78,Logs,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-10-6K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-02-01,post,#79,Logs,2027-01-02,published_url
+domain,darkforums[.]as,forum,#79,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-10-6k-%E2%9C%A8-mix-%E2%9C%A8-valid-mail-access-02-01,post,#80,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#80,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-10-6K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-02-01,post,#81,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#81,Logs,2027-01-02,forum_domain
+url,hxxps://altenens[.]is/threads/10-6k-sparkles-mix-sparkles-valid-mail-access-02-01.3069645/unread,post,#82,Logs,2027-01-02,published_url
+domain,altenens[.]is,forum,#82,Logs,2027-01-02,forum_domain
+url,hxxps://xss[.]mx/threads/150563/,post,#83,Vulnerability,2027-01-02,published_url
+domain,xss[.]is,forum,#83,Vulnerability,2027-01-02,forum_domain
+url,hxxps://demonforums[.]net/Thread-10-6K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-02-01,post,#84,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#84,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111869/,post,#85,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#85,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111870/,post,#86,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#86,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-10-6K-%E2%9C%A8-Mix-%E2%9C%A8-Valid-Mail-Access-02-01,post,#87,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#87,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/21-9k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-02-01.258980/,post,#88,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#88,Logs,2027-01-02,forum_domain
+url,hxxps://altenens[.]is/threads/21-9k-high-voltagehotmailhigh-voltagevalid-mail-access-02-01.3069644/unread,post,#89,Logs,2027-01-02,published_url
+domain,altenens[.]is,forum,#89,Logs,2027-01-02,forum_domain
+url,hxxps://demonforums[.]net/Thread-21-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-02-01,post,#90,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#90,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-21-9k-%E2%9A%A1hotmail%E2%9A%A1valid-mail-access-02-01,post,#91,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#91,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-21-9K-%E2%9A%A1Hotmail%E2%9A%A1Valid-Mail-Access-02-01,post,#92,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#92,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-49-380-Hotmail-Mail-Pass-with-FA,post,#93,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#93,Logs,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-INCAR-Korea-KOSDAQ-211050-%E2%80%94-76-787-Insurance-Agents-Staff-Roster--207149,post,#94,Data Breach,2027-01-02,published_url
+domain,incar[.]co[.]kr,victim,#94,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#94,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Zenklub-Brazil-%E2%80%94-10-789-Employees-CPF-Employer-Therapy-Sessions--207150,post,#95,Data Breach,2027-01-02,published_url
+domain,zenklub[.]com[.]br,victim,#95,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#95,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Cordlife-Singapore-%E2%80%94-536-NRIC-Parents-720-Contracts-Audit-Log--207151,post,#96,Data Breach,2027-01-02,published_url
+domain,cordlife[.]com,victim,#96,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#96,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-GaiGai-Singapore-%E2%80%94-76-Events-244-193-Dating-Members-with-NRIC--207152,post,#97,Data Breach,2027-01-02,published_url
+domain,letsgaigai[.]com,victim,#97,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#97,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-PEM-Confinement-Nanny-Singapore-%E2%80%94-15-453-Clients-18-212-Appointments--207153,post,#98,Data Breach,2027-01-02,published_url
+domain,pemconfinement[.]com,victim,#98,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#98,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Action-for-AIDS-Singapore-%E2%80%94-16-853-HIV-Test-Bookings-123-Positive--207137,post,#99,Data Breach,2027-01-02,published_url
+domain,afa[.]org[.]sg,victim,#99,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#99,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Cordlife-Singapore-%E2%80%94-293-Expecting-Families-NRIC-Scans-Health-Notes--207138,post,#100,Data Breach,2027-01-02,published_url
+domain,cordlife[.]com,victim,#100,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#100,Data Breach,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%AD%90%EF%B8%8F%E2%9C%85-%F0%9F%92%B3-free-chatgpt-1-month-purchase-%E2%AD%90%EF%B8%8F2027%E2%9C%85.258965/,post,#101,Accounts,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#101,Accounts,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Cutis-Laser-Clinics-Singapore-%E2%80%94-2-065-Patient-Records-Aesthetic-NRIC--207139,post,#102,Data Breach,2027-01-02,published_url
+domain,cutislaserclinics[.]com,victim,#102,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#102,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-IHH-Healthcare-Malaysia-%E2%80%94-1-704-Ask-a-Doctor-Questions-70-Doctors--207140,post,#103,Data Breach,2027-01-02,published_url
+domain,pantai[.]com[.]my,victim,#103,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#103,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Mummys-Market-Singapore-%E2%80%94-42-076-Mother-Baby-Members--207141,post,#104,Data Breach,2027-01-02,published_url
+domain,mummysmarket[.]com[.]sg,victim,#104,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#104,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-theAsianparent-Singapore-%E2%80%94-189-933-Members-3-000-Pregnancy-Profiles--207142,post,#105,Data Breach,2027-01-02,published_url
+domain,theasianparent[.]com,victim,#105,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#105,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-QuickCredit-Singapore-%E2%80%94-5-718-Borrowers-1-186-KYC-Files-Plaintext-Passwords--207144,post,#106,Data Breach,2027-01-02,published_url
+domain,quickcredit[.]com[.]sg,victim,#106,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#106,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-PEM-Confinement-Nanny-Singapore-%E2%80%94-24-007-Clients-NRIC-Address-Package--207145,post,#107,Data Breach,2027-01-02,published_url
+domain,pemconfinement[.]com,victim,#107,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#107,Data Breach,2027-01-02,forum_domain
+url,hxxps://t[.]me/c/3500620464/23225,post,#108,Data Breach,2027-01-02,published_url
+url,hxxps://bf[.]st/Thread-SELLING-Pigeon-Singapore-%E2%80%94-10-Suppliers-24-NRIC-Officers-9-Bank-Accounts--207146,post,#109,Data Breach,2027-01-02,published_url
+domain,pigeon[.]com[.]sg,victim,#109,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#109,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-%E2%9C%93-VERIFIED-Selling-Linux-0-day-LPE-exploit,post,#110,Vulnerability,2027-01-02,published_url
+domain,darkforums[.]as,forum,#110,Vulnerability,2027-01-02,forum_domain
+domain,docker[.]io,reference,#110,Vulnerability,2027-01-02,content_preview
+url,hxxps://bf[.]st/Thread-SELLING-Singapore-Counselling-Centre-Mindlistic-%E2%80%94-8-721-Clients-2-879-Therapy-Notes--207147,post,#111,Vulnerability,2027-01-02,published_url
+domain,scc[.]sg,victim,#111,Vulnerability,2027-01-02,victim_site
+domain,breached[.]hn,forum,#111,Vulnerability,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Albamon-JobKorea-Korea-%E2%80%94-291-041-Part-Time-Job-Seeker-Resumes--207148,post,#112,Data Breach,2027-01-02,published_url
+domain,albamon[.]com,victim,#112,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#112,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Kamol-Hospital-Thailand-%E2%80%94-5-032-Patient-Media-261-Named-Cases--207131,post,#113,Data Breach,2027-01-02,published_url
+domain,breached[.]hn,forum,#113,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-marry-org-tw-Taiwan-%E2%80%94-Marriage-Forum-1-906-Posts-1-079-Emails--207132,post,#114,Data Breach,2027-01-02,published_url
+domain,marry[.]org[.]tw,victim,#114,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#114,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-MoDooDoc-Korea-%E2%80%94-192-219-Hospital-Reviews-by-71-476-Users-For-Sale--207133,post,#115,Data Breach,2027-01-02,published_url
+domain,modoodoc[.]com,victim,#115,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#115,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-test2,post,#116,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#116,Data Breach,2027-01-02,forum_domain
+url,hxxps://breached[.]st/threads/imss-dataleak-mx-666-group-6ahwpe,post,#117,Data Breach,2027-01-02,published_url
+domain,imss[.]gob[.]mx,victim,#117,Data Breach,2027-01-02,victim_site
+domain,breached[.]st,forum,#117,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-IRAN-Iran-Health-Insurance-IHIO-Salamat-DW-682M-raw-rows-57-tables,post,#118,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#118,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Ooca-Thailand-%E2%80%94-27-844-Mental-Health-Patients-Email-Phone-PIN--207135,post,#119,Data Breach,2027-01-02,published_url
+domain,ooca[.]co,victim,#119,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#119,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-https-shungye-com-%E9%A0%86%E7%9B%8A%E9%9B%86%E5%9C%98-Shung-Ye-Group-%E5%8F%B0%E7%81%A3%E6%9C%80%E5%A4%A7%E5%95%86%E7%94%A8%E8%BB%8A%E7%B6%93%E9%8A%B7%E9%9B%86%E5%9C%98%E2%80%94%E2%80%94%E5%85%A8%E8%B3%87%E6%96%99%E5%BA%AB,post,#120,Data Breach,2027-01-02,published_url
+domain,shungye[.]com,victim,#120,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#120,Data Breach,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111866/,post,#121,Cyber Attack,2027-01-02,published_url
+domain,crackingx[.]com,forum,#121,Cyber Attack,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-https-shungye-com-%E9%A0%86%E7%9B%8A%E9%9B%86%E5%9C%98-Shung-Ye-Group-%E5%8F%B0%E7%81%A3%E6%9C%80%E5%A4%A7%E5%95%86%E7%94%A8%E8%BB%8A%E7%B6%93%E9%8A%B7%E9%9B%86%E5%9C%98%E2%80%94%E2%80%94%E5%85%A8%E8%B3%87%E6%96%99%E5%BA%AB--122206,post,#122,Data Breach,2027-01-02,published_url
+domain,shungye[.]com,victim,#122,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#122,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Zenklub-Brazil-%E2%80%94-17-090-Therapy-Patients-CPF-Address-Sessions--207136,post,#123,Data Breach,2027-01-02,published_url
+domain,zenklub[.]com[.]br,victim,#123,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#123,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Government-Information-on-Iran%E2%80%99s-Petrochemical-Industry,post,#124,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#124,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Singapore-Korea-Japan-Malaysia-%E2%80%94-802-866-People-194-Column-Master-Database,post,#125,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#125,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Singapore-Medical-Group-SMG-%E2%80%94-39-355-Patients-135-096-Bills-with-NRIC,post,#126,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#126,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-QANDA-Mathpresso-Korea-%E2%80%94-10-500-Students-Email-Nickname-School--207126,post,#127,Data Breach,2027-01-02,published_url
+domain,mathpresso[.]com,victim,#127,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#127,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Singapore-Thong-Chai-Medical-Institution-%E2%80%94-339-404-Patients-DOB-Masked-NRIC-Postal,post,#128,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#128,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-SABO-SKIRT-Australia-%E2%80%94-12-854-Customers-276-170-Order-Ledger--207127,post,#129,Data Breach,2027-01-02,published_url
+domain,saboskirt[.]com,victim,#129,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#129,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-DATABASE-Zellinholt-Consulting-Database,post,#130,Data Breach,2027-01-02,published_url
+domain,breached[.]hn,forum,#130,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Bumrungrad-Hospital-Thailand-%E2%80%94-29-664-Orders-3-630-Carts-For-Sale--207128,post,#131,Data Breach,2027-01-02,published_url
+domain,bumrungrad[.]com,victim,#131,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#131,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-SATA-CommHealth-Singapore-%E2%80%94-90-857-Migrant-Worker-Patients-Name-Mobile-FIN,post,#132,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#132,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Couple-net-Korea-%E2%80%94-275-Marriage-Profiles-%C3%97-139-Fields-For-Sale--207129,post,#133,Data Breach,2027-01-02,published_url
+domain,couple[.]net,victim,#133,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#133,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-BridgePoint-Health-Singapore-%E2%80%94-1-470-Patients-NRIC-Address-Allergies-History,post,#134,Data Breach,2027-01-02,published_url
+domain,bridgepointhealth[.]sg,victim,#134,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#134,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-VitaHarmony-TCM-Singapore-%E2%80%94-227-Patients-NRIC-Passcodes-Medical-Records,post,#135,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#135,Data Breach,2027-01-02,forum_domain
+url,hxxps://raidforums[.]im/Thread-Dropmefiles-links-for-old-Malaysia-dump-threads-keep-going-dead,post,#136,Data Breach,2027-01-02,published_url
+url,hxxps://darkforums[.]ru/Thread-Selling-Activamedia-Hapiform-Singapore-%E2%80%94-240-336-People-Name-Email-Phone-Enquiry,post,#137,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#137,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Care-Corner-Singapore-%E2%80%94-1-065-Contacts-2-548-Counselling-Cases-37-Staff,post,#138,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#138,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-FlowwSQUARE-Thailand-%E2%80%94-32-817-Customers-14-538-Orders-For-Sale--207121,post,#139,Data Breach,2027-01-02,published_url
+domain,pirsquare[.]net,victim,#139,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#139,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-ID-Hospital-Korea-%E2%80%94-128-514-Plastic-Surgery-Consultations-For-Sale--207122,post,#140,Data Breach,2027-01-02,published_url
+domain,idhospital[.]com,victim,#140,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#140,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Heartland-Health-Singapore-%E2%80%94-1-303-Feedback-Records-45-Named-Patients,post,#141,Data Breach,2027-01-02,published_url
+domain,heartlandhealth[.]sg,victim,#141,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#141,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-Mount-Alvernia-Hospital-Singapore-%E2%80%94-12-253-Patients-with-NRIC--207123,post,#142,Data Breach,2027-01-02,published_url
+domain,mtalvernia[.]sg,victim,#142,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#142,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Mi-Me-Plastic-Surgery-Korea-%E2%80%94-78-011-Patients-Mobile-Branch-Procedure,post,#144,Data Breach,2027-01-02,published_url
+domain,mipretty[.]co[.]kr,victim,#144,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#144,Data Breach,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-PUKU-Online-Taiwan-%E2%80%94-1-372-Buyers-32-918-Orders-Admin-MD5-Hashes--207124,post,#145,Data Breach,2027-01-02,published_url
+domain,puku[.]com[.]tw,victim,#145,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#145,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-5ok-Dental-Clinic-%EC%9E%8E%EC%82%AC%EA%B7%80%EC%B9%98%EA%B3%BC-Korea-%E2%80%94-7-056-Patients-11-232-Consultation-Posts,post,#146,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#146,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Noh-Jong-hoon-Plastic-Surgery-Korea-%E2%80%94-19-974-Consultations-11-292-Patients,post,#147,Data Breach,2027-01-02,published_url
+domain,makeface[.]co[.]kr,victim,#147,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#147,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-MYB-Women-s-Clinic-Postpartum-Centre-Korea-%E2%80%94-2-296-Newborn-Birth-Records,post,#148,Data Breach,2027-01-02,published_url
+domain,myb-ob[.]co[.]kr,victim,#148,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#148,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Korea-Military-Manpower-Administration-%EB%B3%91%EB%AC%B4%EC%B2%AD-%E2%80%94-147-680-Servicemen-31-009-Families,post,#149,Data Breach,2027-01-02,published_url
+domain,mma[.]go[.]kr,victim,#149,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#149,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-The-First-Skin-Clinic-%EB%8D%94%ED%8D%BC%EC%8A%A4%ED%8A%B8%EC%8A%A4%ED%82%A8%ED%94%BC%EB%B6%80%EA%B3%BC-Korea-%E2%80%94-1-890-Reservations-1-207-Patients,post,#150,Data Breach,2027-01-02,published_url
+domain,thefirstskin[.]co[.]kr,victim,#150,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#150,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Pure-Beauty-Clinic-%ED%93%A8%EC%96%B4%EB%B7%B0%ED%8B%B0%EC%9D%98%EC%9B%90-Korea-%E2%80%94-69-Dermatology-Consultations-197-Board-Records,post,#151,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#151,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-IHH-Healthcare-Malaysia-%E2%80%94-1-948-Doctors-Phone-Email-272-Reviews,post,#152,Data Breach,2027-01-02,published_url
+domain,gmail[.]com,victim,#152,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#152,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Prince-Court-Medical-Centre-Malaysia-%E2%80%94-1-254-Health-Screening-Patients-Packages,post,#153,Data Breach,2027-01-02,published_url
+domain,princecourt[.]com,victim,#153,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#153,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Tokushukai-Medical-Group-%E5%BE%B3%E6%B4%B2%E4%BC%9A-Japan-%E2%80%94-132-Doctor-Applicants-Email-Phone-Status,post,#154,Data Breach,2027-01-02,published_url
+domain,tokushukai[.]or[.]jp,victim,#154,Data Breach,2027-01-02,victim_site
+domain,darkforums[.]as,forum,#154,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-INDONESIA-SPMB-DIKBUD-KALBAR-2026-2027-%E2%80%93-West-Kalimantan-Student-Admission-Database,post,#155,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#155,Data Breach,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-%E2%9A%A1%E2%9C%85FRESH-MIX-by-fdbgroup-bot%E2%9C%85%E2%9A%A1--2381439,post,#156,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#156,Logs,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Buying-Processing-AI%E2%80%91keys-from-logs-Gemini%E2%80%914-Neon-Carbon-Argon-Claude-OpenAI-AWS,post,#157,Logs,2027-01-02,published_url
+domain,darkforums[.]as,forum,#157,Logs,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-Seychelles-Public-Utilities-Corporation,post,#158,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#158,Data Breach,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Selling-TARGETED-0DAY-DISCOVERY,post,#159,Vulnerability,2027-01-02,published_url
+domain,darkforums[.]as,forum,#159,Vulnerability,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Vidar-Stealer--122284,post,#160,Malware,2027-01-02,published_url
+domain,darkforums[.]as,forum,#160,Malware,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-SELLING-D-Link-DIR-868L-%E2%80%94-Root-RCE-CVE-2026-156590-camera-IoT-access-list,post,#161,Vulnerability,2027-01-02,published_url
+domain,breached[.]hn,forum,#161,Vulnerability,2027-01-02,forum_domain
+cve,CVE-2026-156590,vulnerability,#161,Vulnerability,2027-01-02,cve
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8FMIX-MAIL-ACCESS%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8F--46919,post,#162,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#162,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8FHOTMAIL-ACCESS%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8F--46917,post,#163,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#163,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111854/,post,#164,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#164,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-nova-%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8Fhotmail-access%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8F,post,#165,Accounts,2027-01-02,published_url
+domain,patched[.]to,forum,#165,Accounts,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/9k-mix-full-access.258906/,post,#166,Data Breach,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#166,Data Breach,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8FMIX-MAIL-ACCESS%E2%9D%84%EF%B8%8F%E2%9D%84%EF%B8%8F--46911,post,#167,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#167,Logs,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-COINBASE-100K-LINES-DB%F0%9F%92%B5,post,#168,Data Breach,2027-01-02,published_url
+domain,coinbase[.]com,victim,#168,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#168,Data Breach,2027-01-02,forum_domain
+url,hxxps://breached[.]st/threads/premium-ai-subscriptions-6yydet,post,#169,Accounts,2027-01-02,published_url
+domain,breached[.]st,forum,#169,Accounts,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111849/,post,#170,Accounts,2027-01-02,published_url
+domain,crackingx[.]com,forum,#170,Accounts,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/7k-mix-full-access.258887/,post,#171,Data Breach,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#171,Data Breach,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111846/,post,#172,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#172,Logs,2027-01-02,forum_domain
+url,hxxps://xforums[.]st/threads/30m-ulp-hq-private-url-log-pass.724334/,post,#173,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#173,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/2k-hotmail-full-access.258882/,post,#174,Accounts,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#174,Accounts,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-SELLING-AvanzaInnovations-com-2bzy,post,#175,Data Breach,2027-01-02,published_url
+domain,avanzainnovations[.]com,victim,#175,Data Breach,2027-01-02,victim_site
+domain,breached[.]hn,forum,#175,Data Breach,2027-01-02,forum_domain
+domain,dig[.]com[.]qa,mentioned,#175,Data Breach,2027-01-02,content_preview
+domain,qiic[.]com[.]qa,mentioned,#175,Data Breach,2027-01-02,content_preview
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-DATABASE-Cambodia-2-4m-records-2026,post,#176,Data Breach,2027-01-02,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#176,Data Breach,2027-01-02,published_url
+domain,mpwt[.]gov.kh,victim,#176,Data Breach,2027-01-02,victim_site
+domain,pwnforums[.]st,forum,#176,Data Breach,2027-01-02,forum_domain
+domain,mpwt[.]gov,mentioned,#176,Data Breach,2027-01-02,title
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-%E2%9A%A130M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1,post,#177,Logs,2027-01-02,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#177,Logs,2027-01-02,published_url
+domain,pwnforums[.]st,forum,#177,Logs,2027-01-02,forum_domain
+url,hxxps://bf[.]st/Thread-URL-LOGIN-PASS-%E2%9A%A130M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1,post,#178,Logs,2027-01-02,published_url
+domain,breached[.]hn,forum,#178,Logs,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-%E2%9A%A130M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1,post,#179,Logs,2027-01-02,published_url
+domain,darkforums[.]as,forum,#179,Logs,2027-01-02,forum_domain
+url,hxxps://altenens[.]is/threads/high-voltage30m-ulp-hq-private-url-log-passhigh-voltage.3069617/unread,post,#180,Logs,2027-01-02,published_url
+domain,altenens[.]is,forum,#180,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-%E2%9A%A130M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1,post,#181,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#181,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111839/,post,#182,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#182,Logs,2027-01-02,forum_domain
+url,hxxps://demonforums[.]net/Thread-Email-Pass-%E2%9A%A130M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1,post,#183,Logs,2027-01-02,published_url
+domain,demonforums[.]net,forum,#183,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-%E2%9A%A130M-ULP-HQ-PRIVATE-URL-LOG-PASS%E2%9A%A1,post,#184,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#184,Logs,2027-01-02,forum_domain
+domain,daxus[.]pro,mentioned,#184,Logs,2027-01-02,content_preview
+url,hxxps://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/a13a8caca59ccac5400d,post,#185,Data Breach,2027-01-02,published_url
+onion,dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion,post,#185,Data Breach,2027-01-02,published_url
+onion,node[.]onion,mentioned,#185,Data Breach,2027-01-02,content_preview
+url,hxxp://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion/post/sovos,leak site,#186,Ransomware,2027-01-02,claim_url
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad[.]onion,leak site,#186,Ransomware,2027-01-02,claim_url
+url,hxxps://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/11941c93f376aaf737f5,post,#187,Data Breach,2027-01-02,published_url
+onion,dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion,post,#187,Data Breach,2027-01-02,published_url
+url,hxxps://xforums[.]st/threads/logs-fresh-hq-1-9gb-from-01-01-2027.724333/,post,#188,Logs,2027-01-02,published_url
+domain,xforums[.]st,forum,#188,Logs,2027-01-02,forum_domain
+url,hxxp://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad[.]onion/post/y7hi7zds,leak site,#189,Ransomware,2027-01-02,claim_url
+onion,paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad[.]onion,leak site,#189,Ransomware,2027-01-02,claim_url
+url,hxxps://bf[.]st/Thread-ONYX-CLOUD-M-X-ONYX-PRIVATE-BASE--207087,post,#190,Logs,2027-01-02,published_url
+domain,breached[.]hn,forum,#190,Logs,2027-01-02,forum_domain
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300985/,post,#191,Phishing,2027-01-02,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#191,Phishing,2027-01-02,published_url
+url,hxxps://darknetarmy[.]st/threads/%F0%9F%87%A7%F0%9F%87%B7-184-million-brazil-database-datasus.258782/,post,#192,Data Breach,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#192,Data Breach,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-%E2%AD%90%EF%B8%8F400k-url-login-pass-%E2%AD%90%EF%B8%8F,post,#193,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#193,Logs,2027-01-02,forum_domain
+url,hxxp://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion/Thread-SELLING-FR-APHP-FR,post,#194,Data Breach,2027-01-02,published_url
+onion,pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd[.]onion,post,#194,Data Breach,2027-01-02,published_url
+domain,aphp[.]fr,victim,#194,Data Breach,2027-01-02,victim_site
+domain,pwnforums[.]st,forum,#194,Data Breach,2027-01-02,forum_domain
+domain,gouv[.]fr,mentioned,#194,Data Breach,2027-01-02,content_preview
+url,hxxps://bf[.]st/Thread-1-3K-%E2%9D%84%EF%B8%8F-PREMIUM-MIX-MAIL-ACCESS-%E2%9D%84%EF%B8%8F,post,#195,Logs,2027-01-02,published_url
+domain,breached[.]hn,forum,#195,Logs,2027-01-02,forum_domain
+url,hxxps://crackingx[.]com/threads/111831/,post,#196,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#196,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-file-upload-1-3k-%E2%9D%84%EF%B8%8F-premium-mix-mail-access-%E2%9D%84%EF%B8%8F,post,#197,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#197,Logs,2027-01-02,forum_domain
+cve,CVE-2026-163802,vulnerability,#198,Critical CVE,2027-01-02,cve
+url,hxxps://crackingx[.]com/threads/111830/,post,#199,Logs,2027-01-02,published_url
+domain,crackingx[.]com,forum,#199,Logs,2027-01-02,forum_domain
+url,hxxps://darkforums[.]ru/Thread-Exploit-in-DB-torrent-10gb,post,#200,Vulnerability,2027-01-02,published_url
+domain,darkforums[.]as,forum,#200,Vulnerability,2027-01-02,forum_domain
+domain,payhip[.]com,reference,#200,Vulnerability,2027-01-02,content_preview
+url,hxxps://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion/topic/300982/,post,#201,Vulnerability,2027-01-02,published_url
+onion,exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd[.]onion,post,#201,Vulnerability,2027-01-02,published_url
+url,hxxps://darkforums[.]ru/Thread-%E2%AD%90%EF%B8%8FLOGS-FRESH-HQ-1-9GB-FROM-01-01-2027%E2%AD%90%EF%B8%8F-%E2%98%81,post,#202,Logs,2027-01-02,published_url
+domain,darkforums[.]as,forum,#202,Logs,2027-01-02,forum_domain
+url,hxxps://nulledbb[.]com/thread-%E2%AD%90%EF%B8%8FLOGS-FRESH-HQ-1-9GB-FROM-01-01-2027%E2%AD%90%EF%B8%8F-%E2%98%81,post,#203,Logs,2027-01-02,published_url
+domain,nulledbb[.]com,forum,#203,Logs,2027-01-02,forum_domain
+url,hxxps://patched[.]to/Thread-%E2%AD%90%EF%B8%8Flogs-fresh-hq-1-9gb-from-01-01-2027%E2%AD%90%EF%B8%8F-%E2%98%81,post,#204,Logs,2027-01-02,published_url
+domain,patched[.]to,forum,#204,Logs,2027-01-02,forum_domain
+url,hxxps://darknetarmy[.]st/threads/%E2%AD%90%EF%B8%8Flogs-fresh-hq-1-9gb-from-01-01-2027%E2%AD%90%EF%B8%8F-%E2%98%81.258821/,post,#205,Logs,2027-01-02,published_url
+domain,darknetarmy[.]io,forum,#205,Logs,2027-01-02,forum_domain
+url,hxxps://leakforum[.]io/Thread-Leak-%E2%AD%90%EF%B8%8FLOGS-FRESH-HQ-1-9GB-FROM-01-01-2027%E2%AD%90%EF%B8%8F-%E2%98%81,post,#206,Logs,2027-01-02,published_url
+domain,leakforum[.]io,forum,#206,Logs,2027-01-02,forum_domain
+domain,y[.]co,victim,#207,Ransomware,2027-01-02,victim_site
+domain,sanlorenzoyacht[.]com,victim,#208,Ransomware,2027-01-02,victim_site
+url,hxxps://darkforums[.]ru/Thread-DATABASE-BELGIUM-MILITARY-DATABASE-%E2%80%94-2-7-GB-2011%E2%80%932026,post,#209,Data Breach,2027-01-02,published_url
+domain,darkforums[.]as,forum,#209,Data Breach,2027-01-02,forum_domain
